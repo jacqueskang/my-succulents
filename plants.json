@@ -5,7 +5,8 @@
     "zh": "露子花 / 紫花日中花",
     "status": "Confirmed",
     "minTemp": -15,
-    "wetTemp": -10,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/1.jpg",
@@ -23,7 +24,8 @@
     "zh": "薄化妆",
     "status": "Confirmed",
     "minTemp": -10,
-    "wetTemp": -8,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/2.jpg",
@@ -41,7 +43,8 @@
     "zh": "星乙女 / 钱串景天",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/3.jpg",
@@ -59,7 +62,8 @@
     "zh": "珊瑚珠",
     "status": "Confirmed",
     "minTemp": -2,
-    "wetTemp": 3,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/4.jpg",
@@ -74,7 +78,8 @@
     "zh": "斜叶玉树 / 斜叶花月",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/5.jpg",
@@ -89,7 +94,8 @@
     "zh": "杂景天",
     "status": "Confirmed",
     "minTemp": -2,
-    "wetTemp": 3,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/6.jpg",
@@ -107,7 +113,8 @@
     "zh": "肥叶景天 / 胖叶景天",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/7.jpg",
@@ -125,7 +132,8 @@
     "zh": "条纹十二卷",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 7,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/8.jpg",
@@ -140,7 +148,8 @@
     "zh": "落地生根 / 宽叶不死鸟",
     "status": "Confirmed",
     "minTemp": 5,
-    "wetTemp": 8,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/9.jpg",
@@ -159,7 +168,8 @@
     "status": "Confirmed",
     "dead": true,
     "minTemp": -2,
-    "wetTemp": 4,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/10.jpg",
@@ -177,7 +187,8 @@
     "zh": "千代田之松",
     "status": "Confirmed",
     "minTemp": -2,
-    "wetTemp": 4,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/11.jpg",
@@ -196,7 +207,8 @@
     "status": "Confirmed",
     "dead": true,
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/12.jpg",
@@ -214,7 +226,8 @@
     "zh": "特玉莲",
     "status": "Confirmed",
     "minTemp": -2,
-    "wetTemp": 4,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/13.jpg",
@@ -232,7 +245,8 @@
     "zh": "蟹爪兰",
     "status": "Confirmed",
     "minTemp": 10,
-    "wetTemp": 12,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/14.jpg",
@@ -250,7 +264,8 @@
     "zh": "熊童子",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/15.jpg",
@@ -268,7 +283,8 @@
     "zh": "佛珠 / 情人泪",
     "status": "Confirmed",
     "minTemp": 5,
-    "wetTemp": 8,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/16.jpg",
@@ -286,7 +302,8 @@
     "zh": "蓝松 / 蓝粉笔",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/17.jpg",
@@ -304,7 +321,8 @@
     "zh": "夕映（法师）",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/18.jpg",
@@ -322,7 +340,8 @@
     "zh": "鱼尾青锁龙",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/19.jpg",
@@ -340,7 +359,8 @@
     "zh": "天使之泪",
     "status": "Confirmed",
     "minTemp": -2,
-    "wetTemp": 3,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/20.jpg",
@@ -358,7 +378,8 @@
     "zh": "短叶青锁龙",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/21.jpg",
@@ -377,7 +398,8 @@
     "status": "Confirmed",
     "dead": true,
     "minTemp": -2,
-    "wetTemp": 3,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/22.jpg",
@@ -395,7 +417,8 @@
     "zh": "南十字星 / 博星",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/23.jpg",
@@ -410,7 +433,8 @@
     "zh": "悬垂银波锦 / 吊钟银波锦",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/24.jpg",
@@ -428,7 +452,8 @@
     "zh": "星美人 / 桃美人",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/25.jpg",
@@ -446,7 +471,8 @@
     "zh": "宝草",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 7,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/26.jpg",
@@ -464,7 +490,8 @@
     "zh": "彩云阁",
     "status": "Confirmed",
     "minTemp": 10,
-    "wetTemp": 12,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/27.jpg",
@@ -482,7 +509,8 @@
     "zh": "蓝鸟玉树 / 波叶银杏木",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/28.jpg",
@@ -497,7 +525,8 @@
     "zh": "方茎青锁龙 / 迷你松",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/29.jpg",
@@ -515,7 +544,8 @@
     "zh": "若绿",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/30.jpg",
@@ -533,7 +563,8 @@
     "zh": "虹之玉",
     "status": "Confirmed",
     "minTemp": -2,
-    "wetTemp": 3,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/31.jpg",
@@ -551,7 +582,8 @@
     "zh": "爱星 / 岩青锁龙",
     "status": "Confirmed",
     "minTemp": -2,
-    "wetTemp": 4,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/32.jpg",
@@ -570,7 +602,8 @@
     "status": "Confirmed",
     "dead": true,
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/33.jpg",
@@ -588,7 +621,8 @@
     "zh": "子持白莲",
     "status": "Confirmed",
     "minTemp": -2,
-    "wetTemp": 4,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/34.jpg",
@@ -606,7 +640,8 @@
     "zh": "黄金花月 / 落日之雁",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/35.jpg",
@@ -622,7 +657,8 @@
     "status": "Confirmed",
     "dead": true,
     "minTemp": 10,
-    "wetTemp": 12,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/36.jpg",
@@ -640,7 +676,8 @@
     "zh": "条纹十二卷",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 7,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/37.jpg",
@@ -658,7 +695,8 @@
     "zh": "卧牛（小疣卧牛 / 恐龙掌）",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 7,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/38.jpg",
@@ -676,7 +714,8 @@
     "zh": "金枝玉叶",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/39.jpg",
@@ -694,7 +733,8 @@
     "zh": "春之梦 / 春之奇迹",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/40.jpg",
@@ -712,7 +752,8 @@
     "zh": "鲨鱼掌芦荟（流光）",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/41.jpg",
@@ -730,7 +771,8 @@
     "zh": "紫珍珠（纽伦堡珍珠）",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/42.jpg",
@@ -752,7 +794,8 @@
     "zh": "雅乐之舞",
     "status": "Confirmed",
     "minTemp": 5,
-    "wetTemp": 8,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/43.jpg",
@@ -770,7 +813,8 @@
     "zh": "斧叶椒草",
     "status": "Confirmed",
     "minTemp": 10,
-    "wetTemp": 12,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/44.jpg",
@@ -788,7 +832,8 @@
     "zh": "琉璃殿",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 7,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/45.jpg",
@@ -806,7 +851,8 @@
     "zh": "花月夜",
     "status": "Confirmed",
     "minTemp": -4,
-    "wetTemp": 3,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/46.jpg",
@@ -824,7 +870,8 @@
     "zh": "棒叶虎尾兰",
     "status": "Confirmed",
     "minTemp": 10,
-    "wetTemp": 12,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/47.jpg",
@@ -843,7 +890,8 @@
     "status": "Confirmed",
     "dead": true,
     "minTemp": -5,
-    "wetTemp": 2,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/48.jpg",
@@ -861,7 +909,8 @@
     "zh": "虎纹伽蓝菜 / 沙漠惊奇",
     "status": "Confirmed",
     "minTemp": 5,
-    "wetTemp": 8,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/49.jpg",
@@ -879,7 +928,8 @@
     "zh": "吸财树 / 筒叶花月",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/50.jpg",
@@ -894,7 +944,8 @@
     "zh": "胧月",
     "status": "Confirmed",
     "minTemp": -8,
-    "wetTemp": -5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/51.jpg",
@@ -912,7 +963,8 @@
     "zh": "波叶玉树 / 蓝鸟玉树",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/52.jpg",
@@ -927,7 +979,8 @@
     "zh": "红宝石 / 粉红宝石",
     "status": "Confirmed",
     "minTemp": -2,
-    "wetTemp": 4,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/53.jpg",
@@ -945,7 +998,8 @@
     "zh": "曲水之宴 / 蛛丝十二卷",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/54.jpg",
@@ -963,7 +1017,8 @@
     "zh": "厚叶草属 / 厚叶莲属（待确认）",
     "status": "Guessed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/55.jpg",
@@ -980,7 +1035,8 @@
     "zh": "不夜城芦荟 / 圣诞芦荟（待确认）",
     "status": "Guessed",
     "minTemp": -4,
-    "wetTemp": 3,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/56.jpg",
@@ -997,7 +1053,8 @@
     "zh": "玉树 / 花月（待确认）",
     "status": "Guessed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/57.jpg",
@@ -1014,7 +1071,8 @@
     "zh": "未鉴定（白粉莲座多肉）",
     "status": "Unknown",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/58.jpg",
@@ -1031,7 +1089,8 @@
     "zh": "未鉴定（暗色紧凑多肉）",
     "status": "Unknown",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/59.jpg",
@@ -1048,7 +1107,8 @@
     "zh": "铁甲丸（苏珊娜×铁甲杂交）",
     "status": "Confirmed",
     "minTemp": 5,
-    "wetTemp": 10,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/60.jpg",
@@ -1066,7 +1126,8 @@
     "zh": "锐刺芦荟（刺座芦荟）",
     "status": "Confirmed",
     "minTemp": -2,
-    "wetTemp": 3,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/61.jpg",
@@ -1084,7 +1145,8 @@
     "zh": "未鉴定（拟石莲/风车莲属）",
     "status": "Unknown",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/62.jpg",
@@ -1101,7 +1163,8 @@
     "zh": "龙舌兰·龙趾（龙之龙舌兰）",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/63.jpg",
@@ -1119,7 +1182,8 @@
     "zh": "超级笹之雪（女王龙舌兰）",
     "status": "Confirmed",
     "minTemp": -10,
-    "wetTemp": 2,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/64.jpg",
@@ -1137,7 +1201,8 @@
     "zh": "猴尾柱",
     "status": "Confirmed",
     "minTemp": -2,
-    "wetTemp": 4,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/65.jpg",
@@ -1155,7 +1220,8 @@
     "zh": "铁锡杖",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 7,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/66.jpg",
@@ -1173,7 +1239,8 @@
     "zh": "迷你严龙",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/67.jpg",
@@ -1188,7 +1255,8 @@
     "zh": "严龙·黑蓝黄覆轮锦（BB锦）",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 8,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/68.jpg",
@@ -1206,7 +1274,8 @@
     "zh": "严龙·破坏神（巨兽）",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/69.jpg",
@@ -1224,7 +1293,8 @@
     "zh": "严龙·红猫",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/70.jpg",
@@ -1242,7 +1312,8 @@
     "zh": "海德堡寿锦",
     "status": "Confirmed",
     "minTemp": 5,
-    "wetTemp": 9,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/71.jpg",
@@ -1260,7 +1331,8 @@
     "zh": "冰灯玉露 / 毛玉露",
     "status": "Confirmed",
     "minTemp": 5,
-    "wetTemp": 8,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/72.jpg",
@@ -1278,7 +1350,8 @@
     "zh": "花月锦 / 三色花月",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/73.jpg",
@@ -1296,7 +1369,8 @@
     "zh": "王妃雷神白中斑",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 8,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/74.jpg",
@@ -1314,7 +1388,8 @@
     "zh": "麒麟掌锦（金刚纂缀化锦）",
     "status": "Confirmed",
     "minTemp": 10,
-    "wetTemp": 12,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/75.jpg",
@@ -1332,7 +1407,8 @@
     "zh": "贵青玉锦",
     "status": "Confirmed",
     "minTemp": 5,
-    "wetTemp": 10,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/76.jpg",
@@ -1350,7 +1426,8 @@
     "zh": "火祭",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/77.jpg",
@@ -1368,7 +1445,8 @@
     "zh": "银波锦（恩格勒福娘）",
     "status": "Confirmed",
     "minTemp": -4,
-    "wetTemp": 2,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/78.jpg",
@@ -1386,7 +1464,8 @@
     "zh": "七宝树（烛台植物）",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 7,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [],
     "images": [
       "https://inaturalist-open-data.s3.amazonaws.com/photos/277548317/large.jpg",
@@ -1399,7 +1478,8 @@
     "zh": "金氏景天（韩国景天）",
     "status": "Confirmed",
     "minTemp": -10,
-    "wetTemp": -10,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [],
     "images": [
       "https://inaturalist-open-data.s3.amazonaws.com/photos/118455718/large.jpg",
@@ -1412,7 +1492,8 @@
     "zh": "黄金反曲景天（黄金松叶景天）",
     "status": "Confirmed",
     "minTemp": -20,
-    "wetTemp": -15,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [],
     "images": [
       "https://inaturalist-open-data.s3.amazonaws.com/photos/148595193/large.jpg",
@@ -1425,7 +1506,8 @@
     "zh": "安吉丽娜松叶景天（黄金松叶景天）",
     "status": "Confirmed",
     "minTemp": -20,
-    "wetTemp": -15,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [],
     "images": [
       "https://static.inaturalist.org/photos/13138284/large.jpg",
@@ -1438,7 +1520,8 @@
     "zh": "红毯高加索景天（龙血景天）",
     "status": "Confirmed",
     "minTemp": -20,
-    "wetTemp": -15,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [],
     "images": [
       "https://inaturalist-open-data.s3.amazonaws.com/photos/64664600/large.jpeg",
@@ -1451,7 +1534,8 @@
     "zh": "弦月 / 香蕉串",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 7,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [],
     "images": [
       "https://inaturalist-open-data.s3.amazonaws.com/photos/6227215/large.jpg",
@@ -1464,7 +1548,8 @@
     "zh": "宝绿（尼氏舌叶花）",
     "status": "Confirmed",
     "minTemp": -2,
-    "wetTemp": 4,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/85.jpg",
@@ -1482,7 +1567,8 @@
     "zh": "琉璃殿锦",
     "status": "Confirmed",
     "minTemp": 5,
-    "wetTemp": 9,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/86.jpg",
@@ -1497,7 +1583,8 @@
     "zh": "布纹球 / 晃玉",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 8,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/87.jpg",
@@ -1515,7 +1602,8 @@
     "zh": "白妙（巴氏青锁龙）",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 7,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/88.jpg",
@@ -1533,7 +1621,8 @@
     "zh": "寿（星之寿 / 窗寿）",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 7,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/89.jpg",
@@ -1551,7 +1640,8 @@
     "zh": "猪鼻拟石莲（喇叭粉红）",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/90.jpg",
@@ -1566,7 +1656,8 @@
     "zh": "白桦麒麟",
     "status": "Confirmed",
     "minTemp": 7,
-    "wetTemp": 10,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/91.jpg",
@@ -1584,7 +1675,8 @@
     "zh": "立方冻 / 立体霜",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/92.jpg",
@@ -1603,7 +1695,8 @@
     "zh": "雅乐之华 / 垂盆千里光锦",
     "status": "Confirmed",
     "minTemp": 5,
-    "wetTemp": 8,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/93.jpg",
@@ -1621,7 +1714,8 @@
     "zh": "美杜莎法师（粉美杜莎）",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/94.jpg",
@@ -1639,7 +1733,8 @@
     "zh": "黑毒法师锦 / 巫毒法师锦",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/95.jpg",
@@ -1657,7 +1752,8 @@
     "zh": "长叶弗拉纳根福娘锦（长叶银波锦）",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/96.jpg",
@@ -1675,7 +1771,8 @@
     "zh": "落日之雁锦（黄金花月锦）",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/97.jpg",
@@ -1690,7 +1787,8 @@
     "zh": "鸾凤玉",
     "status": "Confirmed",
     "minTemp": -5,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/98.jpg",
@@ -1708,7 +1806,8 @@
     "zh": "白牡丹锦",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/99.jpg",
@@ -1726,7 +1825,8 @@
     "zh": "玉扇",
     "status": "Confirmed",
     "minTemp": 5,
-    "wetTemp": 8,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/100.jpg",
@@ -1744,7 +1844,8 @@
     "zh": "灿烂法师（日光法师锦）",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/101.jpg",
@@ -1762,7 +1863,8 @@
     "zh": "小柱青锁龙（柱状青锁龙）",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 7,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/102.jpg",
@@ -1780,7 +1882,8 @@
     "zh": "粉红喇叭（喇叭粉红）",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/103.jpg",
@@ -1795,7 +1898,8 @@
     "zh": "武士虎尾兰（小武士）",
     "status": "Confirmed",
     "minTemp": 10,
-    "wetTemp": 12,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/104.jpg",
@@ -1813,7 +1917,8 @@
     "zh": "樱吹雪 / 吹雪之松锦",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 7,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/105.jpg",
@@ -1831,7 +1936,8 @@
     "zh": "卷绢 / 蛛丝长生草",
     "status": "Confirmed",
     "minTemp": -25,
-    "wetTemp": -15,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/106.jpg",
@@ -1849,7 +1955,8 @@
     "zh": "五十铃玉 / 群玉",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 8,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/107.jpg",
@@ -1867,7 +1974,8 @@
     "zh": "彩虹法师 / 狂欢节法师（待确认）",
     "status": "Guessed",
     "minTemp": 2,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/108.jpg",
@@ -1885,7 +1993,8 @@
     "zh": "熊童子锦",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/109.jpg",
@@ -1903,7 +2012,8 @@
     "zh": "钱串 / 串钱景天（待确认）",
     "status": "Guessed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/110.jpg",
@@ -1921,7 +2031,8 @@
     "zh": "口笛",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 8,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/111.jpg",
@@ -1939,7 +2050,8 @@
     "zh": "天女",
     "status": "Confirmed",
     "minTemp": -10,
-    "wetTemp": 2,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/112.jpg",
@@ -1957,7 +2069,8 @@
     "zh": "桑德斯莲",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/113.jpg",
@@ -1975,7 +2088,8 @@
     "zh": "Paseo 景天杂交种（待确认）",
     "status": "Guessed",
     "minTemp": -2,
-    "wetTemp": 4,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/114.jpg",
@@ -1990,7 +2104,8 @@
     "zh": "锦司晃（Devotion）",
     "status": "Confirmed",
     "minTemp": -2,
-    "wetTemp": 4,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/115.jpg",
@@ -2005,7 +2120,8 @@
     "zh": "银波锦（长圆叶变种）",
     "status": "Confirmed",
     "minTemp": -4,
-    "wetTemp": 2,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/116.jpg",
@@ -2020,7 +2136,8 @@
     "zh": "毛叶景天（贝蒂卡亚种）",
     "status": "Confirmed",
     "minTemp": -15,
-    "wetTemp": -8,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/117.jpg",
@@ -2038,7 +2155,8 @@
     "zh": "Albocarinata 厚叶莲",
     "status": "Confirmed",
     "minTemp": -2,
-    "wetTemp": 4,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/118.jpg",
@@ -2055,7 +2173,8 @@
     "zh": "劳氏拟石莲（Lau 026）",
     "status": "Confirmed",
     "minTemp": -2,
-    "wetTemp": 4,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/119.jpg",
@@ -2072,7 +2191,8 @@
     "zh": "圆叶青锁龙",
     "status": "Confirmed",
     "minTemp": -2,
-    "wetTemp": 4,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/120.jpg",
@@ -2087,7 +2207,8 @@
     "zh": "托利曼拟石莲",
     "status": "Confirmed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/121.jpg",
@@ -2105,7 +2226,8 @@
     "zh": "Benjamin 青锁龙（待确认）",
     "status": "Guessed",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/122.jpg",
@@ -2120,7 +2242,8 @@
     "zh": "蓝雾景天石莲",
     "status": "Confirmed",
     "minTemp": -2,
-    "wetTemp": 4,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/123.jpg",
@@ -2135,7 +2258,8 @@
     "zh": "Arje 拟石莲杂交种（待确认）",
     "status": "Guessed",
     "minTemp": -2,
-    "wetTemp": 4,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/124.jpg",
@@ -2150,7 +2274,8 @@
     "zh": "丸叶新玉缀",
     "status": "Confirmed",
     "minTemp": 5,
-    "wetTemp": 8,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/125.jpg",
@@ -2168,7 +2293,8 @@
     "zh": "绫锦芦荟",
     "status": "Confirmed",
     "minTemp": -4,
-    "wetTemp": 2,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/126.jpg",
@@ -2186,7 +2312,8 @@
     "zh": "薄叶景天",
     "status": "Confirmed",
     "minTemp": -2,
-    "wetTemp": 3,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/127.jpg",
@@ -2203,7 +2330,8 @@
     "zh": "斑锦斯瓦济青锁龙",
     "status": "Confirmed",
     "minTemp": 2,
-    "wetTemp": 7,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/128.jpg",
@@ -2218,7 +2346,8 @@
     "zh": "口红 / 吉娃娃",
     "status": "Confirmed",
     "minTemp": -2,
-    "wetTemp": 4,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/129.jpg",
@@ -2236,7 +2365,8 @@
     "zh": "法师（品种待确认）",
     "status": "Guessed",
     "minTemp": 2,
-    "wetTemp": 6,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/130.jpg",
@@ -2251,7 +2381,8 @@
     "zh": "未鉴定（球形仙人掌）",
     "status": "Unknown",
     "minTemp": 0,
-    "wetTemp": 5,
+    "maxTemp": null,
+    "winterWaterStop": null,
     "myPhotos": [
       {
         "url": "photos/131.jpg",

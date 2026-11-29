@@ -1,8 +1,7 @@
 'use strict';
 
-function classifyParis(minTemp, wetTemp) {
-  if (!Number.isFinite(minTemp) || !Number.isFinite(wetTemp)) return null;
-  if (wetTemp <= -5) return 'outdoor';
+function classifyParis(minTemp) {
+  if (!Number.isFinite(minTemp)) return null;
   if (minTemp <= -2) return 'shelter';
   return 'indoor';
 }

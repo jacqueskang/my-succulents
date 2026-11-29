@@ -3,6 +3,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const classifyParis = require('../paris-classification.js');
+const getTemperatureConfidence = require('../temperature-confidence.js');
 
 const root = path.resolve(__dirname, '..');
 const plantsPath = path.join(root, 'plants.json');
@@ -14,12 +15,23 @@ if (!Array.isArray(plants)) {
 }
 
 const inline = value => `\`${String(value).replace(/`/g, '\\`')}\``;
+const temperature = value => Number.isFinite(value) ? `${value}°C` : '未核实（null）';
 const count = predicate => plants.filter(predicate).length;
-const parisFor = plant => classifyParis(plant.minTemp, plant.wetTemp);
+const parisFor = plant => classifyParis(plant.minTemp);
 const parisLabels = {
-  outdoor: '巴黎露养可过冬',
-  shelter: '需防雨/遮蔽过冬',
+  shelter: '阳台需防雨/遮蔽',
   indoor: '冬季需入室'
+};
+const temperatureConfidenceLabels = {
+  high: '高',
+  medium: '中',
+  low: '低',
+  unverified: '未核实'
+};
+const winterWaterLabels = {
+  true: '是',
+  false: '否',
+  null: '未核实'
 };
 const lines = [
   '# 多肉植物资料库',
@@ -32,9 +44,8 @@ const lines = [
   `- Confirmed：${count(p => p.status === 'Confirmed')}`,
   `- Guessed：${count(p => p.status === 'Guessed')}`,
   `- Unknown：${count(p => p.status === 'Unknown')}`,
-  `- 巴黎露养可过冬（湿冷耐受 ≤ -5°C）：${count(p => parisFor(p) === 'outdoor')}`,
-  `- 需防雨/遮蔽过冬（干冷耐受 ≤ -2°C，且湿冷耐受 > -5°C）：${count(p => parisFor(p) === 'shelter')}`,
-  `- 冬季需入室（干冷耐受 > -2°C）：${count(p => parisFor(p) === 'indoor')}`,
+  `- 阳台需防雨/遮蔽（最低耐温 ≤ -2°C）：${count(p => parisFor(p) === 'shelter')}`,
+  `- 冬季需入室（最低耐温 > -2°C）：${count(p => parisFor(p) === 'indoor')}`,
   `- 有实拍：${count(p => p.myPhotos?.length > 0)}`,
   `- 无实拍：${count(p => !p.myPhotos?.length)}`,
   `- 在养：${count(p => !p.dead)}`,
@@ -42,9 +53,11 @@ const lines = [
   '',
   '## 字段说明',
   '',
-  '- `minTemp`：干燥环境下的最低耐受温度。',
-  '- `wetTemp`：湿润、淋雨环境下的最低耐受温度。',
-  '  - 巴黎冬季分类根据耐温估算：湿冷耐受 `wetTemp ≤ -5°C` 为露养；否则干冷耐受 `minTemp ≤ -2°C` 为防雨/遮蔽；其余为入室。任一温度缺失时标为待评估。',
+  '- `minTemp`：最低耐受温度；`maxTemp`：最高耐受温度。数值仅在有来源明确支持时填写。',
+  '- `winterWaterStop`：冬季休眠期间是否需要彻底断水；`true` = 是，`false` = 不要求彻底断水，`null` = 未核实。',
+  '- 温度仅在有明确可靠来源时填写；`null` 表示本次核验未找到足够证据。',
+  '- 温度证据覆盖：高 = 每项已填写温度至少两条不同链接来源；中 = 每项至少一条；低 = 来源只覆盖部分已填写温度；未核实 = 没有已核实来源。此指标不自动判断来源间是否一致。',
+  '  - 巴黎冬季估算只根据 `minTemp`：`minTemp ≤ -2°C` 标记为阳台需防雨/遮蔽，较高温度标记为冬季需入室；该估算不判断露天淋雨耐受。缺少 `minTemp` 时标为待评估。',
   '- 实拍照片保留照片日期和本地路径；参考图片保留原始 URL。温度为摄氏度。',
   ''
 ];
@@ -54,10 +67,24 @@ for (const plant of plants) {
   lines.push(`- 学名：${inline(plant.name)}`);
   lines.push(`- 中文名：${plant.zh || '未提供'}`);
   lines.push(`- 鉴定状态：${inline(plant.status)}`);
-  lines.push(`- 干燥耐受最低温（minTemp）：${plant.minTemp ?? '未提供'}°C`);
-  lines.push(`- 湿润淋雨耐受最低温（wetTemp）：${plant.wetTemp ?? '未提供'}°C`);
+  lines.push(`- 最低耐受温度（minTemp）：${temperature(plant.minTemp)}`);
+  lines.push(`- 最高耐受温度（maxTemp）：${temperature(plant.maxTemp)}`);
+  lines.push(`- 温度证据覆盖：${temperatureConfidenceLabels[getTemperatureConfidence(plant)]}`);
+  lines.push(`- 冬季是否彻底断水（winterWaterStop）：${winterWaterLabels[String(plant.winterWaterStop)] ?? '未核实'}`);
   const paris = parisFor(plant);
-  lines.push(`- 巴黎冬季分类（按 minTemp/wetTemp 估算）：${paris ? `${inline(paris)} — ${parisLabels[paris]}` : '待评估（温度数据不足）'}`);
+  lines.push(`- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：${paris ? `${inline(paris)} — ${parisLabels[paris]}` : '待评估（最低温数据不足）'}`);
+  for (const [field, label] of [['minTemp', '最低耐受温度'], ['maxTemp', '最高耐受温度']]) {
+    const sources = plant.temperatureSources?.[field] || [];
+    lines.push(`- ${label}来源：`);
+    if (sources.length) {
+      for (const source of sources) {
+        const conditions = source.conditions ? `；条件：${source.conditions}` : '';
+        lines.push(`  - [${source.title}](${source.url}) — ${source.claim}${conditions}`);
+      }
+    } else {
+      lines.push('  - 暂无已核实来源；当前温度值未核实。');
+    }
+  }
   lines.push(`- 在养状态：${plant.dead ? '已故' : '在养'}`);
   lines.push('- 我的实拍：');
   if (plant.myPhotos?.length) {

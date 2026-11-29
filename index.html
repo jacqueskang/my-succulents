@@ -154,7 +154,13 @@
     .badge.t-cool { background: #e0f2fe; color: #0369a1; }
     .badge.t-mild { background: var(--warn-soft); color: var(--warn); }
     .badge.t-warm { background: var(--err-soft); color: var(--err); }
-    .badge.p-outdoor { background: var(--accent-soft); color: var(--accent); }
+    .badge.temp-confidence.high { background: var(--accent-soft); color: var(--accent); }
+    .badge.temp-confidence.medium { background: var(--blue-soft); color: var(--blue); }
+    .badge.temp-confidence.low,
+    .badge.temp-confidence.unverified { background: var(--warn-soft); color: var(--warn); }
+    .badge.winter-water.yes { background: var(--warn-soft); color: var(--warn); }
+    .badge.winter-water.no { background: var(--accent-soft); color: var(--accent); }
+    .badge.winter-water.unknown { background: var(--blue-soft); color: var(--blue); }
     .badge.p-shelter { background: var(--warn-soft); color: var(--warn); }
     .badge.p-indoor { background: var(--err-soft); color: var(--err); }
     .badge.dead { background: rgba(107, 114, 128, 0.2); color: #6b7280; }
@@ -298,10 +304,8 @@
           <input id="searchInput" type="search" placeholder="搜索编号、中文名、学名或实拍日期..." />
           <select id="sortSelect" class="sort-select">
             <option value="id">按编号排序 (#)</option>
-            <option value="wet-desc">按湿冷耐受（最怕湿冷在前）</option>
-            <option value="wet-asc">按湿冷耐受（最耐湿冷在前）</option>
-            <option value="temp-desc">按干冷耐受（最怕冷在前）</option>
-            <option value="temp-asc">按干冷耐受（最耐寒在前）</option>
+            <option value="temp-desc">按最低耐温（最不耐寒在前）</option>
+            <option value="temp-asc">按最低耐温（最耐寒在前）</option>
           </select>
           <button id="viewToggle" class="pill">Table View</button>
         </div>
@@ -312,9 +316,9 @@
           <button class="pill" data-filter="Confirmed">Confirmed (<span id="cConfirmed">0</span>)</button>
           <button class="pill" data-filter="Guessed">Guessed (<span id="cGuessed">0</span>)</button>
           <button class="pill" data-filter="Unknown">Unknown (<span id="cUnknown">0</span>)</button>
-          <button class="pill" data-filter="paris-outdoor">巴黎露养可过冬 (<span id="cOutdoor">0</span>)</button>
-          <button class="pill" data-filter="paris-shelter">防雨可过冬 (<span id="cShelter">0</span>)</button>
+          <button class="pill" data-filter="paris-shelter">需防雨/遮蔽 (<span id="cShelter">0</span>)</button>
           <button class="pill" data-filter="paris-indoor">冬季需入室 (<span id="cIndoor">0</span>)</button>
+          <button class="pill" data-filter="paris-unknown">温度待评估 (<span id="cParisUnknown">0</span>)</button>
           <button class="pill" data-filter="has-photo">有实拍 (<span id="cHasPhoto">0</span>)</button>
           <button class="pill" data-filter="no-photo">缺实拍 (<span id="cNoPhoto">0</span>)</button>
           <button class="pill" data-filter="alive">在养 (<span id="cAlive">0</span>)</button>
@@ -338,6 +342,7 @@
   </div>
 
   <script src="paris-classification.js"></script>
+  <script src="temperature-confidence.js"></script>
   <script>
     let PLANTS = [];
 
@@ -347,24 +352,49 @@
     let viewMode = 'grid';
     let sortMode = 'id';
 
-    function tempBadge(dry, wet) {
-      if (dry === undefined || dry === null) return '';
-      const cls = wet <= -5 ? 't-hardy' : wet <= 3 ? 't-cool' : wet <= 7 ? 't-mild' : 't-warm';
-      const fd = (dry > 0 ? '+' : '') + dry + '°C';
-      const fw = (wet > 0 ? '+' : '') + wet + '°C';
-      return `<span class="badge ${cls}" title="干燥最低温 ${fd} / 湿润淋雨最低温 ${fw}">干 ${fd} · 湿 ${fw}</span>`;
+    function tempBadge(min, max) {
+      const hasMin = Number.isFinite(min);
+      const hasMax = Number.isFinite(max);
+      if (!hasMin && !hasMax) return '<span class="badge t-mild" title="尚无可靠耐温数据">耐温数据待核实</span>';
+      const cls = hasMin ? min <= -5 ? 't-hardy' : min <= -2 ? 't-cool' : min <= 3 ? 't-mild' : 't-warm' : 't-mild';
+      const format = temp => `${temp > 0 ? '+' : ''}${temp}°C`;
+      const fmin = hasMin ? format(min) : '待核实';
+      const fmax = hasMax ? format(max) : '待核实';
+      return `<span class="badge ${cls}" title="最低耐温 ${fmin} / 最高耐温 ${fmax}">最低 ${fmin} · 最高 ${fmax}</span>`;
+    }
+
+    function temperatureConfidenceBadge(plant) {
+      const level = getTemperatureConfidence(plant);
+      const labels = { high: '高', medium: '中', low: '低', unverified: '未核实' };
+      const descriptions = {
+        high: '每项已填写温度至少有两条不同链接来源；不代表来源之间已自动核对',
+        medium: '每项已填写温度至少有一条来源',
+        low: '来源只覆盖部分已填写的温度数据',
+        unverified: '尚无已核实的温度来源'
+      };
+      return `<span class="badge temp-confidence ${level}" title="${descriptions[level]}">证据覆盖 ${labels[level]}</span>`;
+    }
+
+    function winterWaterBadge(value) {
+      const state = value === true ? 'yes' : value === false ? 'no' : 'unknown';
+      const labels = { yes: '是', no: '否', unknown: '未核实' };
+      const descriptions = {
+        yes: '冬季休眠期间需要彻底停止浇水',
+        no: '不要求彻底断水；仍需按植物状态和土壤干湿调整',
+        unknown: '尚无可靠依据确认冬季是否需要彻底断水'
+      };
+      return `<span class="badge winter-water ${state}" title="${descriptions[state]}">冬季彻底断水：${labels[state]}</span>`;
     }
 
     function parisFor(plant) {
-      return classifyParis(plant.minTemp, plant.wetTemp);
+      return classifyParis(plant.minTemp);
     }
 
     function parisBadge(plant) {
       const paris = parisFor(plant);
-      if (paris === 'outdoor') return '<span class="badge p-outdoor" title="估算：湿冷耐受 ≤ -5°C；巴黎朝南露天阳台仍需颗粒土排水好">☀ 露养可过冬</span>';
-      if (paris === 'shelter') return '<span class="badge p-shelter" title="估算：干冷耐受 ≤ -2°C，但湿冷耐受高于 -5°C；需防雨/遮蔽">☂ 防雨可过冬</span>';
-      if (paris === 'indoor') return '<span class="badge p-indoor" title="估算：干冷耐受高于 -2°C，建议冬季入室">🏠 冬季需入室</span>';
-      return '<span class="badge t-mild" title="缺少有效的干冷或湿冷耐受温度，无法估算">待评估</span>';
+      if (paris === 'shelter') return '<span class="badge p-shelter" title="估算：最低耐温 ≤ -2°C；阳台过冬需防雨/遮蔽。此估算不判断淋雨耐受">☂ 需防雨/遮蔽</span>';
+      if (paris === 'indoor') return '<span class="badge p-indoor" title="估算：最低耐温高于 -2°C，建议冬季入室">🏠 冬季需入室</span>';
+      return '<span class="badge t-mild" title="缺少最低耐温数据，无法估算">待评估</span>';
     }
 
     function openLb(url, title) {
@@ -385,9 +415,9 @@
     function render() {
       const q = searchQuery.trim().toLowerCase();
       let filtered = PLANTS.filter(p => {
-        if (activeFilter === 'paris-outdoor' && parisFor(p) !== 'outdoor') return false;
         if (activeFilter === 'paris-shelter' && parisFor(p) !== 'shelter') return false;
         if (activeFilter === 'paris-indoor' && parisFor(p) !== 'indoor') return false;
+        if (activeFilter === 'paris-unknown' && parisFor(p) !== null) return false;
         if (activeFilter === 'has-photo' && !(p.myPhotos && p.myPhotos.length)) return false;
         if (activeFilter === 'no-photo' && (p.myPhotos && p.myPhotos.length)) return false;
         if (activeFilter === 'alive' && p.dead) return false;
@@ -396,17 +426,13 @@
         if (q) {
           const dates = (p.myPhotos || []).map(x => x.date).join(' ');
           const deadTxt = p.dead ? '已故 已死 死了 dead rip' : '';
-          const hay = `#${p.id} ${p.name} ${p.zh || ''} ${p.status} ${dates} ${deadTxt} ${p.minTemp}°c ${p.wetTemp}°c`.toLowerCase();
+          const hay = `#${p.id} ${p.name} ${p.zh || ''} ${p.status} ${dates} ${deadTxt} ${p.minTemp}°c ${p.maxTemp}°c`.toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
       });
 
-      if (sortMode === 'wet-desc') {
-        filtered = [...filtered].sort((a, b) => (b.wetTemp ?? 0) - (a.wetTemp ?? 0) || a.id - b.id);
-      } else if (sortMode === 'wet-asc') {
-        filtered = [...filtered].sort((a, b) => (a.wetTemp ?? 0) - (b.wetTemp ?? 0) || a.id - b.id);
-      } else if (sortMode === 'temp-desc') {
+      if (sortMode === 'temp-desc') {
         filtered = [...filtered].sort((a, b) => (b.minTemp ?? 0) - (a.minTemp ?? 0) || a.id - b.id);
       } else if (sortMode === 'temp-asc') {
         filtered = [...filtered].sort((a, b) => (a.minTemp ?? 0) - (b.minTemp ?? 0) || a.id - b.id);
@@ -459,7 +485,9 @@
                 <div class="badges">
                   ${p.dead ? '<span class="badge dead">已故</span>' : ''}
                   ${parisBadge(p)}
-                  ${tempBadge(p.minTemp, p.wetTemp)}
+                  ${tempBadge(p.minTemp, p.maxTemp)}
+                  ${temperatureConfidenceBadge(p)}
+                  ${winterWaterBadge(p.winterWaterStop)}
                   <span class="badge ${p.status}">${p.status}</span>
                 </div>
               </div>
@@ -475,8 +503,9 @@
                 <tr>
                   <th>#</th>
                   <th>Plant Name / 中文名</th>
-                  <th>最低温 (干/湿)</th>
-                  <th>巴黎露天过冬</th>
+                  <th>最低/最高耐温</th>
+                  <th>巴黎冬季估算</th>
+                  <th>冬季彻底断水</th>
                   <th>Status</th>
                   <th>Photos (含实拍日期)</th>
                 </tr>
@@ -489,8 +518,9 @@
                       <strong>${escapeHtml(p.name)}</strong> ${p.dead ? '<span class="badge dead">已故</span>' : ''}
                       <div class="plant-zh">${escapeHtml(p.zh || '')}</div>
                     </td>
-                    <td>${tempBadge(p.minTemp, p.wetTemp)}</td>
+                    <td>${tempBadge(p.minTemp, p.maxTemp)} ${temperatureConfidenceBadge(p)}</td>
                     <td>${parisBadge(p)}</td>
+                    <td>${winterWaterBadge(p.winterWaterStop)}</td>
                     <td><span class="badge ${p.status}">${p.status}</span></td>
                     <td>
                       <div class="thumb-row">
@@ -513,9 +543,9 @@
         cConfirmed: count(p => p.status === 'Confirmed'),
         cGuessed: count(p => p.status === 'Guessed'),
         cUnknown: count(p => p.status === 'Unknown'),
-        cOutdoor: count(p => parisFor(p) === 'outdoor'),
         cShelter: count(p => parisFor(p) === 'shelter'),
         cIndoor: count(p => parisFor(p) === 'indoor'),
+        cParisUnknown: count(p => parisFor(p) === null),
         cHasPhoto: count(p => p.myPhotos && p.myPhotos.length > 0),
         cNoPhoto: count(p => !p.myPhotos || p.myPhotos.length === 0),
         cAlive: count(p => !p.dead),
