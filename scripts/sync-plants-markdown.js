@@ -50,6 +50,7 @@ const lines = [
   '- `family`：科；`genus`：属。未核实前为 `null`。',
   '- `nativeRange`：原生分布区；仅记录有明确来源支持的原生范围，未确认时为 `null`。GBIF 观察记录地点不直接等同于原生分布。',
   '- `winterWaterStop`：冬季休眠期间是否需要彻底断水；`true` = 是，`false` = 不要求彻底断水，`null` = 未核实。',
+  '- `rarity`：稀有度评分，范围 `1`–`5`（`5` = 最稀有），`null` = 尚未鉴定或未评级。',
   '- `careTip`：简短的植物养护建议；`null` = 尚未补充或核实。',
   '- 温度仅在有明确可靠来源时填写；`null` 表示本次核验未找到足够证据。',
   '  - 巴黎冬季估算只根据 `minTemp`：`minTemp ≤ -2°C` 标记为阳台需防雨/遮蔽，较高温度标记为冬季需入室；该估算不判断露天淋雨耐受。缺少 `minTemp` 时标为待评估。',
@@ -65,6 +66,7 @@ for (const plant of plants) {
   lines.push(`- 属（genus）：${plant.genus || '待核实'}`);
   lines.push(`- 原生分布区（nativeRange）：${plant.nativeRange || '待核实'}`);
   lines.push(`- 鉴定状态：${inline(plant.status)}`);
+  lines.push(`- 稀有度（rarity）：${Number.isFinite(plant.rarity) ? `${plant.rarity}/5` : '待定'}`);
   lines.push(`- 最低耐受温度（minTemp）：${temperature(plant.minTemp)}`);
   lines.push(`- 最高耐受温度（maxTemp）：${temperature(plant.maxTemp)}`);
   lines.push(`- 冬季是否彻底断水（winterWaterStop）：${winterWaterLabels[String(plant.winterWaterStop)] ?? '未核实'}`);

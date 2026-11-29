@@ -178,6 +178,12 @@
     .badge.winter-water.unknown { background: var(--blue-soft); color: var(--blue); }
     .badge.p-shelter { background: var(--warn-soft); color: var(--warn); }
     .badge.p-indoor { background: var(--err-soft); color: var(--err); }
+    .badge.r-1 { background: rgba(107, 114, 128, 0.14); color: var(--muted); }
+    .badge.r-2 { background: var(--accent-soft); color: var(--accent); }
+    .badge.r-3 { background: var(--blue-soft); color: var(--blue); }
+    .badge.r-4 { background: #ede9fe; color: #6d28d9; }
+    .badge.r-5 { background: #fef3c7; color: #b45309; border: 1px solid rgba(217, 119, 6, 0.35); }
+    .badge.r-unknown { background: rgba(107, 114, 128, 0.14); color: var(--muted); }
     .badge.dead { background: rgba(107, 114, 128, 0.2); color: #6b7280; }
     .card.dead .plant-name, .card.dead .plant-zh { color: var(--muted); }
     .photo-box.mine.dead { border-color: #9ca3af; }
@@ -186,6 +192,8 @@
     @media (prefers-color-scheme: dark) {
       .badge.t-hardy { background: rgba(59, 130, 246, 0.2); color: #93c5fd; }
       .badge.t-cool { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; }
+      .badge.r-4 { background: rgba(139, 92, 246, 0.22); color: #c4b5fd; }
+      .badge.r-5 { background: rgba(245, 158, 11, 0.2); color: #fbbf24; border-color: rgba(251, 191, 36, 0.35); }
     }
     select.sort-select {
       padding: 6px 10px;
@@ -246,27 +254,6 @@
     }
     .photo-box:hover img { transform: scale(1.05); }
 
-    /* Table View */
-    .table-wrap {
-      overflow-x: auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-    }
-    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
-    th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: middle; }
-    th { background: var(--bg); font-weight: 600; color: var(--muted); font-size: 0.8rem; }
-    tr:last-child td { border-bottom: none; }
-    .thumb-row { display: flex; gap: 6px; }
-    .thumb-row img {
-      width: 64px;
-      height: 64px;
-      object-fit: cover;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      cursor: zoom-in;
-    }
-
     /* Lightbox */
     .lightbox {
       position: fixed;
@@ -322,10 +309,11 @@
           <input id="searchInput" type="search" placeholder="搜索编号、学名、中文名、科属、分布区、养护或实拍日期..." />
           <select id="sortSelect" class="sort-select">
             <option value="id">按编号排序 (#)</option>
+            <option value="rarity-desc">按稀有度（最稀有在前）</option>
+            <option value="rarity-asc">按稀有度（最常见在前）</option>
             <option value="temp-desc">按最低耐温（最不耐寒在前）</option>
             <option value="temp-asc">按最低耐温（最耐寒在前）</option>
           </select>
-          <button id="viewToggle" class="pill">Table View</button>
         </div>
       </div>
       <div class="controls">
@@ -334,6 +322,7 @@
           <button class="pill" data-filter="Confirmed">Confirmed (<span id="cConfirmed">0</span>)</button>
           <button class="pill" data-filter="Guessed">Guessed (<span id="cGuessed">0</span>)</button>
           <button class="pill" data-filter="Unknown">Unknown (<span id="cUnknown">0</span>)</button>
+          <button class="pill" data-filter="rare">高稀有 ★4–5 (<span id="cRare">0</span>)</button>
           <button class="pill" data-filter="hardy">耐严寒 ≤-8°C (<span id="cHardy">0</span>)</button>
           <button class="pill" data-filter="paris-shelter">需防雨/遮蔽 (<span id="cShelter">0</span>)</button>
           <button class="pill" data-filter="paris-indoor">冬季需入室 (<span id="cIndoor">0</span>)</button>
@@ -369,7 +358,6 @@
 
     let activeFilter = 'all';
     let searchQuery = '';
-    let viewMode = 'grid';
     let sortMode = 'id';
 
     function tempBadge(min, max) {
@@ -392,6 +380,21 @@
         unknown: '尚无可靠依据确认冬季是否需要彻底断水'
       };
       return `<span class="badge winter-water ${state}" title="${descriptions[state]}">冬季彻底断水：${labels[state]}</span>`;
+    }
+
+    function rarityBadge(r) {
+      if (!Number.isFinite(r) || r < 1 || r > 5) {
+        return '<span class="badge r-unknown" title="稀有度待定">★?</span>';
+      }
+      const labels = {
+        1: '常见',
+        2: '较常见',
+        3: '中等',
+        4: '较稀有',
+        5: '极稀有'
+      };
+      const label = labels[r] || '';
+      return `<span class="badge r-${r}" title="稀有度 ${r}/5（${label}）">★${r}</span>`;
     }
 
     function parisFor(plant) {
@@ -433,12 +436,14 @@
         if (activeFilter === 'no-photo' && (p.myPhotos && p.myPhotos.length)) return false;
         if (activeFilter === 'alive' && p.dead) return false;
         if (activeFilter === 'dead' && !p.dead) return false;
+        if (activeFilter === 'rare' && !(Number.isFinite(p.rarity) && p.rarity >= 4)) return false;
         if (['Confirmed','Guessed','Unknown'].includes(activeFilter) && p.status !== activeFilter) return false;
         if (q) {
           const dates = (p.myPhotos || []).map(x => x.date).join(' ');
           const deadTxt = p.dead ? '已故 已死 死了 dead rip' : '';
           const waterTxt = p.winterWaterStop === true ? '冬季彻底断水 断水' : p.winterWaterStop === false ? '冬季可少水 不要求断水' : '';
-          const hay = `#${p.id} ${p.name} ${p.zh || ''} ${p.family || ''} ${p.genus || ''} ${p.nativeRange || ''} ${p.careTip || ''} ${p.status} ${dates} ${deadTxt} ${waterTxt} ${p.minTemp}°c ${p.maxTemp}°c`.toLowerCase();
+          const rarityTxt = Number.isFinite(p.rarity) ? `稀有度 ★${p.rarity}` : '';
+          const hay = `#${p.id} ${p.name} ${p.zh || ''} ${p.family || ''} ${p.genus || ''} ${p.nativeRange || ''} ${p.careTip || ''} ${p.status} ${dates} ${deadTxt} ${waterTxt} ${rarityTxt} ${p.minTemp}°c ${p.maxTemp}°c`.toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
@@ -448,6 +453,10 @@
         filtered = [...filtered].sort((a, b) => (b.minTemp ?? 0) - (a.minTemp ?? 0) || a.id - b.id);
       } else if (sortMode === 'temp-asc') {
         filtered = [...filtered].sort((a, b) => (a.minTemp ?? 0) - (b.minTemp ?? 0) || a.id - b.id);
+      } else if (sortMode === 'rarity-desc') {
+        filtered = [...filtered].sort((a, b) => (b.rarity ?? -1) - (a.rarity ?? -1) || a.id - b.id);
+      } else if (sortMode === 'rarity-asc') {
+        filtered = [...filtered].sort((a, b) => (a.rarity ?? 99) - (b.rarity ?? 99) || a.id - b.id);
       }
 
       const root = document.getElementById('content');
@@ -469,8 +478,7 @@
         return list;
       }
 
-      if (viewMode === 'grid') {
-        root.innerHTML = '<div class="grid">' + filtered.map(p => {
+      root.innerHTML = '<div class="grid">' + filtered.map(p => {
           const photos = getAllPhotos(p);
           const cls = photos.length >= 4 ? 'quad' : photos.length === 3 ? 'multi' : photos.length === 2 ? 'duo' : 'single';
           const imgsHtml = photos.map(ph => {
@@ -498,6 +506,7 @@
                 </div>
                 <div class="badges">
                   ${p.dead ? '<span class="badge dead">已故</span>' : ''}
+                  ${rarityBadge(p.rarity)}
                   ${parisBadge(p)}
                   ${tempBadge(p.minTemp, p.maxTemp)}
                   ${winterWaterBadge(p.winterWaterStop)}
@@ -509,53 +518,6 @@
             </article>
           `;
         }).join('') + '</div>';
-      } else {
-        root.innerHTML = `
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th>#</th>
-                  <th>Plant Name / 中文名</th>
-                  <th>科 / 属 / 原生分布区</th>
-                  <th>最低/最高耐温</th>
-                  <th>巴黎冬季估算</th>
-                  <th>冬季彻底断水</th>
-                  <th>养护建议</th>
-                  <th>Status</th>
-                  <th>Photos (含实拍日期)</th>
-                </tr>
-              </thead>
-              <tbody>
-                ${filtered.map(p => `
-                  <tr>
-                    <td><span class="plant-id">#${p.id}</span></td>
-                    <td>
-                      <strong>${escapeHtml(p.name)}</strong> ${p.dead ? '<span class="badge dead">已故</span>' : ''}
-                      <div class="plant-zh">${escapeHtml(p.zh || '')}</div>
-                    </td>
-                    <td>
-                      科：${escapeHtml(p.family || '待核实')}<br />
-                      属：${escapeHtml(p.genus || '待核实')}<br />
-                      原生分布区：${escapeHtml(p.nativeRange || '待核实')}
-                    </td>
-                    <td>${tempBadge(p.minTemp, p.maxTemp)}</td>
-                    <td>${parisBadge(p)}</td>
-                    <td>${winterWaterBadge(p.winterWaterStop)}</td>
-                    <td>${escapeHtml(p.careTip || '待补充/核实')}</td>
-                    <td><span class="badge ${p.status}">${p.status}</span></td>
-                    <td>
-                      <div class="thumb-row">
-                        ${getAllPhotos(p).map(ph => `<img src="${ph.url}" title="${ph.mine ? '实拍 ' + ph.date + (p.dead ? ' · 已故' : '') : '参考图'}" style="${ph.mine ? (p.dead ? 'border:2px solid #9ca3af;filter:grayscale(100%);opacity:0.85' : 'border:2px solid var(--accent)') : ''}" alt="${escapeHtml(p.name)}" loading="lazy" onclick="openLb('${ph.url}', '#${p.id} ${escapeHtml(p.zh)} · ${escapeHtml(p.name)}${ph.mine ? ' (实拍 ' + ph.date + (p.dead ? ' · 已故' : '') + ')' : ''}')" />`).join('')}
-                      </div>
-                    </td>
-                  </tr>
-                `).join('')}
-              </tbody>
-            </table>
-          </div>
-        `;
-      }
     }
 
     function updateCounts() {
@@ -565,6 +527,7 @@
         cConfirmed: count(p => p.status === 'Confirmed'),
         cGuessed: count(p => p.status === 'Guessed'),
         cUnknown: count(p => p.status === 'Unknown'),
+        cRare: count(p => Number.isFinite(p.rarity) && p.rarity >= 4),
         cHardy: count(p => Number.isFinite(p.minTemp) && p.minTemp <= -8),
         cShelter: count(p => parisFor(p) === 'shelter'),
         cIndoor: count(p => parisFor(p) === 'indoor'),
@@ -612,12 +575,6 @@
 
     document.getElementById('sortSelect').addEventListener('change', e => {
       sortMode = e.target.value;
-      render();
-    });
-
-    document.getElementById('viewToggle').addEventListener('click', e => {
-      viewMode = viewMode === 'grid' ? 'table' : 'grid';
-      e.target.textContent = viewMode === 'grid' ? 'Table View' : 'Card View';
       render();
     });
 
