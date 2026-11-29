@@ -23,7 +23,6 @@
 - `winterWaterStop`：冬季休眠期间是否需要彻底断水；`true` = 是，`false` = 不要求彻底断水，`null` = 未核实。
 - `careTip`：简短的植物养护建议；`null` = 尚未补充或核实。
 - 温度仅在有明确可靠来源时填写；`null` 表示本次核验未找到足够证据。
-- 温度证据覆盖：高 = 每项已填写温度至少两条不同链接来源；中 = 每项至少一条；低 = 来源只覆盖部分已填写温度；未核实 = 没有已核实来源。此指标不自动判断来源间是否一致。
   - 巴黎冬季估算只根据 `minTemp`：`minTemp ≤ -2°C` 标记为阳台需防雨/遮蔽，较高温度标记为冬季需入室；该估算不判断露天淋雨耐受。缺少 `minTemp` 时标为待评估。
 - 实拍照片保留照片日期和本地路径；参考图片保留原始 URL。温度为摄氏度。
 
@@ -37,7 +36,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：未核实（null）
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：全日照，使用疏松砂质或碎石、排水良好的介质；耐旱耐热，冬季避免介质长期潮湿或积水。
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：待评估（最低温数据不足）
@@ -62,7 +60,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：未核实（null）
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：全日照，使用排水良好的贫瘠土壤；耐旱，避免积水。
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：待评估（最低温数据不足）
@@ -87,7 +84,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：中
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：全日照至半阴，炎热地区避开正午烈日；使用排水良好的介质，浇透后等土壤干透再浇。
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -112,7 +108,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：未核实（null）
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：全日照，使用排水良好的贫瘠土壤；耐旱，避免积水。
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：待评估（最低温数据不足）
@@ -136,7 +131,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：未核实（null）
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：明亮光照，使用排水良好的土壤；土壤干后适量浇水，秋末至冬末减少浇水。
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：待评估（最低温数据不足）
@@ -160,7 +154,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -185,7 +178,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -210,7 +202,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -234,7 +225,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -259,7 +249,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -284,7 +273,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -309,7 +297,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -334,7 +321,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -359,7 +345,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -384,7 +369,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -409,7 +393,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -434,7 +417,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -459,7 +441,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -484,7 +465,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -509,7 +489,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -534,7 +513,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -559,7 +537,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -584,7 +561,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -608,7 +584,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -633,7 +608,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -658,7 +632,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -683,7 +656,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -708,7 +680,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -732,7 +703,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -757,7 +727,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -782,7 +751,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -807,7 +775,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -832,7 +799,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -857,7 +823,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -882,7 +847,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -906,7 +870,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -931,7 +894,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -956,7 +918,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -981,7 +942,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1006,7 +966,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1031,7 +990,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1056,7 +1014,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1082,7 +1039,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1107,7 +1063,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1132,7 +1087,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1157,7 +1111,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-4°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -1182,7 +1135,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1207,7 +1159,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-5°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -1232,7 +1183,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1257,7 +1207,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1281,7 +1230,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-8°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -1306,7 +1254,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1330,7 +1277,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -1355,7 +1301,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1380,7 +1325,6 @@
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1404,7 +1348,6 @@
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：-4°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -1428,7 +1371,6 @@
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1452,7 +1394,6 @@
 - 鉴定状态：`Unknown`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1476,7 +1417,6 @@
 - 鉴定状态：`Unknown`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1500,7 +1440,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1525,7 +1464,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -1550,7 +1488,6 @@
 - 鉴定状态：`Unknown`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1574,7 +1511,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1599,7 +1535,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-10°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -1624,7 +1559,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -1649,7 +1583,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1674,7 +1607,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1698,7 +1630,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1723,7 +1654,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1748,7 +1678,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1773,7 +1702,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1798,7 +1726,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1823,7 +1750,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1848,7 +1774,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1873,7 +1798,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1898,7 +1822,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1923,7 +1846,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1948,7 +1870,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-4°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -1973,7 +1894,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -1998,7 +1918,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-10°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -2023,7 +1942,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-20°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -2048,7 +1966,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-20°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -2073,7 +1990,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-20°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -2098,7 +2014,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2123,7 +2038,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -2148,7 +2062,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2172,7 +2085,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2197,7 +2109,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2222,7 +2133,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2247,7 +2157,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2271,7 +2180,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：7°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2296,7 +2204,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2321,7 +2228,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2346,7 +2252,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2371,7 +2276,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2396,7 +2300,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2421,7 +2324,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2445,7 +2347,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-5°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -2470,7 +2371,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2495,7 +2395,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2520,7 +2419,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2545,7 +2443,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2570,7 +2467,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2594,7 +2490,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2619,7 +2514,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2644,7 +2538,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-25°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -2669,7 +2562,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2694,7 +2586,6 @@
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2719,7 +2610,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2744,7 +2634,6 @@
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2769,7 +2658,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2794,7 +2682,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-10°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -2819,7 +2706,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -2844,7 +2730,6 @@
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -2868,7 +2753,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -2892,7 +2776,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-4°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -2916,7 +2799,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-15°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -2941,7 +2823,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -2965,7 +2846,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -2989,7 +2869,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -3013,7 +2892,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -3038,7 +2916,6 @@
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -3062,7 +2939,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -3086,7 +2962,6 @@
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -3110,7 +2985,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -3135,7 +3009,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-4°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -3160,7 +3033,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -3184,7 +3056,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -3208,7 +3079,6 @@
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
@@ -3233,7 +3103,6 @@
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
@@ -3257,7 +3126,6 @@
 - 鉴定状态：`Unknown`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
 - 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室

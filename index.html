@@ -155,10 +155,6 @@
     .badge.t-cool { background: #e0f2fe; color: #0369a1; }
     .badge.t-mild { background: var(--warn-soft); color: var(--warn); }
     .badge.t-warm { background: var(--err-soft); color: var(--err); }
-    .badge.temp-confidence.high { background: var(--accent-soft); color: var(--accent); }
-    .badge.temp-confidence.medium { background: var(--blue-soft); color: var(--blue); }
-    .badge.temp-confidence.low,
-    .badge.temp-confidence.unverified { background: var(--warn-soft); color: var(--warn); }
     .badge.winter-water.yes { background: var(--warn-soft); color: var(--warn); }
     .badge.winter-water.no { background: var(--accent-soft); color: var(--accent); }
     .badge.winter-water.unknown { background: var(--blue-soft); color: var(--blue); }
@@ -352,7 +348,6 @@
   </div>
 
   <script src="paris-classification.js"></script>
-  <script src="temperature-confidence.js"></script>
   <script>
     let PLANTS = [];
 
@@ -371,18 +366,6 @@
       const fmin = hasMin ? format(min) : '待核实';
       const fmax = hasMax ? format(max) : '待核实';
       return `<span class="badge ${cls}" title="最低耐温 ${fmin} / 最高耐温 ${fmax}">最低 ${fmin} · 最高 ${fmax}</span>`;
-    }
-
-    function temperatureConfidenceBadge(plant) {
-      const level = getTemperatureConfidence(plant);
-      const labels = { high: '高', medium: '中', low: '低', unverified: '未核实' };
-      const descriptions = {
-        high: '每项已填写温度至少有两条不同链接来源；不代表来源之间已自动核对',
-        medium: '每项已填写温度至少有一条来源',
-        low: '来源只覆盖部分已填写的温度数据',
-        unverified: '尚无已核实的温度来源'
-      };
-      return `<span class="badge temp-confidence ${level}" title="${descriptions[level]}">证据覆盖 ${labels[level]}</span>`;
     }
 
     function winterWaterBadge(value) {
@@ -498,7 +481,6 @@
                   ${p.dead ? '<span class="badge dead">已故</span>' : ''}
                   ${parisBadge(p)}
                   ${tempBadge(p.minTemp, p.maxTemp)}
-                  ${temperatureConfidenceBadge(p)}
                   ${winterWaterBadge(p.winterWaterStop)}
                   <span class="badge ${p.status}">${p.status}</span>
                 </div>
@@ -538,7 +520,7 @@
                       属：${escapeHtml(p.genus || '待核实')}<br />
                       原生分布区：${escapeHtml(p.nativeRange || '待核实')}
                     </td>
-                    <td>${tempBadge(p.minTemp, p.maxTemp)} ${temperatureConfidenceBadge(p)}</td>
+                    <td>${tempBadge(p.minTemp, p.maxTemp)}</td>
                     <td>${parisBadge(p)}</td>
                     <td>${winterWaterBadge(p.winterWaterStop)}</td>
                     <td>${escapeHtml(p.careTip || '待补充/核实')}</td>

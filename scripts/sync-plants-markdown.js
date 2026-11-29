@@ -3,7 +3,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const classifyParis = require('../paris-classification.js');
-const getTemperatureConfidence = require('../temperature-confidence.js');
 
 const root = path.resolve(__dirname, '..');
 const plantsPath = path.join(root, 'plants.json');
@@ -21,12 +20,6 @@ const parisFor = plant => classifyParis(plant.minTemp);
 const parisLabels = {
   shelter: '阳台需防雨/遮蔽',
   indoor: '冬季需入室'
-};
-const temperatureConfidenceLabels = {
-  high: '高',
-  medium: '中',
-  low: '低',
-  unverified: '未核实'
 };
 const winterWaterLabels = {
   true: '是',
@@ -59,7 +52,6 @@ const lines = [
   '- `winterWaterStop`：冬季休眠期间是否需要彻底断水；`true` = 是，`false` = 不要求彻底断水，`null` = 未核实。',
   '- `careTip`：简短的植物养护建议；`null` = 尚未补充或核实。',
   '- 温度仅在有明确可靠来源时填写；`null` 表示本次核验未找到足够证据。',
-  '- 温度证据覆盖：高 = 每项已填写温度至少两条不同链接来源；中 = 每项至少一条；低 = 来源只覆盖部分已填写温度；未核实 = 没有已核实来源。此指标不自动判断来源间是否一致。',
   '  - 巴黎冬季估算只根据 `minTemp`：`minTemp ≤ -2°C` 标记为阳台需防雨/遮蔽，较高温度标记为冬季需入室；该估算不判断露天淋雨耐受。缺少 `minTemp` 时标为待评估。',
   '- 实拍照片保留照片日期和本地路径；参考图片保留原始 URL。温度为摄氏度。',
   ''
@@ -75,7 +67,6 @@ for (const plant of plants) {
   lines.push(`- 鉴定状态：${inline(plant.status)}`);
   lines.push(`- 最低耐受温度（minTemp）：${temperature(plant.minTemp)}`);
   lines.push(`- 最高耐受温度（maxTemp）：${temperature(plant.maxTemp)}`);
-  lines.push(`- 温度证据覆盖：${temperatureConfidenceLabels[getTemperatureConfidence(plant)]}`);
   lines.push(`- 冬季是否彻底断水（winterWaterStop）：${winterWaterLabels[String(plant.winterWaterStop)] ?? '未核实'}`);
   lines.push(`- 养护建议（careTip）：${plant.careTip || '待补充/核实'}`);
   const paris = parisFor(plant);
