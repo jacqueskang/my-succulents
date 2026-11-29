@@ -110,6 +110,24 @@
       grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
       gap: 16px;
     }
+    @media (max-width: 768px) {
+      .container { padding: 10px 12px 36px; }
+      header { padding: 8px 0; margin-bottom: 12px; }
+      .header-top { gap: 8px; margin-bottom: 8px; }
+      h1 { font-size: 1.15rem; }
+      .right-controls { width: 100%; }
+      input[type="search"] { flex: 1 1 100%; width: 100%; }
+      .filters {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding-bottom: 2px;
+      }
+      .filters::-webkit-scrollbar { display: none; }
+      button.pill { flex-shrink: 0; padding: 5px 10px; font-size: 0.78rem; }
+      .grid { grid-template-columns: 1fr; gap: 12px; }
+    }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -300,12 +318,6 @@
   <div class="container">
     <header>
       <div class="header-top">
-        <div>
-          <h1>Les Succulentes de Jacques</h1>
-          <div class="subtitle">
-            <span id="summaryText">Loading plant data...</span>
-          </div>
-        </div>
         <div class="right-controls">
           <input id="searchInput" type="search" placeholder="搜索编号、学名、中文名、科属、分布区、养护或实拍日期..." />
           <select id="sortSelect" class="sort-select">
@@ -567,8 +579,6 @@
       Object.entries(counts).forEach(([id, value]) => {
         document.getElementById(id).textContent = value;
       });
-      document.getElementById('summaryText').textContent =
-        `${PLANTS.length} plants (${counts.cConfirmed} Confirmed, ${counts.cGuessed} Guessed, ${counts.cUnknown} Unknown)`;
     }
 
     async function loadPlants() {

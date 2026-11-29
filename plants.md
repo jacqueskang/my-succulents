@@ -1456,16 +1456,16 @@
 
 ## Plant #61
 
-- 学名：`Aloe aculeata`
-- 中文名：锐刺芦荟（刺座芦荟）
+- 学名：`Aloe marlothii`
+- 中文名：山地芦荟（马氏芦荟）
 - 科（family）：Asphodelaceae
 - 属（genus）：Aloe
-- 原生分布区（nativeRange）：博茨瓦纳、南非、津巴布韦
+- 原生分布区（nativeRange）：博茨瓦纳、莫桑比克、南非、斯威士兰、津巴布韦
 - 鉴定状态：`Confirmed`
-- 最低耐受温度（minTemp）：-2°C
-- 最高耐受温度（maxTemp）：38°C
+- 最低耐受温度（minTemp）：-4°C
+- 最高耐受温度（maxTemp）：40°C
 - 冬季是否彻底断水（winterWaterStop）：否
-- 养护建议（careTip）：全日照且通风良好，高颗粒透水土；冬季入室或防雨过冬，低于 10°C 时几乎断水（仅干燥暖气房每月极少补水），忌冷湿闷热。
+- 养护建议（careTip）：全日照（促成强壮棘刺与紧凑莲座），高颗粒排水土；干土短时可耐微霜但极忌冷湿烂根，冬季入室或防雨控水（约每月极少补水防皱）。
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1475,8 +1475,8 @@
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/61.jpg`
 - 参考图片：
-  - `https://inaturalist-open-data.s3.amazonaws.com/photos/14593494/large.jpeg`
-  - `https://static.inaturalist.org/photos/489206691/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/200234980/large.jpeg`
+  - `https://static.inaturalist.org/photos/160042805/large.jpeg`
 
 ## Plant #62
 
