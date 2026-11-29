@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Les Succulentes de Jacques</title>
+  <style>
+    :root {
+      --bg: #f6f7f4;
+      --card: #ffffff;
+      --text: #1f2923;
+      --muted: #647067;
+      --border: #dfe4dd;
+      --accent: #2e7d52;
+      --accent-soft: #e6f4ec;
+      --warn: #b45309;
+      --warn-soft: #fef3c7;
+      --err: #b91c1c;
+      --err-soft: #fee2e2;
+      --blue: #1d4ed8;
+      --blue-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121614;
+        --card: #1a201d;
+        --text: #eef2ef;
+        --muted: #9aa79f;
+        --border: #2b3530;
+        --accent: #4ade80;
+        --accent-soft: rgba(74, 222, 128, 0.14);
+        --warn: #fbbf24;
+        --warn-soft: rgba(251, 191, 36, 0.14);
+        --err: #f87171;
+        --err-soft: rgba(248, 113, 113, 0.14);
+        --blue: #60a5fa;
+        --blue-soft: rgba(96, 165, 250, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    .container { max-width: 1320px; margin: 0 auto; padding: 16px 20px 48px; }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0 12px;
+      margin-bottom: 20px;
+    }
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0; font-size: 1.35rem; font-weight: 700; }
+    .subtitle { font-size: 0.85rem; color: var(--muted); margin-top: 2px; }
+    .subtitle a { color: var(--accent); text-decoration: none; }
+    .subtitle a:hover { text-decoration: underline; }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .filters { display: flex; flex-wrap: wrap; gap: 6px; }
+    button.pill {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    button.pill:hover { border-color: var(--accent); }
+    button.pill.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .right-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    input[type="search"] {
+      padding: 7px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--card);
+      color: var(--text);
+      font-size: 0.85rem;
+      width: 240px;
+    }
+    input[type="search"]:focus { outline: none; border-color: var(--accent); }
+
+    /* Grid View */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .card-title-wrap { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+    .plant-id {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      color: var(--muted);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 5px;
+      flex-shrink: 0;
+    }
+    .plant-name { font-size: 0.96rem; font-weight: 600; word-break: break-word; }
+    .plant-zh { font-size: 0.82rem; color: var(--muted); margin-top: 2px; }
+    .badges { display: flex; align-items: center; gap: 5px; flex-shrink: 0; flex-wrap: wrap; justify-content: flex-end; }
+    .badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .badge.Confirmed { background: var(--accent-soft); color: var(--accent); }
+    .badge.Guessed { background: var(--warn-soft); color: var(--warn); }
+    .badge.Unknown { background: var(--err-soft); color: var(--err); }
+    .badge.date { background: var(--blue-soft); color: var(--blue); }
+    .badge.t-hardy { background: #dbeafe; color: #1e40af; }
+    .badge.t-cool { background: #e0f2fe; color: #0369a1; }
+    .badge.t-mild { background: var(--warn-soft); color: var(--warn); }
+    .badge.t-warm { background: var(--err-soft); color: var(--err); }
+    .badge.p-outdoor { background: var(--accent-soft); color: var(--accent); }
+    .badge.p-shelter { background: var(--warn-soft); color: var(--warn); }
+    .badge.p-indoor { background: var(--err-soft); color: var(--err); }
+    .badge.dead { background: rgba(107, 114, 128, 0.2); color: #6b7280; }
+    .card.dead .plant-name, .card.dead .plant-zh { color: var(--muted); }
+    .photo-box.mine.dead { border-color: #9ca3af; }
+    .photo-box.mine.dead img { filter: grayscale(100%); opacity: 0.85; }
+    .photo-box.mine.dead .my-tag { background: #6b7280; }
+    @media (prefers-color-scheme: dark) {
+      .badge.t-hardy { background: rgba(59, 130, 246, 0.2); color: #93c5fd; }
+      .badge.t-cool { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; }
+    }
+    select.sort-select {
+      padding: 6px 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--card);
+      color: var(--text);
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    .photos {
+      display: grid;
+      gap: 6px;
+    }
+    .photos.duo { grid-template-columns: repeat(2, 1fr); }
+    .photos.multi { grid-template-columns: repeat(3, 1fr); }
+    .photos.quad { grid-template-columns: repeat(4, 1fr); }
+    .photo-box.mine { border: 2px solid var(--accent); }
+    .my-tag {
+      position: absolute;
+      top: 4px;
+      left: 4px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.65rem;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 4px;
+      pointer-events: none;
+    }
+    .photos.single { grid-template-columns: 1fr; }
+    .photo-box {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      cursor: zoom-in;
+    }
+    .photos.single .photo-box { aspect-ratio: 4 / 3; }
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.2s;
+    }
+    .photo-box:hover img { transform: scale(1.05); }
+
+    /* Table View */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: middle; }
+    th { background: var(--bg); font-weight: 600; color: var(--muted); font-size: 0.8rem; }
+    tr:last-child td { border-bottom: none; }
+    .thumb-row { display: flex; gap: 6px; }
+    .thumb-row img {
+      width: 64px;
+      height: 64px;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      cursor: zoom-in;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(0, 0, 0, 0.86);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .lightbox.open { display: flex; }
+    .lb-inner {
+      max-width: 92vw;
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    .lb-inner img {
+      max-width: 90vw;
+      max-height: 80vh;
+      object-fit: contain;
+      border-radius: 10px;
+      background: #000;
+    }
+    .lb-bar {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      color: #fff;
+      font-size: 0.88rem;
+    }
+    .lb-bar a { color: #86efac; }
+    .lb-bar button {
+      background: rgba(255, 255, 255, 0.18);
+      color: #fff;
+      border: none;
+      padding: 5px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .lb-bar button:hover { background: rgba(255, 255, 255, 0.3); }
+    .empty { text-align: center; padding: 48px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-top">
+        <div>
+          <h1>Les Succulentes de Jacques</h1>
+          <div class="subtitle">
+            <span id="summaryText">110 plants (102 Confirmed, 5 Guessed, 3 Unknown)</span>
+          </div>
+        </div>
+        <div class="right-controls">
+          <input id="searchInput" type="search" placeholder="搜索编号、中文名、学名或实拍日期..." />
+          <select id="sortSelect" class="sort-select">
+            <option value="id">按编号排序 (#)</option>
+            <option value="wet-desc">按湿冷耐受（最怕湿冷在前）</option>
+            <option value="wet-asc">按湿冷耐受（最耐湿冷在前）</option>
+            <option value="temp-desc">按干冷耐受（最怕冷在前）</option>
+            <option value="temp-asc">按干冷耐受（最耐寒在前）</option>
+          </select>
+          <button id="viewToggle" class="pill">Table View</button>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="filters" id="filterBar">
+          <button class="pill active" data-filter="all">All (<span id="cAll">110</span>)</button>
+          <button class="pill" data-filter="Confirmed">Confirmed (<span id="cConfirmed">102</span>)</button>
+          <button class="pill" data-filter="Guessed">Guessed (<span id="cGuessed">5</span>)</button>
+          <button class="pill" data-filter="Unknown">Unknown (<span id="cUnknown">3</span>)</button>
+          <button class="pill" data-filter="paris-outdoor">巴黎露养可过冬 (8)</button>
+          <button class="pill" data-filter="paris-shelter">防雨可过冬 (21)</button>
+          <button class="pill" data-filter="paris-indoor">冬季需入室 (81)</button>
+          <button class="pill" data-filter="has-photo">有实拍 (85)</button>
+          <button class="pill" data-filter="no-photo">缺实拍 (25)</button>
+          <button class="pill" data-filter="alive">在养 (104)</button>
+          <button class="pill" data-filter="dead">已故 (6)</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="content"></main>
+  </div>
+
+  <div id="lightbox" class="lightbox" onclick="closeLb()">
+    <div class="lb-inner" onclick="event.stopPropagation()">
+      <img id="lbImg" src="" alt="" />
+      <div class="lb-bar">
+        <span id="lbTitle"></span>
+        <a id="lbLink" href="#" target="_blank" rel="noopener">Open original</a>
+        <button onclick="closeLb()">Close (Esc)</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PLANTS = [
+      { id: 1, name: "Delosperma cooperi", zh: "露子花 / 紫花日中花", status: "Confirmed", minTemp: -15, wetTemp: -10, paris: "outdoor", myPhotos: [{ url: "photos/1.jpg", date: "2022-09" }], images: ["https://static.inaturalist.org/photos/585366703/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/628536207/large.jpg"] },
+      { id: 2, name: "Sedum palmeri", zh: "薄化妆", status: "Confirmed", minTemp: -10, wetTemp: -8, paris: "outdoor", myPhotos: [{ url: "photos/2.jpg", date: "2022-09" }], images: ["https://static.inaturalist.org/photos/64317787/large.jpeg", "https://static.inaturalist.org/photos/14614332/large.jpeg"] },
+      { id: 3, name: "Crassula perforata", zh: "星乙女 / 钱串景天", status: "Confirmed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/3.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/15819431/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/15143559/large.jpg"] },
+      { id: 4, name: "Sedum stahlii", zh: "珊瑚珠", status: "Confirmed", minTemp: -2, wetTemp: 3, paris: "shelter", myPhotos: [{ url: "photos/4.jpg", date: "2022-09" }], images: ["https://static.inaturalist.org/photos/27621892/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/318968/large.jpg"] },
+      { id: 5, name: "Crassula ovata 'Obliqua'", zh: "斜叶玉树 / 斜叶花月", status: "Confirmed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/5.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/39359845/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/126892897/large.jpeg"] },
+      { id: 6, name: "Sedum commixtum", zh: "杂景天", status: "Confirmed", minTemp: -2, wetTemp: 3, paris: "shelter", myPhotos: [{ url: "photos/6.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/126667757/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/126667673/large.jpg"] },
+      { id: 7, name: "Sedum lucidum obesum", zh: "肥叶景天 / 胖叶景天", status: "Confirmed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/7.jpg", date: "2022-09" }], images: ["https://static.inaturalist.org/photos/109281686/large.jpeg", "https://static.inaturalist.org/photos/29061208/large.jpg"] },
+      { id: 8, name: "Zebra haworthia", zh: "条纹十二卷", status: "Confirmed", minTemp: 2, wetTemp: 7, paris: "indoor", myPhotos: [{ url: "photos/8.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/19240639/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/15904729/large.jpg"] },
+      { id: 9, name: "Kalanchoe daigremontiana", zh: "落地生根 / 宽叶不死鸟", status: "Confirmed", minTemp: 5, wetTemp: 8, paris: "indoor", myPhotos: [{ url: "photos/9.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/117767170/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/32866619/large.jpg"] },
+      { id: 10, name: "Echeveria albicans", zh: "白月影", status: "Confirmed", dead: true, minTemp: -2, wetTemp: 4, paris: "shelter", myPhotos: [{ url: "photos/10.jpg", date: "2022-08" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/9087424/large.jpeg", "https://static.inaturalist.org/photos/14385495/large.jpeg"] },
+      { id: 11, name: "Pachyphytum ‘Chiseled Stone’", zh: "千代田之松", status: "Confirmed", minTemp: -2, wetTemp: 4, paris: "shelter", myPhotos: [{ url: "photos/11.jpg", date: "2022-08" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/2947013/large.JPG", "https://inaturalist-open-data.s3.amazonaws.com/photos/19606749/large.jpeg"] },
+      { id: 12, name: "Echeveria Multicaulis", zh: "多茎莲 / 铜壶", status: "Confirmed", dead: true, minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/12.jpg", date: "2022-08" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/91653816/large.jpg", "https://static.inaturalist.org/photos/185852891/large.jpeg"] },
+      { id: 13, name: "Echeveria runyonii 'Topsy Turvy'", zh: "特玉莲", status: "Confirmed", minTemp: -2, wetTemp: 4, paris: "shelter", myPhotos: [{ url: "photos/13.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/170377081/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/471831942/large.jpeg"] },
+      { id: 14, name: "Schlumbergera truncata", zh: "蟹爪兰", status: "Confirmed", minTemp: 10, wetTemp: 12, paris: "indoor", myPhotos: [{ url: "photos/14.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/257014573/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/287978242/large.jpg"] },
+      { id: 15, name: "Cotyledon tomentosa", zh: "熊童子", status: "Confirmed", minTemp: 2, wetTemp: 6, paris: "indoor", myPhotos: [{ url: "photos/15.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/70322569/large.jpeg", "https://static.inaturalist.org/photos/110757371/large.jpeg"] },
+      { id: 16, name: "Curio rowleyanus", zh: "佛珠 / 情人泪", status: "Confirmed", minTemp: 5, wetTemp: 8, paris: "indoor", myPhotos: [{ url: "photos/16.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/16031262/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/52054758/large.jpg"] },
+      { id: 17, name: "Senecio serpens", zh: "蓝松 / 蓝粉笔", status: "Confirmed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/17.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/54147787/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/61383525/large.jpeg"] },
+      { id: 18, name: "Aeonium haworthii 'Kiwi'", zh: "夕映（法师）", status: "Confirmed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/18.jpg", date: "2022-08" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/67202481/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/3958320/large.JPG"] },
+      { id: 19, name: "Crassula schimperi ssp. phyturus", zh: "鱼尾青锁龙", status: "Confirmed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/19.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/245808950/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/223549258/large.jpeg"] },
+      { id: 20, name: "Sedum treleasei", zh: "天使之泪", status: "Confirmed", minTemp: -2, wetTemp: 3, paris: "shelter", myPhotos: [{ url: "photos/20.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/582261/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/582262/large.jpg"] },
+      { id: 21, name: "Crassula brevifolia", zh: "短叶青锁龙", status: "Confirmed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/21.jpg", date: "2022-08" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/15574094/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/15208994/large.jpg"] },
+      { id: 22, name: "Sedeveria 'Letizia'", zh: "蒂亚", status: "Confirmed", dead: true, minTemp: -2, wetTemp: 3, paris: "shelter", myPhotos: [{ url: "photos/22.jpg", date: "2022-08" }], images: ["https://static.inaturalist.org/photos/689770704/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/487524720/large.jpeg"] },
+      { id: 23, name: "Crassula perforata 'Conjuncta'", zh: "南十字星 / 博星", status: "Confirmed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/23.jpg", date: "2022-08" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/15819431/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/15143559/large.jpg"] },
+      { id: 24, name: "Cotyledon pendens", zh: "悬垂银波锦 / 吊钟银波锦", status: "Confirmed", minTemp: 2, wetTemp: 6, paris: "indoor", myPhotos: [{ url: "photos/24.jpg", date: "2022-08" }], images: ["https://static.inaturalist.org/photos/29648528/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/193507825/large.jpeg"] },
+      { id: 25, name: "Pachyphytum oviferum", zh: "星美人 / 桃美人", status: "Confirmed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/25.jpg", date: "2022-09" }], images: ["https://static.inaturalist.org/photos/5349903/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/70017431/large.jpeg"] },
+      { id: 26, name: "Haworthia cymbiformis", zh: "宝草", status: "Confirmed", minTemp: 2, wetTemp: 7, paris: "indoor", myPhotos: [{ url: "photos/26.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/110776235/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/15094490/large.jpg"] },
+      { id: 27, name: "Euphorbia trigona", zh: "彩云阁", status: "Confirmed", minTemp: 10, wetTemp: 12, paris: "indoor", myPhotos: [{ url: "photos/27.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/124102325/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/57631588/large.jpg"] },
+      { id: 28, name: "Crassula arborescens ssp. 'Blue Bird'", zh: "蓝鸟玉树 / 波叶银杏木", status: "Confirmed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/28.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/16001856/large.jpg", "https://static.inaturalist.org/photos/15118136/large.jpg"] },
+      { id: 29, name: "Crassula tetragona", zh: "方茎青锁龙 / 迷你松", status: "Confirmed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/29.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/19228835/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/76630418/large.jpg"] },
+      { id: 30, name: "Crassula muscosa 'Polpodacea'", zh: "若绿", status: "Confirmed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/30.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/154717643/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/29611351/large.jpeg"] },
+      { id: 31, name: "Sedum rubrotinctum", zh: "虹之玉", status: "Confirmed", minTemp: -2, wetTemp: 3, paris: "shelter", myPhotos: [{ url: "photos/31.jpg", date: "2022-09" }], images: ["https://static.inaturalist.org/photos/27621892/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/318968/large.jpg"] },
+      { id: 32, name: "Crassula rupestris", zh: "爱星 / 岩青锁龙", status: "Confirmed", minTemp: -2, wetTemp: 4, paris: "shelter", myPhotos: [{ url: "photos/32.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/67069055/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/42416562/large.jpeg"] },
+      { id: 33, name: "Crassula socialis", zh: "群生青锁龙 / 姬星青锁龙", status: "Confirmed", dead: true, minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/33.jpg", date: "2022-08" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/355458399/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/740151138/large.jpg"] },
+      { id: 34, name: "Echeveria prolifica", zh: "子持白莲", status: "Confirmed", minTemp: -2, wetTemp: 4, paris: "shelter", myPhotos: [{ url: "photos/34.jpg", date: "2022-08" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/4138717/large.JPG", "https://inaturalist-open-data.s3.amazonaws.com/photos/256155895/large.jpg"] },
+      { id: 35, name: "Crassula ovata 'Hummel's Sunset'", zh: "黄金花月 / 落日之雁", status: "Confirmed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/35.jpg", date: "2022-09" }], images: ["https://static.inaturalist.org/photos/391333752/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/765818606/large.jpg"] },
+      { id: 36, name: "Peperomia ferreyrae", zh: "开心豆椒草 / 塔椒草", status: "Confirmed", dead: true, minTemp: 10, wetTemp: 12, paris: "indoor", myPhotos: [{ url: "photos/36.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/46815058/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/184304819/large.jpeg"] },
+      { id: 37, name: "Haworthiopsis attenuata", zh: "条纹十二卷", status: "Confirmed", minTemp: 2, wetTemp: 7, paris: "indoor", myPhotos: [{ url: "photos/37.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/19240639/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/15904729/large.jpg"] },
+      { id: 38, name: "Gasteria 'Little Warty' (or Gasteria bicolor)", zh: "卧牛（小疣卧牛 / 恐龙掌）", status: "Confirmed", minTemp: 2, wetTemp: 7, paris: "indoor", myPhotos: [{ url: "photos/38.jpg", date: "2022-10" }], images: ["https://static.inaturalist.org/photos/70651845/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/15565091/large.jpg"] },
+      { id: 39, name: "Portulacaria afra", zh: "金枝玉叶", status: "Confirmed", minTemp: 2, wetTemp: 6, paris: "indoor", myPhotos: [{ url: "photos/39.jpg", date: "2022-11" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/15505436/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/15505439/large.jpg"] },
+      { id: 40, name: "Crassula 'Springtime'", zh: "春之梦 / 春之奇迹", status: "Confirmed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/40.jpg", date: "2022-11" }], images: ["https://static.inaturalist.org/photos/370236399/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/373740112/large.jpg"] },
+      { id: 41, name: "x Gasteraloe 'Flow'", zh: "鲨鱼掌芦荟（流光）", status: "Confirmed", minTemp: 0, wetTemp: 6, paris: "indoor", myPhotos: [{ url: "photos/41.jpg", date: "2022-10" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/107833764/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/169992279/large.jpeg"] },
+      { id: 42, name: "Echeveria 'Perle von Nürnberg'", zh: "紫珍珠（纽伦堡珍珠）", status: "Confirmed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/42.jpg", date: "2022-10" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/171228956/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/171228957/large.jpg"] },
+      { id: 43, name: "Portulacaria afra 'Variegata'", zh: "雅乐之舞", status: "Confirmed", minTemp: 5, wetTemp: 8, paris: "indoor", myPhotos: [{ url: "photos/43.jpg", date: "2022-10" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/45742410/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/705822818/large.jpg"] },
+      { id: 44, name: "Peperomia axillaris (or Peperomia dolabriformis)", zh: "斧叶椒草", status: "Confirmed", minTemp: 10, wetTemp: 12, paris: "indoor", myPhotos: [{ url: "photos/44.jpg", date: "2022-11" }], images: ["https://static.inaturalist.org/photos/198014917/large.jpg", "https://static.inaturalist.org/photos/100921380/large.jpg"] },
+      { id: 45, name: "Haworthiopsis limifolia", zh: "琉璃殿", status: "Confirmed", minTemp: 2, wetTemp: 7, paris: "indoor", myPhotos: [{ url: "photos/45.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/57397475/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/15418751/large.jpg"] },
+      { id: 46, name: "Echeveria pulidonis", zh: "花月夜", status: "Confirmed", minTemp: -4, wetTemp: 3, paris: "shelter", myPhotos: [{ url: "photos/46.jpg", date: "2022-09" }], images: ["https://static.inaturalist.org/photos/163034163/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/32925269/large.jpg"] },
+      { id: 47, name: "Dracaena angolensis (syn. Sansevieria cylindrica)", zh: "棒叶虎尾兰", status: "Confirmed", minTemp: 10, wetTemp: 12, paris: "indoor", myPhotos: [{ url: "photos/47.jpg", date: "2022-10" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/70512537/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/164919447/large.jpg"] },
+      { id: 48, name: "Sinocrassula yunnanensis", zh: "四马路 / 云南石莲", status: "Confirmed", dead: true, minTemp: -5, wetTemp: 2, paris: "shelter", myPhotos: [{ url: "photos/48.jpg", date: "2022-11" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/113363428/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/182153182/large.jpg"] },
+      { id: 49, name: "Kalanchoe humilis", zh: "虎纹伽蓝菜 / 沙漠惊奇", status: "Confirmed", minTemp: 5, wetTemp: 8, paris: "indoor", myPhotos: [{ url: "photos/49.jpg", date: "2022-11" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/63891360/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/437821484/large.jpeg"] },
+      { id: 50, name: "Crassula ovata 'Gollum'", zh: "吸财树 / 筒叶花月", status: "Confirmed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/50.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/39359845/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/126892897/large.jpeg"] },
+      { id: 51, name: "Graptopetalum paraguayense", zh: "胧月", status: "Confirmed", minTemp: -8, wetTemp: -5, paris: "outdoor", myPhotos: [{ url: "photos/51.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/118138316/large.jpg", "https://static.inaturalist.org/photos/43383441/large.jpg"] },
+      { id: 52, name: "Crassula arborescens subsp. undulatifolia", zh: "波叶玉树 / 蓝鸟玉树", status: "Confirmed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/52.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/16001856/large.jpg", "https://static.inaturalist.org/photos/15118136/large.jpg"] },
+      { id: 53, name: "x Graptoveria 'Pink Ruby'", zh: "红宝石 / 粉红宝石", status: "Confirmed", minTemp: -2, wetTemp: 4, paris: "shelter", myPhotos: [{ url: "photos/53.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/257507616/large.jpg", "https://static.inaturalist.org/photos/399627760/large.jpeg"] },
+      { id: 54, name: "Haworthia arachnoidea", zh: "曲水之宴 / 蛛丝十二卷", status: "Confirmed", minTemp: 0, wetTemp: 6, paris: "indoor", myPhotos: [{ url: "photos/54.jpg", date: "2022-11" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/44937180/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/277803144/large.jpg"] },
+      { id: 55, name: "Pachyphytum / x Pachyveria sp.", zh: "厚叶草属 / 厚叶莲属（待确认）", status: "Guessed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/55.jpg", date: "2022-09" }], images: ["photos/55.jpg"] },
+      { id: 56, name: "Aloe perfoliata", zh: "不夜城芦荟 / 圣诞芦荟（待确认）", status: "Guessed", minTemp: -4, wetTemp: 3, paris: "shelter", myPhotos: [{ url: "photos/56.jpg", date: "2022-10" }], images: ["photos/56.jpg"] },
+      { id: 57, name: "Crassula ovata", zh: "玉树 / 花月（待确认）", status: "Guessed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/57.jpg", date: "2022-09" }], images: ["photos/57.jpg"] },
+      { id: 58, name: "Unidentified (Glaucous rosette succulent)", zh: "未鉴定（白粉莲座多肉）", status: "Unknown", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/58.jpg", date: "2022-09" }], images: ["photos/58.jpg"] },
+      { id: 59, name: "Unidentified (Dark compact succulent)", zh: "未鉴定（暗色紧凑多肉）", status: "Unknown", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/59.jpg", date: "2022-09" }], images: ["photos/59.jpg"] },
+      { id: 60, name: "Euphorbia cv. 'Cocklebur'", zh: "铁甲丸（苏珊娜×铁甲杂交）", status: "Confirmed", minTemp: 5, wetTemp: 10, paris: "indoor", myPhotos: [{ url: "photos/60.jpg", date: "2022-11" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/665751107/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/318849208/large.jpeg"] },
+      { id: 61, name: "Aloe aculeata", zh: "锐刺芦荟（刺座芦荟）", status: "Confirmed", minTemp: -2, wetTemp: 3, paris: "shelter", myPhotos: [{ url: "photos/61.jpg", date: "2022-09" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/14593494/large.jpeg", "https://static.inaturalist.org/photos/489206691/large.jpeg"] },
+      { id: 62, name: "Unidentified (Echeveria / Graptoveria rosette)", zh: "未鉴定（拟石莲/风车莲属）", status: "Unknown", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/62.jpg", date: "2022-09" }], images: ["photos/62.jpg"] },
+      { id: 63, name: "Agave dragonis", zh: "龙舌兰·龙趾（龙之龙舌兰）", status: "Confirmed", minTemp: 0, wetTemp: 6, paris: "indoor", myPhotos: [], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/766681036/large.jpg", "https://static.inaturalist.org/photos/606863881/large.jpg"] },
+      { id: 64, name: "Agave victoriae-reginae 'Superba'", zh: "超级笹之雪（女王龙舌兰）", status: "Confirmed", minTemp: -10, wetTemp: 2, paris: "shelter", myPhotos: [], images: ["https://static.inaturalist.org/photos/9808364/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/3601493/large.jpg"] },
+      { id: 65, name: "Hildewintera colademononis (syn. Cleistocactus winteri subsp. colademononis)", zh: "猴尾柱", status: "Confirmed", minTemp: -2, wetTemp: 4, paris: "shelter", myPhotos: [], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/58489796/large.jpg", "https://static.inaturalist.org/photos/68727723/large.jpeg"] },
+      { id: 66, name: "Kleinia stapeliiformis (syn. Senecio stapeliiformis)", zh: "铁锡杖", status: "Confirmed", minTemp: 2, wetTemp: 7, paris: "indoor", myPhotos: [], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/94107457/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/94107449/large.jpeg"] },
+      { id: 67, name: "Agave victoriae-reginae 'Kizan'", zh: "辉山（笹之雪锦）", status: "Confirmed", minTemp: -5, wetTemp: 4, paris: "shelter", myPhotos: [], images: ["https://static.inaturalist.org/photos/2726823/large.JPG", "https://inaturalist-open-data.s3.amazonaws.com/photos/355300446/large.jpeg"] },
+      { id: 68, name: "Agave titanota 'Black & Blue' Variegata Marginata Aurea", zh: "严龙·黑蓝黄覆轮锦（BB锦）", status: "Confirmed", minTemp: 2, wetTemp: 8, paris: "indoor", myPhotos: [], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/418917/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/11480223/large.jpeg"] },
+      { id: 69, name: "Agave titanota 'Juggernaut'", zh: "严龙·破坏神（巨兽）", status: "Confirmed", minTemp: 0, wetTemp: 6, paris: "indoor", myPhotos: [], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/7017876/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/7014459/large.jpeg"] },
+      { id: 70, name: "Agave titanota 'Red Catweazle'", zh: "严龙·红猫", status: "Confirmed", minTemp: 0, wetTemp: 6, paris: "indoor", myPhotos: [{ url: "photos/70.jpg", date: "2026-11" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/766694920/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/766692726/large.jpg"] },
+      { id: 71, name: "Haworthia heidelbergensis 'Variegata'", zh: "海德堡寿锦", status: "Confirmed", minTemp: 5, wetTemp: 9, paris: "indoor", myPhotos: [{ url: "photos/71.jpg", date: "2026-06" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/133596114/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/133596115/large.jpg"] },
+      { id: 72, name: "Haworthia cooperi var. venusta", zh: "冰灯玉露 / 毛玉露", status: "Confirmed", minTemp: 5, wetTemp: 8, paris: "indoor", myPhotos: [{ url: "photos/72.jpg", date: "2026-06" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/15996424/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/55434529/large.jpg"] },
+      { id: 73, name: "Crassula ovata 'Variegata'", zh: "花月锦 / 三色花月", status: "Confirmed", minTemp: 2, wetTemp: 6, paris: "indoor", myPhotos: [], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/290004254/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/282378973/large.jpeg"] },
+      { id: 74, name: "Agave isthmensis 'Ohi Raijin Shiro Nakafu'", zh: "王妃雷神白中斑", status: "Confirmed", minTemp: 2, wetTemp: 8, paris: "indoor", myPhotos: [], images: ["https://static.inaturalist.org/photos/24504208/large.jpg", "https://static.inaturalist.org/photos/151821766/large.jpeg"] },
+      { id: 75, name: "Euphorbia neriifolia f. cristata 'Variegata'", zh: "麒麟掌锦（金刚纂缀化锦）", status: "Confirmed", minTemp: 10, wetTemp: 12, paris: "indoor", myPhotos: [{ url: "photos/75.jpg", date: "2026-08" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/115050827/large.jpeg", "https://static.inaturalist.org/photos/112739878/large.jpeg"] },
+      { id: 76, name: "Euphorbia meloformis 'Variegata'", zh: "贵青玉锦", status: "Confirmed", minTemp: 5, wetTemp: 10, paris: "indoor", myPhotos: [], images: ["https://static.inaturalist.org/photos/19272617/large.jpg", "https://static.inaturalist.org/photos/15091346/large.jpg"] },
+      { id: 77, name: "Crassula capitella 'Campfire'", zh: "火祭", status: "Confirmed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/221799001/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/151691202/large.jpg"] },
+      { id: 78, name: "Cotyledon orbiculata var. orbiculata 'Engleri'", zh: "银波锦（恩格勒福娘）", status: "Confirmed", minTemp: -4, wetTemp: 2, paris: "shelter", myPhotos: [], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/109527619/large.jpeg", "https://static.inaturalist.org/photos/372998/large.jpg"] },
+      { id: 79, name: "Curio articulatus (syn. Senecio articulatus)", zh: "七宝树（烛台植物）", status: "Confirmed", minTemp: 2, wetTemp: 7, paris: "indoor", myPhotos: [], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/277548317/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/143803379/large.jpeg"] },
+      { id: 80, name: "Sedum kimnachii", zh: "金氏景天（韩国景天）", status: "Confirmed", minTemp: -10, wetTemp: -10, paris: "outdoor", myPhotos: [], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/118455718/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/118455719/large.jpg"] },
+      { id: 81, name: "Petrosedum rupestre (syn. Sedum reflexum) 'Cushion Yellow'", zh: "黄金反曲景天（黄金松叶景天）", status: "Confirmed", minTemp: -20, wetTemp: -15, paris: "outdoor", myPhotos: [], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/148595193/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/20954501/large.jpeg"] },
+      { id: 82, name: "Petrosedum rupestre (syn. Sedum reflexum) 'Angelina'", zh: "安吉丽娜松叶景天（黄金松叶景天）", status: "Confirmed", minTemp: -20, wetTemp: -15, paris: "outdoor", myPhotos: [], images: ["https://static.inaturalist.org/photos/13138284/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/20709893/large.jpg"] },
+      { id: 83, name: "Phedimus spurius (syn. Sedum spurium) 'Red Carpet'", zh: "红毯高加索景天（龙血景天）", status: "Confirmed", minTemp: -20, wetTemp: -15, paris: "outdoor", myPhotos: [], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/64664600/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/45433449/large.jpeg"] },
+      { id: 84, name: "Curio radicans (syn. Senecio radicans)", zh: "弦月 / 香蕉串", status: "Confirmed", minTemp: 2, wetTemp: 7, paris: "indoor", myPhotos: [], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/6227215/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/15099838/large.jpg"] },
+      { id: 85, name: "Glottiphyllum nelii", zh: "宝绿（尼氏舌叶花）", status: "Confirmed", minTemp: -2, wetTemp: 4, paris: "shelter", myPhotos: [{ url: "photos/85.jpg", date: "2026-05" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/94794367/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/424838339/large.jpeg"] },
+      { id: 86, name: "Haworthiopsis limifolia 'Variegata'", zh: "琉璃殿锦", status: "Confirmed", minTemp: 5, wetTemp: 9, paris: "indoor", myPhotos: [{ url: "photos/86.jpg", date: "2026-05" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/57397475/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/15418751/large.jpg"] },
+      { id: 87, name: "Euphorbia obesa", zh: "布纹球 / 晃玉", status: "Confirmed", minTemp: 2, wetTemp: 8, paris: "indoor", myPhotos: [{ url: "photos/87.jpg", date: "2026-06" }], images: ["https://static.inaturalist.org/photos/19272896/large.jpg", "https://static.inaturalist.org/photos/19272561/large.jpg"] },
+      { id: 88, name: "Crassula deceptor", zh: "白妙（巴氏青锁龙）", status: "Confirmed", minTemp: 2, wetTemp: 7, paris: "indoor", myPhotos: [{ url: "photos/88.jpg", date: "2026-05" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/15108632/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/156994341/large.jpeg"] },
+      { id: 89, name: "Haworthia retusa", zh: "寿（星之寿 / 窗寿）", status: "Confirmed", minTemp: 2, wetTemp: 7, paris: "indoor", myPhotos: [{ url: "photos/89.jpg", date: "2026-05" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/15193565/large.jpg", "https://static.inaturalist.org/photos/438203681/large.jpeg"] },
+      { id: 90, name: "Echeveria 'Pig Nose'", zh: "猪鼻拟石莲（喇叭粉红）", status: "Confirmed", minTemp: 2, wetTemp: 6, paris: "indoor", myPhotos: [{ url: "photos/90.jpg", date: "2026-05" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/98710727/large.jpeg", "https://static.inaturalist.org/photos/111868616/large.jpeg"] },
+      { id: 91, name: "Euphorbia mammillaris 'Variegata'", zh: "白桦麒麟", status: "Confirmed", minTemp: 7, wetTemp: 10, paris: "indoor", myPhotos: [{ url: "photos/91.jpg", date: "2026-05" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/621980552/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/74388936/large.jpeg"] },
+      { id: 92, name: "Echeveria 'Cubic Frost'", zh: "立方冻 / 立体霜", status: "Confirmed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/92.jpg", date: "2026-05" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/98710727/large.jpeg", "https://static.inaturalist.org/photos/111868616/large.jpeg"] },
+      { id: 93, name: "Kleinia petraea (syn. Senecio jacobsenii) 'Variegata'", zh: "雅乐之华 / 垂盆千里光锦", status: "Confirmed", minTemp: 5, wetTemp: 8, paris: "indoor", myPhotos: [{ url: "photos/93.jpg", date: "2026-05" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/112992747/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/15527180/large.jpg"] },
+      { id: 94, name: "Aeonium 'Medusa' (Pink)", zh: "美杜莎法师（粉美杜莎）", status: "Confirmed", minTemp: 2, wetTemp: 6, paris: "indoor", myPhotos: [{ url: "photos/94.jpg", date: "2026-05" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/717410248/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/60179112/large.jpg"] },
+      { id: 95, name: "Aeonium 'Black Poison' Variegata", zh: "黑毒法师锦 / 巫毒法师锦", status: "Confirmed", minTemp: 2, wetTemp: 6, paris: "indoor", myPhotos: [], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/168049701/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/691864989/large.jpg"] },
+      { id: 96, name: "Cotyledon flanaganii 'Variegata' (Long Leaf)", zh: "长叶弗拉纳根福娘锦（长叶银波锦）", status: "Confirmed", minTemp: 2, wetTemp: 6, paris: "indoor", myPhotos: [], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/15117550/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/166417824/large.jpg"] },
+      { id: 97, name: "Crassula ovata 'Hummel's Sunset' Variegata", zh: "落日之雁锦（黄金花月锦）", status: "Confirmed", minTemp: 2, wetTemp: 6, paris: "indoor", myPhotos: [], images: ["https://static.inaturalist.org/photos/391333752/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/765818606/large.jpg"] },
+      { id: 98, name: "Astrophytum myriostigma", zh: "鸾凤玉", status: "Confirmed", minTemp: -5, wetTemp: 5, paris: "shelter", myPhotos: [{ url: "photos/98.jpg", date: "2026-05" }], images: ["https://static.inaturalist.org/photos/74623719/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/59637664/large.jpeg"] },
+      { id: 99, name: "x Graptoveria 'Titubans' Variegata", zh: "白牡丹锦", status: "Confirmed", minTemp: 2, wetTemp: 6, paris: "indoor", myPhotos: [], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/486342238/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/497400365/large.jpeg"] },
+      { id: 100, name: "Haworthia truncata", zh: "玉扇", status: "Confirmed", minTemp: 5, wetTemp: 8, paris: "indoor", myPhotos: [], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/15389987/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/15960019/large.jpg"] },
+      { id: 101, name: "Aeonium 'Sunburst'", zh: "灿烂法师（日光法师锦）", status: "Confirmed", minTemp: 2, wetTemp: 6, paris: "indoor", myPhotos: [{ url: "photos/101.jpg", date: "2026-05" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/264021916/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/94627756/large.jpg"] },
+      { id: 102, name: "Crassula columella", zh: "小柱青锁龙（柱状青锁龙）", status: "Confirmed", minTemp: 2, wetTemp: 7, paris: "indoor", myPhotos: [], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/15209017/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/15578027/large.jpg"] },
+      { id: 103, name: "Echeveria 'Trumpet Pinky'", zh: "粉红喇叭（喇叭粉红）", status: "Confirmed", minTemp: 2, wetTemp: 6, paris: "indoor", myPhotos: [], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/98710727/large.jpeg", "https://static.inaturalist.org/photos/111868616/large.jpeg"] },
+      { id: 104, name: "Sansevieria ehrenbergii 'Samurai' (syn. Dracaena hanningtonii)", zh: "武士虎尾兰（小武士）", status: "Confirmed", minTemp: 10, wetTemp: 12, paris: "indoor", myPhotos: [{ url: "photos/104.jpg", date: "2026-06" }], images: ["https://static.inaturalist.org/photos/169493068/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/328546638/large.jpeg"] },
+      { id: 105, name: "Anacampseros telephiastrum f. variegata 'Sunrise'", zh: "樱吹雪 / 吹雪之松锦", status: "Confirmed", minTemp: 2, wetTemp: 7, paris: "indoor", myPhotos: [{ url: "photos/105.jpg", date: "2026-04" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/243084818/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/132342333/large.jpeg"] },
+      { id: 106, name: "Sempervivum arachnoideum", zh: "卷绢 / 蛛丝长生草", status: "Confirmed", minTemp: -25, wetTemp: -15, paris: "outdoor", myPhotos: [{ url: "photos/106.jpg", date: "2026-04" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/26684735/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/229688653/large.jpg"] },
+      { id: 107, name: "Fenestraria rhopalophylla", zh: "五十铃玉 / 群玉", status: "Confirmed", minTemp: 2, wetTemp: 8, paris: "indoor", myPhotos: [{ url: "photos/107.jpg", date: "2026-04" }], images: ["https://static.inaturalist.org/photos/214360908/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/724614543/large.jpg"] },
+      { id: 108, name: "Aeonium 'Mardi Gras'", zh: "彩虹法师 / 狂欢节法师（待确认）", status: "Guessed", minTemp: 2, wetTemp: 6, paris: "indoor", myPhotos: [{ url: "photos/108.jpg", date: "2026-04" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/665729085/large.jpg", "https://inaturalist-open-data.s3.amazonaws.com/photos/665729907/large.jpg"] },
+      { id: 109, name: "Cotyledon tomentosa 'Variegata'", zh: "熊童子锦", status: "Confirmed", minTemp: 2, wetTemp: 6, paris: "indoor", myPhotos: [{ url: "photos/109.jpg", date: "2026-04" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/45526945/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/43240133/large.jpeg"] },
+      { id: 110, name: "Crassula rupestris subsp. marnieriana (Baby's Necklace)", zh: "钱串 / 串钱景天（待确认）", status: "Guessed", minTemp: 0, wetTemp: 5, paris: "indoor", myPhotos: [{ url: "photos/110.jpg", date: "2026-04" }], images: ["https://inaturalist-open-data.s3.amazonaws.com/photos/24297277/large.jpeg", "https://inaturalist-open-data.s3.amazonaws.com/photos/238439806/large.jpg"] }
+    ];
+
+
+    let activeFilter = 'all';
+    let searchQuery = '';
+    let viewMode = 'grid';
+    let sortMode = 'id';
+
+    function tempBadge(dry, wet) {
+      if (dry === undefined || dry === null) return '';
+      const cls = wet <= -5 ? 't-hardy' : wet <= 3 ? 't-cool' : wet <= 7 ? 't-mild' : 't-warm';
+      const fd = (dry > 0 ? '+' : '') + dry + '°C';
+      const fw = (wet > 0 ? '+' : '') + wet + '°C';
+      return `<span class="badge ${cls}" title="干燥最低温 ${fd} / 湿润淋雨最低温 ${fw}">干 ${fd} · 湿 ${fw}</span>`;
+    }
+
+    function parisBadge(p) {
+      if (p === 'outdoor') return '<span class="badge p-outdoor" title="巴黎朝南露天阳台可淋雨过冬（需颗粒土排水好）">☀ 露养可过冬</span>';
+      if (p === 'shelter') return '<span class="badge p-shelter" title="巴黎阳台需靠墙防雨/干土才可过冬，寒潮需防护">☂ 防雨可过冬</span>';
+      return '<span class="badge p-indoor" title="巴黎冬季湿冷易冻伤或黑腐，建议入室过冬">🏠 冬季需入室</span>';
+    }
+
+    function openLb(url, title) {
+      document.getElementById('lbImg').src = url;
+      document.getElementById('lbTitle').textContent = title;
+      document.getElementById('lbLink').href = url;
+      document.getElementById('lightbox').classList.add('open');
+    }
+    function closeLb() {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+
+    function escapeHtml(s) {
+      return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+
+    function render() {
+      const q = searchQuery.trim().toLowerCase();
+      let filtered = PLANTS.filter(p => {
+        if (activeFilter === 'paris-outdoor' && p.paris !== 'outdoor') return false;
+        if (activeFilter === 'paris-shelter' && p.paris !== 'shelter') return false;
+        if (activeFilter === 'paris-indoor' && p.paris !== 'indoor') return false;
+        if (activeFilter === 'has-photo' && !(p.myPhotos && p.myPhotos.length)) return false;
+        if (activeFilter === 'no-photo' && (p.myPhotos && p.myPhotos.length)) return false;
+        if (activeFilter === 'alive' && p.dead) return false;
+        if (activeFilter === 'dead' && !p.dead) return false;
+        if (['Confirmed','Guessed','Unknown'].includes(activeFilter) && p.status !== activeFilter) return false;
+        if (q) {
+          const dates = (p.myPhotos || []).map(x => x.date).join(' ');
+          const deadTxt = p.dead ? '已故 已死 死了 dead rip' : '';
+          const hay = `#${p.id} ${p.name} ${p.zh || ''} ${p.status} ${dates} ${deadTxt} ${p.minTemp}°c ${p.wetTemp}°c`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (sortMode === 'wet-desc') {
+        filtered = [...filtered].sort((a, b) => (b.wetTemp ?? 0) - (a.wetTemp ?? 0) || a.id - b.id);
+      } else if (sortMode === 'wet-asc') {
+        filtered = [...filtered].sort((a, b) => (a.wetTemp ?? 0) - (b.wetTemp ?? 0) || a.id - b.id);
+      } else if (sortMode === 'temp-desc') {
+        filtered = [...filtered].sort((a, b) => (b.minTemp ?? 0) - (a.minTemp ?? 0) || a.id - b.id);
+      } else if (sortMode === 'temp-asc') {
+        filtered = [...filtered].sort((a, b) => (a.minTemp ?? 0) - (b.minTemp ?? 0) || a.id - b.id);
+      }
+
+      const root = document.getElementById('content');
+      if (!filtered.length) {
+        root.innerHTML = '<div class="empty">No matching plants.</div>';
+        return;
+      }
+
+      function getAllPhotos(p) {
+        const list = [];
+        const mineUrls = new Set();
+        (p.myPhotos || []).forEach(mp => {
+          mineUrls.add(mp.url);
+          list.push({ url: mp.url, date: mp.date || '', mine: true });
+        });
+        (p.images || []).forEach(u => {
+          if (!mineUrls.has(u)) list.push({ url: u, date: '', mine: false });
+        });
+        return list;
+      }
+
+      if (viewMode === 'grid') {
+        root.innerHTML = '<div class="grid">' + filtered.map(p => {
+          const photos = getAllPhotos(p);
+          const cls = photos.length >= 4 ? 'quad' : photos.length === 3 ? 'multi' : photos.length === 2 ? 'duo' : 'single';
+          const imgsHtml = photos.map(ph => {
+            const tagText = ph.date ? `实拍 ${ph.date}` : '实拍';
+            const lbLabel = ph.mine ? (ph.date ? ` (实拍 ${ph.date}${p.dead ? ' · 已故' : ''})` : ` (实拍${p.dead ? ' · 已故' : ''})`) : ' (参考图)';
+            const boxCls = ph.mine ? (p.dead ? 'mine dead' : 'mine') : '';
+            return `
+              <div class="photo-box ${boxCls}" onclick="openLb('${ph.url}', '#${p.id} ${escapeHtml(p.zh)} · ${escapeHtml(p.name)}${lbLabel}')">
+                <img src="${ph.url}" alt="${escapeHtml(p.name)}" loading="lazy" />
+                ${ph.mine ? `<span class="my-tag">${tagText}</span>` : ''}
+              </div>
+            `;
+          }).join('');
+          return `
+            <article class="card${p.dead ? ' dead' : ''}">
+              <div class="card-head">
+                <div class="card-title-wrap">
+                  <span class="plant-id">#${p.id}</span>
+                  <div>
+                    <div class="plant-name">${escapeHtml(p.name)}</div>
+                    <div class="plant-zh">${escapeHtml(p.zh || '')}</div>
+                  </div>
+                </div>
+                <div class="badges">
+                  ${p.dead ? '<span class="badge dead">已故</span>' : ''}
+                  ${parisBadge(p.paris)}
+                  ${tempBadge(p.minTemp, p.wetTemp)}
+                  <span class="badge ${p.status}">${p.status}</span>
+                </div>
+              </div>
+              <div class="photos ${cls}">${imgsHtml}</div>
+            </article>
+          `;
+        }).join('') + '</div>';
+      } else {
+        root.innerHTML = `
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Plant Name / 中文名</th>
+                  <th>最低温 (干/湿)</th>
+                  <th>巴黎露天过冬</th>
+                  <th>Status</th>
+                  <th>Photos (含实拍日期)</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${filtered.map(p => `
+                  <tr>
+                    <td><span class="plant-id">#${p.id}</span></td>
+                    <td>
+                      <strong>${escapeHtml(p.name)}</strong> ${p.dead ? '<span class="badge dead">已故</span>' : ''}
+                      <div class="plant-zh">${escapeHtml(p.zh || '')}</div>
+                    </td>
+                    <td>${tempBadge(p.minTemp, p.wetTemp)}</td>
+                    <td>${parisBadge(p.paris)}</td>
+                    <td><span class="badge ${p.status}">${p.status}</span></td>
+                    <td>
+                      <div class="thumb-row">
+                        ${getAllPhotos(p).map(ph => `<img src="${ph.url}" title="${ph.mine ? '实拍 ' + ph.date + (p.dead ? ' · 已故' : '') : '参考图'}" style="${ph.mine ? (p.dead ? 'border:2px solid #9ca3af;filter:grayscale(100%);opacity:0.85' : 'border:2px solid var(--accent)') : ''}" alt="${escapeHtml(p.name)}" loading="lazy" onclick="openLb('${ph.url}', '#${p.id} ${escapeHtml(p.zh)} · ${escapeHtml(p.name)}${ph.mine ? ' (实拍 ' + ph.date + (p.dead ? ' · 已故' : '') + ')' : ''}')" />`).join('')}
+                      </div>
+                    </td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        `;
+      }
+    }
+
+    document.getElementById('filterBar').addEventListener('click', e => {
+      const btn = e.target.closest('button[data-filter]');
+      if (!btn) return;
+      activeFilter = btn.dataset.filter;
+      document.querySelectorAll('#filterBar button').forEach(b => b.classList.toggle('active', b === btn));
+      render();
+    });
+
+    document.getElementById('searchInput').addEventListener('input', e => {
+      searchQuery = e.target.value;
+      render();
+    });
+
+    document.getElementById('sortSelect').addEventListener('change', e => {
+      sortMode = e.target.value;
+      render();
+    });
+
+    document.getElementById('viewToggle').addEventListener('click', e => {
+      viewMode = viewMode === 'grid' ? 'table' : 'grid';
+      e.target.textContent = viewMode === 'grid' ? 'Table View' : 'Card View';
+      render();
+    });
+
+    render();
+  </script>
+</body>
+</html>
