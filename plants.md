@@ -457,7 +457,7 @@
 - 属（genus）：Aeonium
 - 原生分布区（nativeRange）：西班牙
 - 鉴定状态：`Confirmed`
-- 稀有度（rarity）：2/5
+- 稀有度（rarity）：1/5
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：30°C
 - 冬季是否彻底断水（winterWaterStop）：否
@@ -656,7 +656,7 @@
 - 属（genus）：Haworthia
 - 原生分布区（nativeRange）：南非
 - 鉴定状态：`Confirmed`
-- 稀有度（rarity）：2/5
+- 稀有度（rarity）：1/5
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：29°C
 - 冬季是否彻底断水（winterWaterStop）：否
@@ -1105,7 +1105,7 @@
 - 属（genus）：Peperomia
 - 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
-- 稀有度（rarity）：3/5
+- 稀有度（rarity）：2/5
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：30°C
 - 冬季是否彻底断水（winterWaterStop）：否
@@ -1523,7 +1523,7 @@
 - 属（genus）：Aloe
 - 原生分布区（nativeRange）：博茨瓦纳、莫桑比克、南非、斯威士兰、津巴布韦
 - 鉴定状态：`Confirmed`
-- 稀有度（rarity）：3/5
+- 稀有度（rarity）：2/5
 - 最低耐受温度（minTemp）：-4°C
 - 最高耐受温度（maxTemp）：40°C
 - 冬季是否彻底断水（winterWaterStop）：否
@@ -1622,7 +1622,7 @@
 - 属（genus）：Borzicactus
 - 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
-- 稀有度（rarity）：3/5
+- 稀有度（rarity）：2/5
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：35°C
 - 冬季是否彻底断水（winterWaterStop）：否
@@ -1721,7 +1721,7 @@
 - 属（genus）：Agave
 - 原生分布区（nativeRange）：墨西哥
 - 鉴定状态：`Confirmed`
-- 稀有度（rarity）：3/5
+- 稀有度（rarity）：4/5
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：38°C
 - 冬季是否彻底断水（winterWaterStop）：否
@@ -1746,7 +1746,7 @@
 - 属（genus）：Agave
 - 原生分布区（nativeRange）：墨西哥
 - 鉴定状态：`Confirmed`
-- 稀有度（rarity）：3/5
+- 稀有度（rarity）：4/5
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：38°C
 - 冬季是否彻底断水（winterWaterStop）：否
@@ -2269,7 +2269,7 @@
 - 属（genus）：Euphorbia
 - 原生分布区（nativeRange）：南非
 - 鉴定状态：`Confirmed`
-- 稀有度（rarity）：3/5
+- 稀有度（rarity）：2/5
 - 最低耐受温度（minTemp）：7°C
 - 最高耐受温度（maxTemp）：35°C
 - 冬季是否彻底断水（winterWaterStop）：否
@@ -2294,7 +2294,7 @@
 - 属（genus）：Echeveria
 - 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
-- 稀有度（rarity）：3/5
+- 稀有度（rarity）：2/5
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：32°C
 - 冬季是否彻底断水（winterWaterStop）：否
@@ -2518,7 +2518,7 @@
 - 属（genus）：Aeonium
 - 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
-- 稀有度（rarity）：3/5
+- 稀有度（rarity）：2/5
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：30°C
 - 冬季是否彻底断水（winterWaterStop）：否
@@ -2617,7 +2617,7 @@
 - 属（genus）：Anacampseros
 - 原生分布区（nativeRange）：南非
 - 鉴定状态：`Confirmed`
-- 稀有度（rarity）：3/5
+- 稀有度（rarity）：2/5
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：32°C
 - 冬季是否彻底断水（winterWaterStop）：否
@@ -2692,7 +2692,7 @@
 - 属（genus）：Aeonium
 - 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Guessed`
-- 稀有度（rarity）：4/5
+- 稀有度（rarity）：3/5
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：30°C
 - 冬季是否彻底断水（winterWaterStop）：否
@@ -2792,7 +2792,7 @@
 - 属（genus）：Titanopsis
 - 原生分布区（nativeRange）：南非
 - 鉴定状态：`Confirmed`
-- 稀有度（rarity）：3/5
+- 稀有度（rarity）：2/5
 - 最低耐受温度（minTemp）：-10°C
 - 最高耐受温度（maxTemp）：35°C
 - 冬季是否彻底断水（winterWaterStop）：否
@@ -2817,7 +2817,7 @@
 - 属（genus）：Aeonium
 - 原生分布区（nativeRange）：西班牙
 - 鉴定状态：`Confirmed`
-- 稀有度（rarity）：5/5
+- 稀有度（rarity）：4/5
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：30°C
 - 冬季是否彻底断水（winterWaterStop）：否
@@ -2914,7 +2914,7 @@
 - 属（genus）：Sedum
 - 原生分布区（nativeRange）：法国、意大利、摩洛哥、葡萄牙、西班牙
 - 鉴定状态：`Confirmed`
-- 稀有度（rarity）：4/5
+- 稀有度（rarity）：3/5
 - 最低耐受温度（minTemp）：-15°C
 - 最高耐受温度（maxTemp）：35°C
 - 冬季是否彻底断水（winterWaterStop）：否
@@ -3133,7 +3133,7 @@
 - 属（genus）：Aristaloe
 - 原生分布区（nativeRange）：南非、莱索托
 - 鉴定状态：`Confirmed`
-- 稀有度（rarity）：2/5
+- 稀有度（rarity）：1/5
 - 最低耐受温度（minTemp）：-4°C
 - 最高耐受温度（maxTemp）：35°C
 - 冬季是否彻底断水（winterWaterStop）：否
@@ -3206,7 +3206,7 @@
 - 属（genus）：Echeveria
 - 原生分布区（nativeRange）：墨西哥
 - 鉴定状态：`Confirmed`
-- 稀有度（rarity）：2/5
+- 稀有度（rarity）：1/5
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：32°C
 - 冬季是否彻底断水（winterWaterStop）：否
