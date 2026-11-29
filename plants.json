@@ -7,10 +7,10 @@
     "genus": "Delosperma",
     "nativeRange": "南非、莱索托",
     "status": "Confirmed",
-    "minTemp": null,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": "全日照，使用疏松砂质或碎石、排水良好的介质；耐旱耐热，冬季避免介质长期潮湿或积水。",
+    "minTemp": -15,
+    "maxTemp": 38,
+    "winterWaterStop": false,
+    "careTip": "全日照（每日6–8小时直射光），使用疏松砂质或碎石高排水介质；耐旱耐热（38°C+），但极怕低温潮湿积水，冬季露养不需浇水且须防涝，盆栽防雨极少给水（仅叶片明显发皱时少量补水），生长期干透浇透、少施肥。",
     "myPhotos": [
       {
         "url": "photos/1.jpg",
@@ -30,10 +30,10 @@
     "genus": "Sedum",
     "nativeRange": "墨西哥",
     "status": "Confirmed",
-    "minTemp": null,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": "全日照，使用排水良好的贫瘠土壤；耐旱，避免积水。",
+    "minTemp": -15,
+    "maxTemp": 38,
+    "winterWaterStop": false,
+    "careTip": "全日照至半阴（每日至少6小时直射光可促成红粉冬色），高颗粒排水介质；耐寒耐热，冬季露养忌冻土积水，盆栽防雨极少给水，生长期干透浇透、少施肥。",
     "myPhotos": [
       {
         "url": "photos/2.jpg",
@@ -54,9 +54,9 @@
     "nativeRange": "南非",
     "status": "Confirmed",
     "minTemp": 0,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": "全日照至半阴，炎热地区避开正午烈日；使用排水良好的介质，浇透后等土壤干透再浇。",
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "全日照至明亮半阴（每日约6小时光照保持紧凑并出粉红叶缘），夏季避正午暴晒；用疏松颗粒土，生长期干透浇透，冬季半休眠大幅减水、停肥防烂根。",
     "temperatureSources": {
       "minTemp": [
         {
@@ -85,10 +85,10 @@
     "genus": "Sedum",
     "nativeRange": "墨西哥",
     "status": "Confirmed",
-    "minTemp": null,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": "全日照，使用排水良好的贫瘠土壤；耐旱，避免积水。",
+    "minTemp": 0,
+    "maxTemp": 35,
+    "winterWaterStop": false,
+    "careTip": "全日照（室内放南窗防徒长），疏松贫瘠颗粒土；不耐霜冻，冬季入室并大幅减水（严禁冷湿积水），叶易脱落可叶插繁殖。",
     "myPhotos": [
       {
         "url": "photos/4.jpg",
@@ -105,10 +105,10 @@
     "genus": "Crassula",
     "nativeRange": "南非、莫桑比克",
     "status": "Confirmed",
-    "minTemp": null,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": "明亮光照，使用排水良好的土壤；土壤干后适量浇水，秋末至冬末减少浇水。",
+    "minTemp": 0,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "全日照至半阴（每日4–6小时直射光可出红边），疏松颗粒多肉土；0°C 前入室放明亮窗台，冬季大幅减水、停肥，忌低温潮湿烂根。",
     "myPhotos": [
       {
         "url": "photos/5.jpg",

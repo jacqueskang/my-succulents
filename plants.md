@@ -8,8 +8,8 @@
 - Confirmed：118
 - Guessed：9
 - Unknown：4
-- 阳台需防雨/遮蔽（最低耐温 ≤ -2°C）：38
-- 冬季需入室（最低耐温 > -2°C）：89
+- 阳台需防雨/遮蔽（最低耐温 ≤ -2°C）：40
+- 冬季需入室（最低耐温 > -2°C）：91
 - 有实拍：125
 - 无实拍：6
 - 在养：125
@@ -34,11 +34,11 @@
 - 属（genus）：Delosperma
 - 原生分布区（nativeRange）：南非、莱索托
 - 鉴定状态：`Confirmed`
-- 最低耐受温度（minTemp）：未核实（null）
-- 最高耐受温度（maxTemp）：未核实（null）
-- 冬季是否彻底断水（winterWaterStop）：未核实
-- 养护建议（careTip）：全日照，使用疏松砂质或碎石、排水良好的介质；耐旱耐热，冬季避免介质长期潮湿或积水。
-- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：待评估（最低温数据不足）
+- 最低耐受温度（minTemp）：-15°C
+- 最高耐受温度（maxTemp）：38°C
+- 冬季是否彻底断水（winterWaterStop）：否
+- 养护建议（careTip）：全日照（每日6–8小时直射光），使用疏松砂质或碎石高排水介质；耐旱耐热（38°C+），但极怕低温潮湿积水，冬季露养不需浇水且须防涝，盆栽防雨极少给水（仅叶片明显发皱时少量补水），生长期干透浇透、少施肥。
+- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
 - 最高耐受温度来源：
@@ -58,11 +58,11 @@
 - 属（genus）：Sedum
 - 原生分布区（nativeRange）：墨西哥
 - 鉴定状态：`Confirmed`
-- 最低耐受温度（minTemp）：未核实（null）
-- 最高耐受温度（maxTemp）：未核实（null）
-- 冬季是否彻底断水（winterWaterStop）：未核实
-- 养护建议（careTip）：全日照，使用排水良好的贫瘠土壤；耐旱，避免积水。
-- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：待评估（最低温数据不足）
+- 最低耐受温度（minTemp）：-15°C
+- 最高耐受温度（maxTemp）：38°C
+- 冬季是否彻底断水（winterWaterStop）：否
+- 养护建议（careTip）：全日照至半阴（每日至少6小时直射光可促成红粉冬色），高颗粒排水介质；耐寒耐热，冬季露养忌冻土积水，盆栽防雨极少给水，生长期干透浇透、少施肥。
+- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
 - 最高耐受温度来源：
@@ -83,9 +83,9 @@
 - 原生分布区（nativeRange）：南非
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
-- 最高耐受温度（maxTemp）：未核实（null）
-- 冬季是否彻底断水（winterWaterStop）：未核实
-- 养护建议（careTip）：全日照至半阴，炎热地区避开正午烈日；使用排水良好的介质，浇透后等土壤干透再浇。
+- 最高耐受温度（maxTemp）：32°C
+- 冬季是否彻底断水（winterWaterStop）：否
+- 养护建议（careTip）：全日照至明亮半阴（每日约6小时光照保持紧凑并出粉红叶缘），夏季避正午暴晒；用疏松颗粒土，生长期干透浇透，冬季半休眠大幅减水、停肥防烂根。
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - [NC State Extension - Crassula perforata](https://plants.ces.ncsu.edu/plants/crassula-perforata/) — Not frost-tolerant; bring indoors before temperatures drop to 32°F (0°C).
@@ -106,11 +106,11 @@
 - 属（genus）：Sedum
 - 原生分布区（nativeRange）：墨西哥
 - 鉴定状态：`Confirmed`
-- 最低耐受温度（minTemp）：未核实（null）
-- 最高耐受温度（maxTemp）：未核实（null）
-- 冬季是否彻底断水（winterWaterStop）：未核实
-- 养护建议（careTip）：全日照，使用排水良好的贫瘠土壤；耐旱，避免积水。
-- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：待评估（最低温数据不足）
+- 最低耐受温度（minTemp）：0°C
+- 最高耐受温度（maxTemp）：35°C
+- 冬季是否彻底断水（winterWaterStop）：否
+- 养护建议（careTip）：全日照（室内放南窗防徒长），疏松贫瘠颗粒土；不耐霜冻，冬季入室并大幅减水（严禁冷湿积水），叶易脱落可叶插繁殖。
+- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
 - 最高耐受温度来源：
@@ -129,11 +129,11 @@
 - 属（genus）：Crassula
 - 原生分布区（nativeRange）：南非、莫桑比克
 - 鉴定状态：`Confirmed`
-- 最低耐受温度（minTemp）：未核实（null）
-- 最高耐受温度（maxTemp）：未核实（null）
-- 冬季是否彻底断水（winterWaterStop）：未核实
-- 养护建议（careTip）：明亮光照，使用排水良好的土壤；土壤干后适量浇水，秋末至冬末减少浇水。
-- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：待评估（最低温数据不足）
+- 最低耐受温度（minTemp）：0°C
+- 最高耐受温度（maxTemp）：32°C
+- 冬季是否彻底断水（winterWaterStop）：否
+- 养护建议（careTip）：全日照至半阴（每日4–6小时直射光可出红边），疏松颗粒多肉土；0°C 前入室放明亮窗台，冬季大幅减水、停肥，忌低温潮湿烂根。
+- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
 - 最高耐受温度来源：
