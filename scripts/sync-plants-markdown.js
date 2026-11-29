@@ -2,6 +2,7 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
+const classifyParis = require('../paris-classification.js');
 
 const root = path.resolve(__dirname, '..');
 const plantsPath = path.join(root, 'plants.json');
@@ -14,6 +15,7 @@ if (!Array.isArray(plants)) {
 
 const inline = value => `\`${String(value).replace(/`/g, '\\`')}\``;
 const count = predicate => plants.filter(predicate).length;
+const parisFor = plant => classifyParis(plant.minTemp, plant.wetTemp);
 const parisLabels = {
   outdoor: '巴黎露养可过冬',
   shelter: '需防雨/遮蔽过冬',
@@ -30,9 +32,9 @@ const lines = [
   `- Confirmed：${count(p => p.status === 'Confirmed')}`,
   `- Guessed：${count(p => p.status === 'Guessed')}`,
   `- Unknown：${count(p => p.status === 'Unknown')}`,
-  `- 巴黎露养可过冬：${count(p => p.paris === 'outdoor')}`,
-  `- 需防雨/遮蔽过冬：${count(p => p.paris === 'shelter')}`,
-  `- 冬季需入室：${count(p => p.paris === 'indoor')}`,
+  `- 巴黎露养可过冬（湿冷耐受 ≤ -5°C）：${count(p => parisFor(p) === 'outdoor')}`,
+  `- 需防雨/遮蔽过冬（干冷耐受 ≤ -2°C，且湿冷耐受 > -5°C）：${count(p => parisFor(p) === 'shelter')}`,
+  `- 冬季需入室（干冷耐受 > -2°C）：${count(p => parisFor(p) === 'indoor')}`,
   `- 有实拍：${count(p => p.myPhotos?.length > 0)}`,
   `- 无实拍：${count(p => !p.myPhotos?.length)}`,
   `- 在养：${count(p => !p.dead)}`,
@@ -42,7 +44,7 @@ const lines = [
   '',
   '- `minTemp`：干燥环境下的最低耐受温度。',
   '- `wetTemp`：湿润、淋雨环境下的最低耐受温度。',
-  '- `paris`：巴黎冬季分类；`outdoor` 为露养，`shelter` 为防雨/遮蔽，`indoor` 为入室。',
+  '  - 巴黎冬季分类根据耐温估算：湿冷耐受 `wetTemp ≤ -5°C` 为露养；否则干冷耐受 `minTemp ≤ -2°C` 为防雨/遮蔽；其余为入室。任一温度缺失时标为待评估。',
   '- 实拍照片保留照片日期和本地路径；参考图片保留原始 URL。温度为摄氏度。',
   ''
 ];
@@ -54,7 +56,8 @@ for (const plant of plants) {
   lines.push(`- 鉴定状态：${inline(plant.status)}`);
   lines.push(`- 干燥耐受最低温（minTemp）：${plant.minTemp ?? '未提供'}°C`);
   lines.push(`- 湿润淋雨耐受最低温（wetTemp）：${plant.wetTemp ?? '未提供'}°C`);
-  lines.push(`- 巴黎冬季分类（paris）：${inline(plant.paris)} — ${parisLabels[plant.paris] || '未标注'}`);
+  const paris = parisFor(plant);
+  lines.push(`- 巴黎冬季分类（按 minTemp/wetTemp 估算）：${paris ? `${inline(paris)} — ${parisLabels[paris]}` : '待评估（温度数据不足）'}`);
   lines.push(`- 在养状态：${plant.dead ? '已故' : '在养'}`);
   lines.push('- 我的实拍：');
   if (plant.myPhotos?.length) {

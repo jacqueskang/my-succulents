@@ -8,9 +8,9 @@
 - Confirmed：118
 - Guessed：9
 - Unknown：4
-- 巴黎露养可过冬：9
-- 需防雨/遮蔽过冬：32
-- 冬季需入室：90
+- 巴黎露养可过冬（湿冷耐受 ≤ -5°C）：9
+- 需防雨/遮蔽过冬（干冷耐受 ≤ -2°C，且湿冷耐受 > -5°C）：32
+- 冬季需入室（干冷耐受 > -2°C）：90
 - 有实拍：125
 - 无实拍：6
 - 在养：125
@@ -20,7 +20,7 @@
 
 - `minTemp`：干燥环境下的最低耐受温度。
 - `wetTemp`：湿润、淋雨环境下的最低耐受温度。
-- `paris`：巴黎冬季分类；`outdoor` 为露养，`shelter` 为防雨/遮蔽，`indoor` 为入室。
+  - 巴黎冬季分类根据耐温估算：湿冷耐受 `wetTemp ≤ -5°C` 为露养；否则干冷耐受 `minTemp ≤ -2°C` 为防雨/遮蔽；其余为入室。任一温度缺失时标为待评估。
 - 实拍照片保留照片日期和本地路径；参考图片保留原始 URL。温度为摄氏度。
 
 ## Plant #1
@@ -30,7 +30,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-15°C
 - 湿润淋雨耐受最低温（wetTemp）：-10°C
-- 巴黎冬季分类（paris）：`outdoor` — 巴黎露养可过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`outdoor` — 巴黎露养可过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/1.jpg`
@@ -45,7 +45,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-10°C
 - 湿润淋雨耐受最低温（wetTemp）：-8°C
-- 巴黎冬季分类（paris）：`outdoor` — 巴黎露养可过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`outdoor` — 巴黎露养可过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/2.jpg`
@@ -60,7 +60,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/3.jpg`
@@ -75,7 +75,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：3°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/4.jpg`
@@ -89,7 +89,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/5.jpg`
@@ -103,7 +103,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：3°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/6.jpg`
@@ -118,7 +118,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/7.jpg`
@@ -133,7 +133,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：7°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/8.jpg`
@@ -147,7 +147,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：5°C
 - 湿润淋雨耐受最低温（wetTemp）：8°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/9.jpg`
@@ -162,7 +162,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：4°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：已故
 - 我的实拍：
   - 日期：`2022-08`；文件：`photos/10.jpg`
@@ -177,7 +177,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：4°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-08`；文件：`photos/11.jpg`
@@ -192,7 +192,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：已故
 - 我的实拍：
   - 日期：`2022-08`；文件：`photos/12.jpg`
@@ -207,7 +207,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：4°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/13.jpg`
@@ -222,7 +222,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：10°C
 - 湿润淋雨耐受最低温（wetTemp）：12°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/14.jpg`
@@ -237,7 +237,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/15.jpg`
@@ -252,7 +252,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：5°C
 - 湿润淋雨耐受最低温（wetTemp）：8°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/16.jpg`
@@ -267,7 +267,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/17.jpg`
@@ -282,7 +282,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-08`；文件：`photos/18.jpg`
@@ -297,7 +297,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/19.jpg`
@@ -312,7 +312,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：3°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/20.jpg`
@@ -327,7 +327,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-08`；文件：`photos/21.jpg`
@@ -342,7 +342,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：3°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：已故
 - 我的实拍：
   - 日期：`2022-08`；文件：`photos/22.jpg`
@@ -357,7 +357,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-08`；文件：`photos/23.jpg`
@@ -371,7 +371,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-08`；文件：`photos/24.jpg`
@@ -386,7 +386,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/25.jpg`
@@ -401,7 +401,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：7°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/26.jpg`
@@ -416,7 +416,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：10°C
 - 湿润淋雨耐受最低温（wetTemp）：12°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/27.jpg`
@@ -431,7 +431,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/28.jpg`
@@ -445,7 +445,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/29.jpg`
@@ -460,7 +460,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/30.jpg`
@@ -475,7 +475,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：3°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/31.jpg`
@@ -490,7 +490,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：4°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/32.jpg`
@@ -505,7 +505,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：已故
 - 我的实拍：
   - 日期：`2022-08`；文件：`photos/33.jpg`
@@ -520,7 +520,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：4°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-08`；文件：`photos/34.jpg`
@@ -535,7 +535,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/35.jpg`
@@ -549,7 +549,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：10°C
 - 湿润淋雨耐受最低温（wetTemp）：12°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：已故
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/36.jpg`
@@ -564,7 +564,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：7°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/37.jpg`
@@ -579,7 +579,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：7°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-10`；文件：`photos/38.jpg`
@@ -594,7 +594,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-11`；文件：`photos/39.jpg`
@@ -609,7 +609,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-11`；文件：`photos/40.jpg`
@@ -624,7 +624,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-10`；文件：`photos/41.jpg`
@@ -639,7 +639,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-10`；文件：`photos/42.jpg`
@@ -655,7 +655,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：5°C
 - 湿润淋雨耐受最低温（wetTemp）：8°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-10`；文件：`photos/43.jpg`
@@ -670,7 +670,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：10°C
 - 湿润淋雨耐受最低温（wetTemp）：12°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-11`；文件：`photos/44.jpg`
@@ -685,7 +685,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：7°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/45.jpg`
@@ -700,7 +700,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-4°C
 - 湿润淋雨耐受最低温（wetTemp）：3°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/46.jpg`
@@ -715,7 +715,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：10°C
 - 湿润淋雨耐受最低温（wetTemp）：12°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-10`；文件：`photos/47.jpg`
@@ -730,7 +730,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-5°C
 - 湿润淋雨耐受最低温（wetTemp）：2°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：已故
 - 我的实拍：
   - 日期：`2022-11`；文件：`photos/48.jpg`
@@ -745,7 +745,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：5°C
 - 湿润淋雨耐受最低温（wetTemp）：8°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-11`；文件：`photos/49.jpg`
@@ -760,7 +760,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/50.jpg`
@@ -774,7 +774,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-8°C
 - 湿润淋雨耐受最低温（wetTemp）：-5°C
-- 巴黎冬季分类（paris）：`outdoor` — 巴黎露养可过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`outdoor` — 巴黎露养可过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/51.jpg`
@@ -789,7 +789,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/52.jpg`
@@ -803,7 +803,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：4°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/53.jpg`
@@ -818,7 +818,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-11`；文件：`photos/54.jpg`
@@ -833,7 +833,7 @@
 - 鉴定状态：`Guessed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/55.jpg`
@@ -847,7 +847,7 @@
 - 鉴定状态：`Guessed`
 - 干燥耐受最低温（minTemp）：-4°C
 - 湿润淋雨耐受最低温（wetTemp）：3°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-10`；文件：`photos/56.jpg`
@@ -861,7 +861,7 @@
 - 鉴定状态：`Guessed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/57.jpg`
@@ -875,7 +875,7 @@
 - 鉴定状态：`Unknown`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/58.jpg`
@@ -889,7 +889,7 @@
 - 鉴定状态：`Unknown`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/59.jpg`
@@ -903,7 +903,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：5°C
 - 湿润淋雨耐受最低温（wetTemp）：10°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-11`；文件：`photos/60.jpg`
@@ -918,7 +918,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：3°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/61.jpg`
@@ -933,7 +933,7 @@
 - 鉴定状态：`Unknown`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/62.jpg`
@@ -947,7 +947,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-11`；文件：`photos/63.jpg`
@@ -962,7 +962,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-10°C
 - 湿润淋雨耐受最低温（wetTemp）：2°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-11`；文件：`photos/64.jpg`
@@ -977,7 +977,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：4°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-11`；文件：`photos/65.jpg`
@@ -992,7 +992,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：7°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-11`；文件：`photos/66.jpg`
@@ -1007,7 +1007,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-11`；文件：`photos/67.jpg`
@@ -1021,7 +1021,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：8°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-11`；文件：`photos/68.jpg`
@@ -1036,7 +1036,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-11`；文件：`photos/69.jpg`
@@ -1051,7 +1051,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-11`；文件：`photos/70.jpg`
@@ -1066,7 +1066,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：5°C
 - 湿润淋雨耐受最低温（wetTemp）：9°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-06`；文件：`photos/71.jpg`
@@ -1081,7 +1081,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：5°C
 - 湿润淋雨耐受最低温（wetTemp）：8°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-06`；文件：`photos/72.jpg`
@@ -1096,7 +1096,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-11`；文件：`photos/73.jpg`
@@ -1111,7 +1111,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：8°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-06`；文件：`photos/74.jpg`
@@ -1126,7 +1126,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：10°C
 - 湿润淋雨耐受最低温（wetTemp）：12°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-08`；文件：`photos/75.jpg`
@@ -1141,7 +1141,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：5°C
 - 湿润淋雨耐受最低温（wetTemp）：10°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-06`；文件：`photos/76.jpg`
@@ -1156,7 +1156,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-06`；文件：`photos/77.jpg`
@@ -1171,7 +1171,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-4°C
 - 湿润淋雨耐受最低温（wetTemp）：2°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-06`；文件：`photos/78.jpg`
@@ -1186,7 +1186,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：7°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 无
@@ -1201,7 +1201,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-10°C
 - 湿润淋雨耐受最低温（wetTemp）：-10°C
-- 巴黎冬季分类（paris）：`outdoor` — 巴黎露养可过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`outdoor` — 巴黎露养可过冬
 - 在养状态：在养
 - 我的实拍：
   - 无
@@ -1216,7 +1216,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-20°C
 - 湿润淋雨耐受最低温（wetTemp）：-15°C
-- 巴黎冬季分类（paris）：`outdoor` — 巴黎露养可过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`outdoor` — 巴黎露养可过冬
 - 在养状态：在养
 - 我的实拍：
   - 无
@@ -1231,7 +1231,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-20°C
 - 湿润淋雨耐受最低温（wetTemp）：-15°C
-- 巴黎冬季分类（paris）：`outdoor` — 巴黎露养可过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`outdoor` — 巴黎露养可过冬
 - 在养状态：在养
 - 我的实拍：
   - 无
@@ -1246,7 +1246,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-20°C
 - 湿润淋雨耐受最低温（wetTemp）：-15°C
-- 巴黎冬季分类（paris）：`outdoor` — 巴黎露养可过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`outdoor` — 巴黎露养可过冬
 - 在养状态：在养
 - 我的实拍：
   - 无
@@ -1261,7 +1261,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：7°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 无
@@ -1276,7 +1276,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：4°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-05`；文件：`photos/85.jpg`
@@ -1291,7 +1291,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：5°C
 - 湿润淋雨耐受最低温（wetTemp）：9°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-05`；文件：`photos/86.jpg`
@@ -1305,7 +1305,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：8°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-06`；文件：`photos/87.jpg`
@@ -1320,7 +1320,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：7°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-05`；文件：`photos/88.jpg`
@@ -1335,7 +1335,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：7°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-05`；文件：`photos/89.jpg`
@@ -1350,7 +1350,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-05`；文件：`photos/90.jpg`
@@ -1364,7 +1364,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：7°C
 - 湿润淋雨耐受最低温（wetTemp）：10°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-05`；文件：`photos/91.jpg`
@@ -1379,7 +1379,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-05`；文件：`photos/92.jpg`
@@ -1394,7 +1394,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：5°C
 - 湿润淋雨耐受最低温（wetTemp）：8°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-05`；文件：`photos/93.jpg`
@@ -1409,7 +1409,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-05`；文件：`photos/94.jpg`
@@ -1424,7 +1424,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-05`；文件：`photos/95.jpg`
@@ -1439,7 +1439,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-05`；文件：`photos/96.jpg`
@@ -1454,7 +1454,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-05`；文件：`photos/97.jpg`
@@ -1468,7 +1468,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-5°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-05`；文件：`photos/98.jpg`
@@ -1483,7 +1483,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-06`；文件：`photos/99.jpg`
@@ -1498,7 +1498,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：5°C
 - 湿润淋雨耐受最低温（wetTemp）：8°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-05`；文件：`photos/100.jpg`
@@ -1513,7 +1513,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-05`；文件：`photos/101.jpg`
@@ -1528,7 +1528,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：7°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-05`；文件：`photos/102.jpg`
@@ -1543,7 +1543,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-05`；文件：`photos/103.jpg`
@@ -1557,7 +1557,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：10°C
 - 湿润淋雨耐受最低温（wetTemp）：12°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-06`；文件：`photos/104.jpg`
@@ -1572,7 +1572,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：7°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-04`；文件：`photos/105.jpg`
@@ -1587,7 +1587,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-25°C
 - 湿润淋雨耐受最低温（wetTemp）：-15°C
-- 巴黎冬季分类（paris）：`outdoor` — 巴黎露养可过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`outdoor` — 巴黎露养可过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-04`；文件：`photos/106.jpg`
@@ -1602,7 +1602,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：8°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-04`；文件：`photos/107.jpg`
@@ -1617,7 +1617,7 @@
 - 鉴定状态：`Guessed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-04`；文件：`photos/108.jpg`
@@ -1632,7 +1632,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-04`；文件：`photos/109.jpg`
@@ -1647,7 +1647,7 @@
 - 鉴定状态：`Guessed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-04`；文件：`photos/110.jpg`
@@ -1662,7 +1662,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：8°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-08`；文件：`photos/111.jpg`
@@ -1677,7 +1677,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-10°C
 - 湿润淋雨耐受最低温（wetTemp）：2°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-11`；文件：`photos/112.jpg`
@@ -1692,7 +1692,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2026-11`；文件：`photos/113.jpg`
@@ -1707,7 +1707,7 @@
 - 鉴定状态：`Guessed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：4°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2025-03`；文件：`photos/114.jpg`
@@ -1721,7 +1721,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：4°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2025-03`；文件：`photos/115.jpg`
@@ -1735,7 +1735,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-4°C
 - 湿润淋雨耐受最低温（wetTemp）：2°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2025-03`；文件：`photos/116.jpg`
@@ -1749,7 +1749,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-15°C
 - 湿润淋雨耐受最低温（wetTemp）：-8°C
-- 巴黎冬季分类（paris）：`outdoor` — 巴黎露养可过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`outdoor` — 巴黎露养可过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2025-03`；文件：`photos/117.jpg`
@@ -1764,7 +1764,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：4°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2025-03`；文件：`photos/118.jpg`
@@ -1778,7 +1778,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：4°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2025-03`；文件：`photos/119.jpg`
@@ -1792,7 +1792,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：4°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2025-03`；文件：`photos/120.jpg`
@@ -1806,7 +1806,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2025-03`；文件：`photos/121.jpg`
@@ -1821,7 +1821,7 @@
 - 鉴定状态：`Guessed`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2025-03`；文件：`photos/122.jpg`
@@ -1835,7 +1835,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：4°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2025-03`；文件：`photos/123.jpg`
@@ -1849,7 +1849,7 @@
 - 鉴定状态：`Guessed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：4°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2025-03`；文件：`photos/124.jpg`
@@ -1863,7 +1863,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：5°C
 - 湿润淋雨耐受最低温（wetTemp）：8°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2025-03`；文件：`photos/125.jpg`
@@ -1878,7 +1878,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-4°C
 - 湿润淋雨耐受最低温（wetTemp）：2°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2025-03`；文件：`photos/126.jpg`
@@ -1893,7 +1893,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：3°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2025-03`；文件：`photos/127.jpg`
@@ -1907,7 +1907,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：7°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2025-03`；文件：`photos/128.jpg`
@@ -1921,7 +1921,7 @@
 - 鉴定状态：`Confirmed`
 - 干燥耐受最低温（minTemp）：-2°C
 - 湿润淋雨耐受最低温（wetTemp）：4°C
-- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`shelter` — 需防雨/遮蔽过冬
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2025-03`；文件：`photos/129.jpg`
@@ -1936,7 +1936,7 @@
 - 鉴定状态：`Guessed`
 - 干燥耐受最低温（minTemp）：2°C
 - 湿润淋雨耐受最低温（wetTemp）：6°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2023-05`；文件：`photos/130.jpg`
@@ -1950,7 +1950,7 @@
 - 鉴定状态：`Unknown`
 - 干燥耐受最低温（minTemp）：0°C
 - 湿润淋雨耐受最低温（wetTemp）：5°C
-- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 巴黎冬季分类（按 minTemp/wetTemp 估算）：`indoor` — 冬季需入室
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-11`；文件：`photos/131.jpg`

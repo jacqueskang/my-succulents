@@ -6,7 +6,6 @@
     "status": "Confirmed",
     "minTemp": -15,
     "wetTemp": -10,
-    "paris": "outdoor",
     "myPhotos": [
       {
         "url": "photos/1.jpg",
@@ -25,7 +24,6 @@
     "status": "Confirmed",
     "minTemp": -10,
     "wetTemp": -8,
-    "paris": "outdoor",
     "myPhotos": [
       {
         "url": "photos/2.jpg",
@@ -44,7 +42,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/3.jpg",
@@ -63,7 +60,6 @@
     "status": "Confirmed",
     "minTemp": -2,
     "wetTemp": 3,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/4.jpg",
@@ -79,7 +75,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/5.jpg",
@@ -95,7 +90,6 @@
     "status": "Confirmed",
     "minTemp": -2,
     "wetTemp": 3,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/6.jpg",
@@ -114,7 +108,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/7.jpg",
@@ -133,7 +126,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 7,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/8.jpg",
@@ -149,7 +141,6 @@
     "status": "Confirmed",
     "minTemp": 5,
     "wetTemp": 8,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/9.jpg",
@@ -169,7 +160,6 @@
     "dead": true,
     "minTemp": -2,
     "wetTemp": 4,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/10.jpg",
@@ -188,7 +178,6 @@
     "status": "Confirmed",
     "minTemp": -2,
     "wetTemp": 4,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/11.jpg",
@@ -208,7 +197,6 @@
     "dead": true,
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/12.jpg",
@@ -227,7 +215,6 @@
     "status": "Confirmed",
     "minTemp": -2,
     "wetTemp": 4,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/13.jpg",
@@ -246,7 +233,6 @@
     "status": "Confirmed",
     "minTemp": 10,
     "wetTemp": 12,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/14.jpg",
@@ -265,7 +251,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/15.jpg",
@@ -284,7 +269,6 @@
     "status": "Confirmed",
     "minTemp": 5,
     "wetTemp": 8,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/16.jpg",
@@ -303,7 +287,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/17.jpg",
@@ -322,7 +305,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/18.jpg",
@@ -341,7 +323,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/19.jpg",
@@ -360,7 +341,6 @@
     "status": "Confirmed",
     "minTemp": -2,
     "wetTemp": 3,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/20.jpg",
@@ -379,7 +359,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/21.jpg",
@@ -399,7 +378,6 @@
     "dead": true,
     "minTemp": -2,
     "wetTemp": 3,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/22.jpg",
@@ -418,7 +396,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/23.jpg",
@@ -434,7 +411,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/24.jpg",
@@ -453,7 +429,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/25.jpg",
@@ -472,7 +447,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 7,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/26.jpg",
@@ -491,7 +465,6 @@
     "status": "Confirmed",
     "minTemp": 10,
     "wetTemp": 12,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/27.jpg",
@@ -510,7 +483,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/28.jpg",
@@ -526,7 +498,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/29.jpg",
@@ -545,7 +516,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/30.jpg",
@@ -564,7 +534,6 @@
     "status": "Confirmed",
     "minTemp": -2,
     "wetTemp": 3,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/31.jpg",
@@ -583,7 +552,6 @@
     "status": "Confirmed",
     "minTemp": -2,
     "wetTemp": 4,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/32.jpg",
@@ -603,7 +571,6 @@
     "dead": true,
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/33.jpg",
@@ -622,7 +589,6 @@
     "status": "Confirmed",
     "minTemp": -2,
     "wetTemp": 4,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/34.jpg",
@@ -641,7 +607,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/35.jpg",
@@ -658,7 +623,6 @@
     "dead": true,
     "minTemp": 10,
     "wetTemp": 12,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/36.jpg",
@@ -677,7 +641,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 7,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/37.jpg",
@@ -696,7 +659,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 7,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/38.jpg",
@@ -715,7 +677,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/39.jpg",
@@ -734,7 +695,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/40.jpg",
@@ -753,7 +713,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/41.jpg",
@@ -772,7 +731,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/42.jpg",
@@ -795,7 +753,6 @@
     "status": "Confirmed",
     "minTemp": 5,
     "wetTemp": 8,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/43.jpg",
@@ -814,7 +771,6 @@
     "status": "Confirmed",
     "minTemp": 10,
     "wetTemp": 12,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/44.jpg",
@@ -833,7 +789,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 7,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/45.jpg",
@@ -852,7 +807,6 @@
     "status": "Confirmed",
     "minTemp": -4,
     "wetTemp": 3,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/46.jpg",
@@ -871,7 +825,6 @@
     "status": "Confirmed",
     "minTemp": 10,
     "wetTemp": 12,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/47.jpg",
@@ -891,7 +844,6 @@
     "dead": true,
     "minTemp": -5,
     "wetTemp": 2,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/48.jpg",
@@ -910,7 +862,6 @@
     "status": "Confirmed",
     "minTemp": 5,
     "wetTemp": 8,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/49.jpg",
@@ -929,7 +880,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/50.jpg",
@@ -945,7 +895,6 @@
     "status": "Confirmed",
     "minTemp": -8,
     "wetTemp": -5,
-    "paris": "outdoor",
     "myPhotos": [
       {
         "url": "photos/51.jpg",
@@ -964,7 +913,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/52.jpg",
@@ -980,7 +928,6 @@
     "status": "Confirmed",
     "minTemp": -2,
     "wetTemp": 4,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/53.jpg",
@@ -999,7 +946,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/54.jpg",
@@ -1018,7 +964,6 @@
     "status": "Guessed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/55.jpg",
@@ -1036,7 +981,6 @@
     "status": "Guessed",
     "minTemp": -4,
     "wetTemp": 3,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/56.jpg",
@@ -1054,7 +998,6 @@
     "status": "Guessed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/57.jpg",
@@ -1072,7 +1015,6 @@
     "status": "Unknown",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/58.jpg",
@@ -1090,7 +1032,6 @@
     "status": "Unknown",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/59.jpg",
@@ -1108,7 +1049,6 @@
     "status": "Confirmed",
     "minTemp": 5,
     "wetTemp": 10,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/60.jpg",
@@ -1127,7 +1067,6 @@
     "status": "Confirmed",
     "minTemp": -2,
     "wetTemp": 3,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/61.jpg",
@@ -1146,7 +1085,6 @@
     "status": "Unknown",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/62.jpg",
@@ -1164,7 +1102,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/63.jpg",
@@ -1183,7 +1120,6 @@
     "status": "Confirmed",
     "minTemp": -10,
     "wetTemp": 2,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/64.jpg",
@@ -1202,7 +1138,6 @@
     "status": "Confirmed",
     "minTemp": -2,
     "wetTemp": 4,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/65.jpg",
@@ -1221,7 +1156,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 7,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/66.jpg",
@@ -1240,7 +1174,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/67.jpg",
@@ -1256,7 +1189,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 8,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/68.jpg",
@@ -1275,7 +1207,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/69.jpg",
@@ -1294,7 +1225,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/70.jpg",
@@ -1313,7 +1243,6 @@
     "status": "Confirmed",
     "minTemp": 5,
     "wetTemp": 9,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/71.jpg",
@@ -1332,7 +1261,6 @@
     "status": "Confirmed",
     "minTemp": 5,
     "wetTemp": 8,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/72.jpg",
@@ -1351,7 +1279,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/73.jpg",
@@ -1370,7 +1297,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 8,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/74.jpg",
@@ -1389,7 +1315,6 @@
     "status": "Confirmed",
     "minTemp": 10,
     "wetTemp": 12,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/75.jpg",
@@ -1408,7 +1333,6 @@
     "status": "Confirmed",
     "minTemp": 5,
     "wetTemp": 10,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/76.jpg",
@@ -1427,7 +1351,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/77.jpg",
@@ -1446,7 +1369,6 @@
     "status": "Confirmed",
     "minTemp": -4,
     "wetTemp": 2,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/78.jpg",
@@ -1465,7 +1387,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 7,
-    "paris": "indoor",
     "myPhotos": [],
     "images": [
       "https://inaturalist-open-data.s3.amazonaws.com/photos/277548317/large.jpg",
@@ -1479,7 +1400,6 @@
     "status": "Confirmed",
     "minTemp": -10,
     "wetTemp": -10,
-    "paris": "outdoor",
     "myPhotos": [],
     "images": [
       "https://inaturalist-open-data.s3.amazonaws.com/photos/118455718/large.jpg",
@@ -1493,7 +1413,6 @@
     "status": "Confirmed",
     "minTemp": -20,
     "wetTemp": -15,
-    "paris": "outdoor",
     "myPhotos": [],
     "images": [
       "https://inaturalist-open-data.s3.amazonaws.com/photos/148595193/large.jpg",
@@ -1507,7 +1426,6 @@
     "status": "Confirmed",
     "minTemp": -20,
     "wetTemp": -15,
-    "paris": "outdoor",
     "myPhotos": [],
     "images": [
       "https://static.inaturalist.org/photos/13138284/large.jpg",
@@ -1521,7 +1439,6 @@
     "status": "Confirmed",
     "minTemp": -20,
     "wetTemp": -15,
-    "paris": "outdoor",
     "myPhotos": [],
     "images": [
       "https://inaturalist-open-data.s3.amazonaws.com/photos/64664600/large.jpeg",
@@ -1535,7 +1452,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 7,
-    "paris": "indoor",
     "myPhotos": [],
     "images": [
       "https://inaturalist-open-data.s3.amazonaws.com/photos/6227215/large.jpg",
@@ -1549,7 +1465,6 @@
     "status": "Confirmed",
     "minTemp": -2,
     "wetTemp": 4,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/85.jpg",
@@ -1568,7 +1483,6 @@
     "status": "Confirmed",
     "minTemp": 5,
     "wetTemp": 9,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/86.jpg",
@@ -1584,7 +1498,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 8,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/87.jpg",
@@ -1603,7 +1516,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 7,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/88.jpg",
@@ -1622,7 +1534,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 7,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/89.jpg",
@@ -1641,7 +1552,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/90.jpg",
@@ -1657,7 +1567,6 @@
     "status": "Confirmed",
     "minTemp": 7,
     "wetTemp": 10,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/91.jpg",
@@ -1676,7 +1585,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/92.jpg",
@@ -1696,7 +1604,6 @@
     "status": "Confirmed",
     "minTemp": 5,
     "wetTemp": 8,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/93.jpg",
@@ -1715,7 +1622,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/94.jpg",
@@ -1734,7 +1640,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/95.jpg",
@@ -1753,7 +1658,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/96.jpg",
@@ -1772,7 +1676,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/97.jpg",
@@ -1788,7 +1691,6 @@
     "status": "Confirmed",
     "minTemp": -5,
     "wetTemp": 5,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/98.jpg",
@@ -1807,7 +1709,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/99.jpg",
@@ -1826,7 +1727,6 @@
     "status": "Confirmed",
     "minTemp": 5,
     "wetTemp": 8,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/100.jpg",
@@ -1845,7 +1745,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/101.jpg",
@@ -1864,7 +1763,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 7,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/102.jpg",
@@ -1883,7 +1781,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/103.jpg",
@@ -1899,7 +1796,6 @@
     "status": "Confirmed",
     "minTemp": 10,
     "wetTemp": 12,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/104.jpg",
@@ -1918,7 +1814,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 7,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/105.jpg",
@@ -1937,7 +1832,6 @@
     "status": "Confirmed",
     "minTemp": -25,
     "wetTemp": -15,
-    "paris": "outdoor",
     "myPhotos": [
       {
         "url": "photos/106.jpg",
@@ -1956,7 +1850,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 8,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/107.jpg",
@@ -1975,7 +1868,6 @@
     "status": "Guessed",
     "minTemp": 2,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/108.jpg",
@@ -1994,7 +1886,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/109.jpg",
@@ -2013,7 +1904,6 @@
     "status": "Guessed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/110.jpg",
@@ -2032,7 +1922,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 8,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/111.jpg",
@@ -2051,7 +1940,6 @@
     "status": "Confirmed",
     "minTemp": -10,
     "wetTemp": 2,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/112.jpg",
@@ -2070,7 +1958,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/113.jpg",
@@ -2089,7 +1976,6 @@
     "status": "Guessed",
     "minTemp": -2,
     "wetTemp": 4,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/114.jpg",
@@ -2105,7 +1991,6 @@
     "status": "Confirmed",
     "minTemp": -2,
     "wetTemp": 4,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/115.jpg",
@@ -2121,7 +2006,6 @@
     "status": "Confirmed",
     "minTemp": -4,
     "wetTemp": 2,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/116.jpg",
@@ -2137,7 +2021,6 @@
     "status": "Confirmed",
     "minTemp": -15,
     "wetTemp": -8,
-    "paris": "outdoor",
     "myPhotos": [
       {
         "url": "photos/117.jpg",
@@ -2156,7 +2039,6 @@
     "status": "Confirmed",
     "minTemp": -2,
     "wetTemp": 4,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/118.jpg",
@@ -2174,7 +2056,6 @@
     "status": "Confirmed",
     "minTemp": -2,
     "wetTemp": 4,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/119.jpg",
@@ -2192,7 +2073,6 @@
     "status": "Confirmed",
     "minTemp": -2,
     "wetTemp": 4,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/120.jpg",
@@ -2208,7 +2088,6 @@
     "status": "Confirmed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/121.jpg",
@@ -2227,7 +2106,6 @@
     "status": "Guessed",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/122.jpg",
@@ -2243,7 +2121,6 @@
     "status": "Confirmed",
     "minTemp": -2,
     "wetTemp": 4,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/123.jpg",
@@ -2259,7 +2136,6 @@
     "status": "Guessed",
     "minTemp": -2,
     "wetTemp": 4,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/124.jpg",
@@ -2275,7 +2151,6 @@
     "status": "Confirmed",
     "minTemp": 5,
     "wetTemp": 8,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/125.jpg",
@@ -2294,7 +2169,6 @@
     "status": "Confirmed",
     "minTemp": -4,
     "wetTemp": 2,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/126.jpg",
@@ -2313,7 +2187,6 @@
     "status": "Confirmed",
     "minTemp": -2,
     "wetTemp": 3,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/127.jpg",
@@ -2331,7 +2204,6 @@
     "status": "Confirmed",
     "minTemp": 2,
     "wetTemp": 7,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/128.jpg",
@@ -2347,7 +2219,6 @@
     "status": "Confirmed",
     "minTemp": -2,
     "wetTemp": 4,
-    "paris": "shelter",
     "myPhotos": [
       {
         "url": "photos/129.jpg",
@@ -2366,7 +2237,6 @@
     "status": "Guessed",
     "minTemp": 2,
     "wetTemp": 6,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/130.jpg",
@@ -2382,7 +2252,6 @@
     "status": "Unknown",
     "minTemp": 0,
     "wetTemp": 5,
-    "paris": "indoor",
     "myPhotos": [
       {
         "url": "photos/131.jpg",

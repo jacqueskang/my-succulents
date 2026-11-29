@@ -337,6 +337,7 @@
     </div>
   </div>
 
+  <script src="paris-classification.js"></script>
   <script>
     let PLANTS = [];
 
@@ -354,10 +355,16 @@
       return `<span class="badge ${cls}" title="干燥最低温 ${fd} / 湿润淋雨最低温 ${fw}">干 ${fd} · 湿 ${fw}</span>`;
     }
 
-    function parisBadge(p) {
-      if (p === 'outdoor') return '<span class="badge p-outdoor" title="巴黎朝南露天阳台可淋雨过冬（需颗粒土排水好）">☀ 露养可过冬</span>';
-      if (p === 'shelter') return '<span class="badge p-shelter" title="巴黎阳台需靠墙防雨/干土才可过冬，寒潮需防护">☂ 防雨可过冬</span>';
-      return '<span class="badge p-indoor" title="巴黎冬季湿冷易冻伤或黑腐，建议入室过冬">🏠 冬季需入室</span>';
+    function parisFor(plant) {
+      return classifyParis(plant.minTemp, plant.wetTemp);
+    }
+
+    function parisBadge(plant) {
+      const paris = parisFor(plant);
+      if (paris === 'outdoor') return '<span class="badge p-outdoor" title="估算：湿冷耐受 ≤ -5°C；巴黎朝南露天阳台仍需颗粒土排水好">☀ 露养可过冬</span>';
+      if (paris === 'shelter') return '<span class="badge p-shelter" title="估算：干冷耐受 ≤ -2°C，但湿冷耐受高于 -5°C；需防雨/遮蔽">☂ 防雨可过冬</span>';
+      if (paris === 'indoor') return '<span class="badge p-indoor" title="估算：干冷耐受高于 -2°C，建议冬季入室">🏠 冬季需入室</span>';
+      return '<span class="badge t-mild" title="缺少有效的干冷或湿冷耐受温度，无法估算">待评估</span>';
     }
 
     function openLb(url, title) {
@@ -378,9 +385,9 @@
     function render() {
       const q = searchQuery.trim().toLowerCase();
       let filtered = PLANTS.filter(p => {
-        if (activeFilter === 'paris-outdoor' && p.paris !== 'outdoor') return false;
-        if (activeFilter === 'paris-shelter' && p.paris !== 'shelter') return false;
-        if (activeFilter === 'paris-indoor' && p.paris !== 'indoor') return false;
+        if (activeFilter === 'paris-outdoor' && parisFor(p) !== 'outdoor') return false;
+        if (activeFilter === 'paris-shelter' && parisFor(p) !== 'shelter') return false;
+        if (activeFilter === 'paris-indoor' && parisFor(p) !== 'indoor') return false;
         if (activeFilter === 'has-photo' && !(p.myPhotos && p.myPhotos.length)) return false;
         if (activeFilter === 'no-photo' && (p.myPhotos && p.myPhotos.length)) return false;
         if (activeFilter === 'alive' && p.dead) return false;
@@ -451,7 +458,7 @@
                 </div>
                 <div class="badges">
                   ${p.dead ? '<span class="badge dead">已故</span>' : ''}
-                  ${parisBadge(p.paris)}
+                  ${parisBadge(p)}
                   ${tempBadge(p.minTemp, p.wetTemp)}
                   <span class="badge ${p.status}">${p.status}</span>
                 </div>
@@ -483,7 +490,7 @@
                       <div class="plant-zh">${escapeHtml(p.zh || '')}</div>
                     </td>
                     <td>${tempBadge(p.minTemp, p.wetTemp)}</td>
-                    <td>${parisBadge(p.paris)}</td>
+                    <td>${parisBadge(p)}</td>
                     <td><span class="badge ${p.status}">${p.status}</span></td>
                     <td>
                       <div class="thumb-row">
@@ -506,9 +513,9 @@
         cConfirmed: count(p => p.status === 'Confirmed'),
         cGuessed: count(p => p.status === 'Guessed'),
         cUnknown: count(p => p.status === 'Unknown'),
-        cOutdoor: count(p => p.paris === 'outdoor'),
-        cShelter: count(p => p.paris === 'shelter'),
-        cIndoor: count(p => p.paris === 'indoor'),
+        cOutdoor: count(p => parisFor(p) === 'outdoor'),
+        cShelter: count(p => parisFor(p) === 'shelter'),
+        cIndoor: count(p => parisFor(p) === 'indoor'),
         cHasPhoto: count(p => p.myPhotos && p.myPhotos.length > 0),
         cNoPhoto: count(p => !p.myPhotos || p.myPhotos.length === 0),
         cAlive: count(p => !p.dead),
