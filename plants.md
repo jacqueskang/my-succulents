@@ -18,7 +18,9 @@
 ## 字段说明
 
 - `minTemp`：最低耐受温度；`maxTemp`：最高耐受温度。数值仅在有来源明确支持时填写。
+- `family`：科；`genus`：属。未核实前为 `null`。
 - `winterWaterStop`：冬季休眠期间是否需要彻底断水；`true` = 是，`false` = 不要求彻底断水，`null` = 未核实。
+- `careTip`：简短的植物养护建议；`null` = 尚未补充或核实。
 - 温度仅在有明确可靠来源时填写；`null` 表示本次核验未找到足够证据。
 - 温度证据覆盖：高 = 每项已填写温度至少两条不同链接来源；中 = 每项至少一条；低 = 来源只覆盖部分已填写温度；未核实 = 没有已核实来源。此指标不自动判断来源间是否一致。
   - 巴黎冬季估算只根据 `minTemp`：`minTemp ≤ -2°C` 标记为阳台需防雨/遮蔽，较高温度标记为冬季需入室；该估算不判断露天淋雨耐受。缺少 `minTemp` 时标为待评估。
@@ -28,11 +30,14 @@
 
 - 学名：`Delosperma cooperi`
 - 中文名：露子花 / 紫花日中花
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-15°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -49,11 +54,14 @@
 
 - 学名：`Sedum palmeri`
 - 中文名：薄化妆
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-10°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -70,11 +78,14 @@
 
 - 学名：`Crassula perforata`
 - 中文名：星乙女 / 钱串景天
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -91,11 +102,14 @@
 
 - 学名：`Sedum stahlii`
 - 中文名：珊瑚珠
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -111,11 +125,14 @@
 
 - 学名：`Crassula ovata 'Obliqua'`
 - 中文名：斜叶玉树 / 斜叶花月
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -131,11 +148,14 @@
 
 - 学名：`Sedum commixtum`
 - 中文名：杂景天
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -152,11 +172,14 @@
 
 - 学名：`Sedum lucidum obesum`
 - 中文名：肥叶景天 / 胖叶景天
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -173,11 +196,14 @@
 
 - 学名：`Zebra haworthia`
 - 中文名：条纹十二卷
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -193,11 +219,14 @@
 
 - 学名：`Kalanchoe daigremontiana`
 - 中文名：落地生根 / 宽叶不死鸟
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -214,11 +243,14 @@
 
 - 学名：`Echeveria albicans`
 - 中文名：白月影
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -235,11 +267,14 @@
 
 - 学名：`Pachyphytum ‘Chiseled Stone’`
 - 中文名：千代田之松
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -256,11 +291,14 @@
 
 - 学名：`Echeveria Multicaulis`
 - 中文名：多茎莲 / 铜壶
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -277,11 +315,14 @@
 
 - 学名：`Echeveria runyonii 'Topsy Turvy'`
 - 中文名：特玉莲
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -298,11 +339,14 @@
 
 - 学名：`Schlumbergera truncata`
 - 中文名：蟹爪兰
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -319,11 +363,14 @@
 
 - 学名：`Cotyledon tomentosa`
 - 中文名：熊童子
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -340,11 +387,14 @@
 
 - 学名：`Curio rowleyanus`
 - 中文名：佛珠 / 情人泪
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -361,11 +411,14 @@
 
 - 学名：`Senecio serpens`
 - 中文名：蓝松 / 蓝粉笔
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -382,11 +435,14 @@
 
 - 学名：`Aeonium haworthii 'Kiwi'`
 - 中文名：夕映（法师）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -403,11 +459,14 @@
 
 - 学名：`Crassula schimperi ssp. phyturus`
 - 中文名：鱼尾青锁龙
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -424,11 +483,14 @@
 
 - 学名：`Sedum treleasei`
 - 中文名：天使之泪
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -445,11 +507,14 @@
 
 - 学名：`Crassula brevifolia`
 - 中文名：短叶青锁龙
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -466,11 +531,14 @@
 
 - 学名：`Sedeveria 'Letizia'`
 - 中文名：蒂亚
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -487,11 +555,14 @@
 
 - 学名：`Crassula perforata 'Conjuncta'`
 - 中文名：南十字星 / 博星
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -507,11 +578,14 @@
 
 - 学名：`Cotyledon pendens`
 - 中文名：悬垂银波锦 / 吊钟银波锦
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -528,11 +602,14 @@
 
 - 学名：`Pachyphytum oviferum`
 - 中文名：星美人 / 桃美人
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -549,11 +626,14 @@
 
 - 学名：`Haworthia cymbiformis`
 - 中文名：宝草
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -570,11 +650,14 @@
 
 - 学名：`Euphorbia trigona`
 - 中文名：彩云阁
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -591,11 +674,14 @@
 
 - 学名：`Crassula arborescens ssp. 'Blue Bird'`
 - 中文名：蓝鸟玉树 / 波叶银杏木
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -611,11 +697,14 @@
 
 - 学名：`Crassula tetragona`
 - 中文名：方茎青锁龙 / 迷你松
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -632,11 +721,14 @@
 
 - 学名：`Crassula muscosa 'Polpodacea'`
 - 中文名：若绿
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -653,11 +745,14 @@
 
 - 学名：`Sedum rubrotinctum`
 - 中文名：虹之玉
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -674,11 +769,14 @@
 
 - 学名：`Crassula rupestris`
 - 中文名：爱星 / 岩青锁龙
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -695,11 +793,14 @@
 
 - 学名：`Crassula socialis`
 - 中文名：群生青锁龙 / 姬星青锁龙
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -716,11 +817,14 @@
 
 - 学名：`Echeveria prolifica`
 - 中文名：子持白莲
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -737,11 +841,14 @@
 
 - 学名：`Crassula ovata 'Hummel's Sunset'`
 - 中文名：黄金花月 / 落日之雁
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -757,11 +864,14 @@
 
 - 学名：`Peperomia ferreyrae`
 - 中文名：开心豆椒草 / 塔椒草
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -778,11 +888,14 @@
 
 - 学名：`Haworthiopsis attenuata`
 - 中文名：条纹十二卷
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -799,11 +912,14 @@
 
 - 学名：`Gasteria 'Little Warty' (or Gasteria bicolor)`
 - 中文名：卧牛（小疣卧牛 / 恐龙掌）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -820,11 +936,14 @@
 
 - 学名：`Portulacaria afra`
 - 中文名：金枝玉叶
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -841,11 +960,14 @@
 
 - 学名：`Crassula 'Springtime'`
 - 中文名：春之梦 / 春之奇迹
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -862,11 +984,14 @@
 
 - 学名：`x Gasteraloe 'Flow'`
 - 中文名：鲨鱼掌芦荟（流光）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -883,11 +1008,14 @@
 
 - 学名：`Echeveria 'Perle von Nürnberg'`
 - 中文名：紫珍珠（纽伦堡珍珠）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -905,11 +1033,14 @@
 
 - 学名：`Portulacaria afra 'Variegata'`
 - 中文名：雅乐之舞
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -926,11 +1057,14 @@
 
 - 学名：`Peperomia axillaris (or Peperomia dolabriformis)`
 - 中文名：斧叶椒草
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -947,11 +1081,14 @@
 
 - 学名：`Haworthiopsis limifolia`
 - 中文名：琉璃殿
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -968,11 +1105,14 @@
 
 - 学名：`Echeveria pulidonis`
 - 中文名：花月夜
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-4°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -989,11 +1129,14 @@
 
 - 学名：`Dracaena angolensis (syn. Sansevieria cylindrica)`
 - 中文名：棒叶虎尾兰
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1010,11 +1153,14 @@
 
 - 学名：`Sinocrassula yunnanensis`
 - 中文名：四马路 / 云南石莲
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-5°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1031,11 +1177,14 @@
 
 - 学名：`Kalanchoe humilis`
 - 中文名：虎纹伽蓝菜 / 沙漠惊奇
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1052,11 +1201,14 @@
 
 - 学名：`Crassula ovata 'Gollum'`
 - 中文名：吸财树 / 筒叶花月
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1072,11 +1224,14 @@
 
 - 学名：`Graptopetalum paraguayense`
 - 中文名：胧月
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-8°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1093,11 +1248,14 @@
 
 - 学名：`Crassula arborescens subsp. undulatifolia`
 - 中文名：波叶玉树 / 蓝鸟玉树
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1113,11 +1271,14 @@
 
 - 学名：`x Graptoveria 'Pink Ruby'`
 - 中文名：红宝石 / 粉红宝石
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1134,11 +1295,14 @@
 
 - 学名：`Haworthia arachnoidea`
 - 中文名：曲水之宴 / 蛛丝十二卷
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1155,11 +1319,14 @@
 
 - 学名：`Pachyphytum / x Pachyveria sp.`
 - 中文名：厚叶草属 / 厚叶莲属（待确认）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1175,11 +1342,14 @@
 
 - 学名：`Aloe perfoliata`
 - 中文名：不夜城芦荟 / 圣诞芦荟（待确认）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：-4°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1195,11 +1365,14 @@
 
 - 学名：`Crassula ovata`
 - 中文名：玉树 / 花月（待确认）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1215,11 +1388,14 @@
 
 - 学名：`Unidentified (Glaucous rosette succulent)`
 - 中文名：未鉴定（白粉莲座多肉）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Unknown`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1235,11 +1411,14 @@
 
 - 学名：`Unidentified (Dark compact succulent)`
 - 中文名：未鉴定（暗色紧凑多肉）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Unknown`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1255,11 +1434,14 @@
 
 - 学名：`Euphorbia cv. 'Cocklebur'`
 - 中文名：铁甲丸（苏珊娜×铁甲杂交）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1276,11 +1458,14 @@
 
 - 学名：`Aloe aculeata`
 - 中文名：锐刺芦荟（刺座芦荟）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1297,11 +1482,14 @@
 
 - 学名：`Unidentified (Echeveria / Graptoveria rosette)`
 - 中文名：未鉴定（拟石莲/风车莲属）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Unknown`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1317,11 +1505,14 @@
 
 - 学名：`Agave dragonis`
 - 中文名：龙舌兰·龙趾（龙之龙舌兰）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1338,11 +1529,14 @@
 
 - 学名：`Agave victoriae-reginae 'Superba'`
 - 中文名：超级笹之雪（女王龙舌兰）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-10°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1359,11 +1553,14 @@
 
 - 学名：`Hildewintera colademononis (syn. Cleistocactus winteri subsp. colademononis)`
 - 中文名：猴尾柱
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1380,11 +1577,14 @@
 
 - 学名：`Kleinia stapeliiformis (syn. Senecio stapeliiformis)`
 - 中文名：铁锡杖
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1401,11 +1601,14 @@
 
 - 学名：`Agave titanota 'Mini'`
 - 中文名：迷你严龙
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1421,11 +1624,14 @@
 
 - 学名：`Agave titanota 'Black & Blue' Variegata Marginata Aurea`
 - 中文名：严龙·黑蓝黄覆轮锦（BB锦）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1442,11 +1648,14 @@
 
 - 学名：`Agave titanota 'Juggernaut'`
 - 中文名：严龙·破坏神（巨兽）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1463,11 +1672,14 @@
 
 - 学名：`Agave titanota 'Red Catweazle'`
 - 中文名：严龙·红猫
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1484,11 +1696,14 @@
 
 - 学名：`Haworthia heidelbergensis 'Variegata'`
 - 中文名：海德堡寿锦
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1505,11 +1720,14 @@
 
 - 学名：`Haworthia cooperi var. venusta`
 - 中文名：冰灯玉露 / 毛玉露
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1526,11 +1744,14 @@
 
 - 学名：`Crassula ovata 'Variegata'`
 - 中文名：花月锦 / 三色花月
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1547,11 +1768,14 @@
 
 - 学名：`Agave isthmensis 'Ohi Raijin Shiro Nakafu'`
 - 中文名：王妃雷神白中斑
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1568,11 +1792,14 @@
 
 - 学名：`Euphorbia neriifolia f. cristata 'Variegata'`
 - 中文名：麒麟掌锦（金刚纂缀化锦）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1589,11 +1816,14 @@
 
 - 学名：`Euphorbia meloformis 'Variegata'`
 - 中文名：贵青玉锦
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1610,11 +1840,14 @@
 
 - 学名：`Crassula capitella 'Campfire'`
 - 中文名：火祭
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1631,11 +1864,14 @@
 
 - 学名：`Cotyledon orbiculata var. orbiculata 'Engleri'`
 - 中文名：银波锦（恩格勒福娘）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-4°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1652,11 +1888,14 @@
 
 - 学名：`Curio articulatus (syn. Senecio articulatus)`
 - 中文名：七宝树（烛台植物）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1673,11 +1912,14 @@
 
 - 学名：`Sedum kimnachii`
 - 中文名：金氏景天（韩国景天）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-10°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1694,11 +1936,14 @@
 
 - 学名：`Petrosedum rupestre (syn. Sedum reflexum) 'Cushion Yellow'`
 - 中文名：黄金反曲景天（黄金松叶景天）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-20°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1715,11 +1960,14 @@
 
 - 学名：`Petrosedum rupestre (syn. Sedum reflexum) 'Angelina'`
 - 中文名：安吉丽娜松叶景天（黄金松叶景天）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-20°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1736,11 +1984,14 @@
 
 - 学名：`Phedimus spurius (syn. Sedum spurium) 'Red Carpet'`
 - 中文名：红毯高加索景天（龙血景天）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-20°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1757,11 +2008,14 @@
 
 - 学名：`Curio radicans (syn. Senecio radicans)`
 - 中文名：弦月 / 香蕉串
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1778,11 +2032,14 @@
 
 - 学名：`Glottiphyllum nelii`
 - 中文名：宝绿（尼氏舌叶花）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1799,11 +2056,14 @@
 
 - 学名：`Haworthiopsis limifolia 'Variegata'`
 - 中文名：琉璃殿锦
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1819,11 +2079,14 @@
 
 - 学名：`Euphorbia obesa`
 - 中文名：布纹球 / 晃玉
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1840,11 +2103,14 @@
 
 - 学名：`Crassula deceptor`
 - 中文名：白妙（巴氏青锁龙）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1861,11 +2127,14 @@
 
 - 学名：`Haworthia retusa`
 - 中文名：寿（星之寿 / 窗寿）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1882,11 +2151,14 @@
 
 - 学名：`Echeveria 'Pig Nose'`
 - 中文名：猪鼻拟石莲（喇叭粉红）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1902,11 +2174,14 @@
 
 - 学名：`Euphorbia mammillaris 'Variegata'`
 - 中文名：白桦麒麟
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：7°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1923,11 +2198,14 @@
 
 - 学名：`Echeveria 'Cubic Frost'`
 - 中文名：立方冻 / 立体霜
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1944,11 +2222,14 @@
 
 - 学名：`Kleinia petraea (syn. Senecio jacobsenii) 'Variegata'`
 - 中文名：雅乐之华 / 垂盆千里光锦
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1965,11 +2246,14 @@
 
 - 学名：`Aeonium 'Medusa' (Pink)`
 - 中文名：美杜莎法师（粉美杜莎）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -1986,11 +2270,14 @@
 
 - 学名：`Aeonium 'Black Poison' Variegata`
 - 中文名：黑毒法师锦 / 巫毒法师锦
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2007,11 +2294,14 @@
 
 - 学名：`Cotyledon flanaganii 'Variegata' (Long Leaf)`
 - 中文名：长叶弗拉纳根福娘锦（长叶银波锦）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2028,11 +2318,14 @@
 
 - 学名：`Crassula ovata 'Hummel's Sunset' Variegata`
 - 中文名：落日之雁锦（黄金花月锦）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2048,11 +2341,14 @@
 
 - 学名：`Astrophytum myriostigma`
 - 中文名：鸾凤玉
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-5°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2069,11 +2365,14 @@
 
 - 学名：`x Graptoveria 'Titubans' Variegata`
 - 中文名：白牡丹锦
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2090,11 +2389,14 @@
 
 - 学名：`Haworthia truncata`
 - 中文名：玉扇
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2111,11 +2413,14 @@
 
 - 学名：`Aeonium 'Sunburst'`
 - 中文名：灿烂法师（日光法师锦）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2132,11 +2437,14 @@
 
 - 学名：`Crassula columella`
 - 中文名：小柱青锁龙（柱状青锁龙）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2153,11 +2461,14 @@
 
 - 学名：`Echeveria 'Trumpet Pinky'`
 - 中文名：粉红喇叭（喇叭粉红）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2173,11 +2484,14 @@
 
 - 学名：`Sansevieria ehrenbergii 'Samurai' (syn. Dracaena hanningtonii)`
 - 中文名：武士虎尾兰（小武士）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2194,11 +2508,14 @@
 
 - 学名：`Anacampseros telephiastrum f. variegata 'Sunrise'`
 - 中文名：樱吹雪 / 吹雪之松锦
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2215,11 +2532,14 @@
 
 - 学名：`Sempervivum arachnoideum`
 - 中文名：卷绢 / 蛛丝长生草
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-25°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2236,11 +2556,14 @@
 
 - 学名：`Fenestraria rhopalophylla`
 - 中文名：五十铃玉 / 群玉
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2257,11 +2580,14 @@
 
 - 学名：`Aeonium 'Mardi Gras'`
 - 中文名：彩虹法师 / 狂欢节法师（待确认）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2278,11 +2604,14 @@
 
 - 学名：`Cotyledon tomentosa 'Variegata'`
 - 中文名：熊童子锦
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2299,11 +2628,14 @@
 
 - 学名：`Crassula rupestris subsp. marnieriana (Baby's Necklace)`
 - 中文名：钱串 / 串钱景天（待确认）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2320,11 +2652,14 @@
 
 - 学名：`Conophytum bilobum subsp. altum (L.Bolus) S.A.Hammer`
 - 中文名：口笛
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2341,11 +2676,14 @@
 
 - 学名：`Titanopsis calcarea`
 - 中文名：天女
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-10°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2362,11 +2700,14 @@
 
 - 学名：`Aeonium saundersii`
 - 中文名：桑德斯莲
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2383,11 +2724,14 @@
 
 - 学名：`Graptosedum 'Paseo'`
 - 中文名：Paseo 景天杂交种（待确认）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2403,11 +2747,14 @@
 
 - 学名：`Echeveria pulvinata 'Devotion'`
 - 中文名：锦司晃（Devotion）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2423,11 +2770,14 @@
 
 - 学名：`Cotyledon orbiculata var. oblonga`
 - 中文名：银波锦（长圆叶变种）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-4°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2443,11 +2793,14 @@
 
 - 学名：`Sedum hirsutum subsp. baeticum`
 - 中文名：毛叶景天（贝蒂卡亚种）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-15°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2464,11 +2817,14 @@
 
 - 学名：`Pachyveria scheideckeri 'Albocarinata'`
 - 中文名：Albocarinata 厚叶莲
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2484,11 +2840,14 @@
 
 - 学名：`Echeveria subcorymbosa Lau 026`
 - 中文名：劳氏拟石莲（Lau 026）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2504,11 +2863,14 @@
 
 - 学名：`Crassula orbiculata`
 - 中文名：圆叶青锁龙
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2524,11 +2886,14 @@
 
 - 学名：`Echeveria tolimanensis`
 - 中文名：托利曼拟石莲
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2545,11 +2910,14 @@
 
 - 学名：`Crassula 'Benjamin'`
 - 中文名：Benjamin 青锁龙（待确认）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2565,11 +2933,14 @@
 
 - 学名：`Sedeveria 'Blue Mist'`
 - 中文名：蓝雾景天石莲
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2585,11 +2956,14 @@
 
 - 学名：`Graptoveria 'Arje'`
 - 中文名：Arje 拟石莲杂交种（待确认）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2605,11 +2979,14 @@
 
 - 学名：`Sedum burrito`
 - 中文名：丸叶新玉缀
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2626,11 +3003,14 @@
 
 - 学名：`Aloe aristata`
 - 中文名：绫锦芦荟
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-4°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2647,11 +3027,14 @@
 
 - 学名：`Sedum clavatum`
 - 中文名：薄叶景天
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2667,11 +3050,14 @@
 
 - 学名：`Crassula swazensis 'Variegata'`
 - 中文名：斑锦斯瓦济青锁龙
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2687,11 +3073,14 @@
 
 - 学名：`Echeveria agavoides`
 - 中文名：口红 / 吉娃娃
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2708,11 +3097,14 @@
 
 - 学名：`Aeonium sp.`
 - 中文名：法师（品种待确认）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2728,11 +3120,14 @@
 
 - 学名：`Unidentified (Globular cactus)`
 - 中文名：未鉴定（球形仙人掌）
+- 科（family）：待核实
+- 属（genus）：待核实
 - 鉴定状态：`Unknown`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
+- 养护建议（careTip）：待补充/核实
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。

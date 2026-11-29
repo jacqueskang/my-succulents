@@ -54,7 +54,9 @@ const lines = [
   '## 字段说明',
   '',
   '- `minTemp`：最低耐受温度；`maxTemp`：最高耐受温度。数值仅在有来源明确支持时填写。',
+  '- `family`：科；`genus`：属。未核实前为 `null`。',
   '- `winterWaterStop`：冬季休眠期间是否需要彻底断水；`true` = 是，`false` = 不要求彻底断水，`null` = 未核实。',
+  '- `careTip`：简短的植物养护建议；`null` = 尚未补充或核实。',
   '- 温度仅在有明确可靠来源时填写；`null` 表示本次核验未找到足够证据。',
   '- 温度证据覆盖：高 = 每项已填写温度至少两条不同链接来源；中 = 每项至少一条；低 = 来源只覆盖部分已填写温度；未核实 = 没有已核实来源。此指标不自动判断来源间是否一致。',
   '  - 巴黎冬季估算只根据 `minTemp`：`minTemp ≤ -2°C` 标记为阳台需防雨/遮蔽，较高温度标记为冬季需入室；该估算不判断露天淋雨耐受。缺少 `minTemp` 时标为待评估。',
@@ -66,11 +68,14 @@ for (const plant of plants) {
   lines.push(`## Plant #${plant.id}`, '');
   lines.push(`- 学名：${inline(plant.name)}`);
   lines.push(`- 中文名：${plant.zh || '未提供'}`);
+  lines.push(`- 科（family）：${plant.family || '待核实'}`);
+  lines.push(`- 属（genus）：${plant.genus || '待核实'}`);
   lines.push(`- 鉴定状态：${inline(plant.status)}`);
   lines.push(`- 最低耐受温度（minTemp）：${temperature(plant.minTemp)}`);
   lines.push(`- 最高耐受温度（maxTemp）：${temperature(plant.maxTemp)}`);
   lines.push(`- 温度证据覆盖：${temperatureConfidenceLabels[getTemperatureConfidence(plant)]}`);
   lines.push(`- 冬季是否彻底断水（winterWaterStop）：${winterWaterLabels[String(plant.winterWaterStop)] ?? '未核实'}`);
+  lines.push(`- 养护建议（careTip）：${plant.careTip || '待补充/核实'}`);
   const paris = parisFor(plant);
   lines.push(`- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：${paris ? `${inline(paris)} — ${parisLabels[paris]}` : '待评估（最低温数据不足）'}`);
   for (const [field, label] of [['minTemp', '最低耐受温度'], ['maxTemp', '最高耐受温度']]) {
