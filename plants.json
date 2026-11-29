@@ -125,6 +125,7 @@
     "genus": "Sedum",
     "nativeRange": "墨西哥",
     "status": "Confirmed",
+    "dead": true,
     "minTemp": -2,
     "maxTemp": 35,
     "winterWaterStop": false,
