@@ -307,7 +307,7 @@
           </div>
         </div>
         <div class="right-controls">
-          <input id="searchInput" type="search" placeholder="搜索编号、中文名、学名或实拍日期..." />
+          <input id="searchInput" type="search" placeholder="搜索编号、学名、中文名、科属、分布区、养护或实拍日期..." />
           <select id="sortSelect" class="sort-select">
             <option value="id">按编号排序 (#)</option>
             <option value="temp-desc">按最低耐温（最不耐寒在前）</option>
@@ -322,9 +322,12 @@
           <button class="pill" data-filter="Confirmed">Confirmed (<span id="cConfirmed">0</span>)</button>
           <button class="pill" data-filter="Guessed">Guessed (<span id="cGuessed">0</span>)</button>
           <button class="pill" data-filter="Unknown">Unknown (<span id="cUnknown">0</span>)</button>
+          <button class="pill" data-filter="hardy">耐严寒 ≤-8°C (<span id="cHardy">0</span>)</button>
           <button class="pill" data-filter="paris-shelter">需防雨/遮蔽 (<span id="cShelter">0</span>)</button>
           <button class="pill" data-filter="paris-indoor">冬季需入室 (<span id="cIndoor">0</span>)</button>
-          <button class="pill" data-filter="paris-unknown">温度待评估 (<span id="cParisUnknown">0</span>)</button>
+          <button class="pill" data-filter="winter-stop">冬季彻底断水 (<span id="cWinterStop">0</span>)</button>
+          <button class="pill" data-filter="winter-keep">冬季可少水 (<span id="cWinterKeep">0</span>)</button>
+          <button class="pill" data-filter="winter-type">冬型种 (<span id="cWinterType">0</span>)</button>
           <button class="pill" data-filter="has-photo">有实拍 (<span id="cHasPhoto">0</span>)</button>
           <button class="pill" data-filter="no-photo">缺实拍 (<span id="cNoPhoto">0</span>)</button>
           <button class="pill" data-filter="alive">在养 (<span id="cAlive">0</span>)</button>
@@ -408,9 +411,12 @@
     function render() {
       const q = searchQuery.trim().toLowerCase();
       let filtered = PLANTS.filter(p => {
+        if (activeFilter === 'hardy' && !(Number.isFinite(p.minTemp) && p.minTemp <= -8)) return false;
         if (activeFilter === 'paris-shelter' && parisFor(p) !== 'shelter') return false;
         if (activeFilter === 'paris-indoor' && parisFor(p) !== 'indoor') return false;
-        if (activeFilter === 'paris-unknown' && parisFor(p) !== null) return false;
+        if (activeFilter === 'winter-stop' && p.winterWaterStop !== true) return false;
+        if (activeFilter === 'winter-keep' && p.winterWaterStop !== false) return false;
+        if (activeFilter === 'winter-type' && !(p.careTip || '').includes('冬型种')) return false;
         if (activeFilter === 'has-photo' && !(p.myPhotos && p.myPhotos.length)) return false;
         if (activeFilter === 'no-photo' && (p.myPhotos && p.myPhotos.length)) return false;
         if (activeFilter === 'alive' && p.dead) return false;
@@ -419,7 +425,8 @@
         if (q) {
           const dates = (p.myPhotos || []).map(x => x.date).join(' ');
           const deadTxt = p.dead ? '已故 已死 死了 dead rip' : '';
-          const hay = `#${p.id} ${p.name} ${p.zh || ''} ${p.nativeRange || ''} ${p.status} ${dates} ${deadTxt} ${p.minTemp}°c ${p.maxTemp}°c`.toLowerCase();
+          const waterTxt = p.winterWaterStop === true ? '冬季彻底断水 断水' : p.winterWaterStop === false ? '冬季可少水 不要求断水' : '';
+          const hay = `#${p.id} ${p.name} ${p.zh || ''} ${p.family || ''} ${p.genus || ''} ${p.nativeRange || ''} ${p.careTip || ''} ${p.status} ${dates} ${deadTxt} ${waterTxt} ${p.minTemp}°c ${p.maxTemp}°c`.toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
@@ -546,9 +553,12 @@
         cConfirmed: count(p => p.status === 'Confirmed'),
         cGuessed: count(p => p.status === 'Guessed'),
         cUnknown: count(p => p.status === 'Unknown'),
+        cHardy: count(p => Number.isFinite(p.minTemp) && p.minTemp <= -8),
         cShelter: count(p => parisFor(p) === 'shelter'),
         cIndoor: count(p => parisFor(p) === 'indoor'),
-        cParisUnknown: count(p => parisFor(p) === null),
+        cWinterStop: count(p => p.winterWaterStop === true),
+        cWinterKeep: count(p => p.winterWaterStop === false),
+        cWinterType: count(p => (p.careTip || '').includes('冬型种')),
         cHasPhoto: count(p => p.myPhotos && p.myPhotos.length > 0),
         cNoPhoto: count(p => !p.myPhotos || p.myPhotos.length === 0),
         cAlive: count(p => !p.dead),
