@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+
+cd "$(git rev-parse --show-toplevel)"
+
+if ! git diff --quiet -- plants.json; then
+  echo "pre-commit: stage plants.json first so plants.md matches the committed data." >&2
+  exit 1
+fi
+
+node scripts/sync-plants-markdown.js
+git add -- plants.md

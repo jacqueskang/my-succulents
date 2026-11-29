@@ -1,0 +1,1958 @@
+# 多肉植物资料库
+
+> 本文由 `node scripts/sync-plants-markdown.js` 从 `plants.json` 生成，供 Notebook 检索与问答使用；pre-commit hook 会自动重建并暂存本文。
+
+## 数据概览
+
+- 植物总数：131
+- Confirmed：118
+- Guessed：9
+- Unknown：4
+- 巴黎露养可过冬：9
+- 需防雨/遮蔽过冬：32
+- 冬季需入室：90
+- 有实拍：125
+- 无实拍：6
+- 在养：125
+- 已故：6
+
+## 字段说明
+
+- `minTemp`：干燥环境下的最低耐受温度。
+- `wetTemp`：湿润、淋雨环境下的最低耐受温度。
+- `paris`：巴黎冬季分类；`outdoor` 为露养，`shelter` 为防雨/遮蔽，`indoor` 为入室。
+- 实拍照片保留照片日期和本地路径；参考图片保留原始 URL。温度为摄氏度。
+
+## Plant #1
+
+- 学名：`Delosperma cooperi`
+- 中文名：露子花 / 紫花日中花
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-15°C
+- 湿润淋雨耐受最低温（wetTemp）：-10°C
+- 巴黎冬季分类（paris）：`outdoor` — 巴黎露养可过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/1.jpg`
+- 参考图片：
+  - `https://static.inaturalist.org/photos/585366703/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/628536207/large.jpg`
+
+## Plant #2
+
+- 学名：`Sedum palmeri`
+- 中文名：薄化妆
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-10°C
+- 湿润淋雨耐受最低温（wetTemp）：-8°C
+- 巴黎冬季分类（paris）：`outdoor` — 巴黎露养可过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/2.jpg`
+- 参考图片：
+  - `https://static.inaturalist.org/photos/64317787/large.jpeg`
+  - `https://static.inaturalist.org/photos/14614332/large.jpeg`
+
+## Plant #3
+
+- 学名：`Crassula perforata`
+- 中文名：星乙女 / 钱串景天
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/3.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/65665967/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/54202680/large.jpeg`
+
+## Plant #4
+
+- 学名：`Sedum stahlii`
+- 中文名：珊瑚珠
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：3°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/4.jpg`
+- 参考图片：
+  - 无
+
+## Plant #5
+
+- 学名：`Crassula ovata 'Obliqua'`
+- 中文名：斜叶玉树 / 斜叶花月
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/5.jpg`
+- 参考图片：
+  - 无
+
+## Plant #6
+
+- 学名：`Sedum commixtum`
+- 中文名：杂景天
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：3°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/6.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/126667757/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/126667673/large.jpg`
+
+## Plant #7
+
+- 学名：`Sedum lucidum obesum`
+- 中文名：肥叶景天 / 胖叶景天
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/7.jpg`
+- 参考图片：
+  - `https://static.inaturalist.org/photos/109281686/large.jpeg`
+  - `https://static.inaturalist.org/photos/29061208/large.jpg`
+
+## Plant #8
+
+- 学名：`Zebra haworthia`
+- 中文名：条纹十二卷
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：7°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/8.jpg`
+- 参考图片：
+  - 无
+
+## Plant #9
+
+- 学名：`Kalanchoe daigremontiana`
+- 中文名：落地生根 / 宽叶不死鸟
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：5°C
+- 湿润淋雨耐受最低温（wetTemp）：8°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/9.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/117767170/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/32866619/large.jpg`
+
+## Plant #10
+
+- 学名：`Echeveria albicans`
+- 中文名：白月影
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：4°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：已故
+- 我的实拍：
+  - 日期：`2022-08`；文件：`photos/10.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/9087424/large.jpeg`
+  - `https://static.inaturalist.org/photos/14385495/large.jpeg`
+
+## Plant #11
+
+- 学名：`Pachyphytum ‘Chiseled Stone’`
+- 中文名：千代田之松
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：4°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-08`；文件：`photos/11.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/2947013/large.JPG`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/19606749/large.jpeg`
+
+## Plant #12
+
+- 学名：`Echeveria Multicaulis`
+- 中文名：多茎莲 / 铜壶
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：已故
+- 我的实拍：
+  - 日期：`2022-08`；文件：`photos/12.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/91653816/large.jpg`
+  - `https://static.inaturalist.org/photos/185852891/large.jpeg`
+
+## Plant #13
+
+- 学名：`Echeveria runyonii 'Topsy Turvy'`
+- 中文名：特玉莲
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：4°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/13.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/170377081/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/471831942/large.jpeg`
+
+## Plant #14
+
+- 学名：`Schlumbergera truncata`
+- 中文名：蟹爪兰
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：10°C
+- 湿润淋雨耐受最低温（wetTemp）：12°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/14.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/257014573/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/287978242/large.jpg`
+
+## Plant #15
+
+- 学名：`Cotyledon tomentosa`
+- 中文名：熊童子
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/15.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/70322569/large.jpeg`
+  - `https://static.inaturalist.org/photos/110757371/large.jpeg`
+
+## Plant #16
+
+- 学名：`Curio rowleyanus`
+- 中文名：佛珠 / 情人泪
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：5°C
+- 湿润淋雨耐受最低温（wetTemp）：8°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/16.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/16031262/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/52054758/large.jpg`
+
+## Plant #17
+
+- 学名：`Senecio serpens`
+- 中文名：蓝松 / 蓝粉笔
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/17.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/54147787/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/61383525/large.jpeg`
+
+## Plant #18
+
+- 学名：`Aeonium haworthii 'Kiwi'`
+- 中文名：夕映（法师）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-08`；文件：`photos/18.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/67202481/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/3958320/large.JPG`
+
+## Plant #19
+
+- 学名：`Crassula schimperi ssp. phyturus`
+- 中文名：鱼尾青锁龙
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/19.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/245808950/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/223549258/large.jpeg`
+
+## Plant #20
+
+- 学名：`Sedum treleasei`
+- 中文名：天使之泪
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：3°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/20.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/582261/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/582262/large.jpg`
+
+## Plant #21
+
+- 学名：`Crassula brevifolia`
+- 中文名：短叶青锁龙
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-08`；文件：`photos/21.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/15574094/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/15208994/large.jpg`
+
+## Plant #22
+
+- 学名：`Sedeveria 'Letizia'`
+- 中文名：蒂亚
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：3°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：已故
+- 我的实拍：
+  - 日期：`2022-08`；文件：`photos/22.jpg`
+- 参考图片：
+  - `https://static.inaturalist.org/photos/689770704/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/487524720/large.jpeg`
+
+## Plant #23
+
+- 学名：`Crassula perforata 'Conjuncta'`
+- 中文名：南十字星 / 博星
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-08`；文件：`photos/23.jpg`
+- 参考图片：
+  - 无
+
+## Plant #24
+
+- 学名：`Cotyledon pendens`
+- 中文名：悬垂银波锦 / 吊钟银波锦
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-08`；文件：`photos/24.jpg`
+- 参考图片：
+  - `https://static.inaturalist.org/photos/29648528/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/193507825/large.jpeg`
+
+## Plant #25
+
+- 学名：`Pachyphytum oviferum`
+- 中文名：星美人 / 桃美人
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/25.jpg`
+- 参考图片：
+  - `https://static.inaturalist.org/photos/5349903/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/70017431/large.jpeg`
+
+## Plant #26
+
+- 学名：`Haworthia cymbiformis`
+- 中文名：宝草
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：7°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/26.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/110776235/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/15094490/large.jpg`
+
+## Plant #27
+
+- 学名：`Euphorbia trigona`
+- 中文名：彩云阁
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：10°C
+- 湿润淋雨耐受最低温（wetTemp）：12°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/27.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/124102325/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/57631588/large.jpg`
+
+## Plant #28
+
+- 学名：`Crassula arborescens ssp. 'Blue Bird'`
+- 中文名：蓝鸟玉树 / 波叶银杏木
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/28.jpg`
+- 参考图片：
+  - 无
+
+## Plant #29
+
+- 学名：`Crassula tetragona`
+- 中文名：方茎青锁龙 / 迷你松
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/29.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/19228835/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/76630418/large.jpg`
+
+## Plant #30
+
+- 学名：`Crassula muscosa 'Polpodacea'`
+- 中文名：若绿
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/30.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/154717643/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/29611351/large.jpeg`
+
+## Plant #31
+
+- 学名：`Sedum rubrotinctum`
+- 中文名：虹之玉
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：3°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/31.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/65367010/large.jpg`
+  - `https://static.inaturalist.org/photos/130960018/large.jpg`
+
+## Plant #32
+
+- 学名：`Crassula rupestris`
+- 中文名：爱星 / 岩青锁龙
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：4°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/32.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/67069055/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/42416562/large.jpeg`
+
+## Plant #33
+
+- 学名：`Crassula socialis`
+- 中文名：群生青锁龙 / 姬星青锁龙
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：已故
+- 我的实拍：
+  - 日期：`2022-08`；文件：`photos/33.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/355458399/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/740151138/large.jpg`
+
+## Plant #34
+
+- 学名：`Echeveria prolifica`
+- 中文名：子持白莲
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：4°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-08`；文件：`photos/34.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/4138717/large.JPG`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/256155895/large.jpg`
+
+## Plant #35
+
+- 学名：`Crassula ovata 'Hummel's Sunset'`
+- 中文名：黄金花月 / 落日之雁
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/35.jpg`
+- 参考图片：
+  - 无
+
+## Plant #36
+
+- 学名：`Peperomia ferreyrae`
+- 中文名：开心豆椒草 / 塔椒草
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：10°C
+- 湿润淋雨耐受最低温（wetTemp）：12°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：已故
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/36.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/46815058/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/184304819/large.jpeg`
+
+## Plant #37
+
+- 学名：`Haworthiopsis attenuata`
+- 中文名：条纹十二卷
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：7°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/37.jpg`
+- 参考图片：
+  - `https://static.inaturalist.org/photos/106908149/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/367450770/large.jpeg`
+
+## Plant #38
+
+- 学名：`Gasteria 'Little Warty' (or Gasteria bicolor)`
+- 中文名：卧牛（小疣卧牛 / 恐龙掌）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：7°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-10`；文件：`photos/38.jpg`
+- 参考图片：
+  - `https://static.inaturalist.org/photos/70651845/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/15565091/large.jpg`
+
+## Plant #39
+
+- 学名：`Portulacaria afra`
+- 中文名：金枝玉叶
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-11`；文件：`photos/39.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/15505436/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/15505439/large.jpg`
+
+## Plant #40
+
+- 学名：`Crassula 'Springtime'`
+- 中文名：春之梦 / 春之奇迹
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-11`；文件：`photos/40.jpg`
+- 参考图片：
+  - `https://static.inaturalist.org/photos/370236399/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/373740112/large.jpg`
+
+## Plant #41
+
+- 学名：`x Gasteraloe 'Flow'`
+- 中文名：鲨鱼掌芦荟（流光）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-10`；文件：`photos/41.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/107833764/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/169992279/large.jpeg`
+
+## Plant #42
+
+- 学名：`Echeveria 'Perle von Nürnberg'`
+- 中文名：紫珍珠（纽伦堡珍珠）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-10`；文件：`photos/42.jpg`
+  - 日期：`2025-03`；文件：`photos/42_2025-03.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/171228956/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/171228957/large.jpg`
+
+## Plant #43
+
+- 学名：`Portulacaria afra 'Variegata'`
+- 中文名：雅乐之舞
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：5°C
+- 湿润淋雨耐受最低温（wetTemp）：8°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-10`；文件：`photos/43.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/45742410/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/705822818/large.jpg`
+
+## Plant #44
+
+- 学名：`Peperomia axillaris (or Peperomia dolabriformis)`
+- 中文名：斧叶椒草
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：10°C
+- 湿润淋雨耐受最低温（wetTemp）：12°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-11`；文件：`photos/44.jpg`
+- 参考图片：
+  - `https://static.inaturalist.org/photos/198014917/large.jpg`
+  - `https://static.inaturalist.org/photos/100921380/large.jpg`
+
+## Plant #45
+
+- 学名：`Haworthiopsis limifolia`
+- 中文名：琉璃殿
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：7°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/45.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/114724058/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/190019569/large.jpg`
+
+## Plant #46
+
+- 学名：`Echeveria pulidonis`
+- 中文名：花月夜
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-4°C
+- 湿润淋雨耐受最低温（wetTemp）：3°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/46.jpg`
+- 参考图片：
+  - `https://static.inaturalist.org/photos/163034163/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/32925269/large.jpg`
+
+## Plant #47
+
+- 学名：`Dracaena angolensis (syn. Sansevieria cylindrica)`
+- 中文名：棒叶虎尾兰
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：10°C
+- 湿润淋雨耐受最低温（wetTemp）：12°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-10`；文件：`photos/47.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/70512537/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/164919447/large.jpg`
+
+## Plant #48
+
+- 学名：`Sinocrassula yunnanensis`
+- 中文名：四马路 / 云南石莲
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-5°C
+- 湿润淋雨耐受最低温（wetTemp）：2°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：已故
+- 我的实拍：
+  - 日期：`2022-11`；文件：`photos/48.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/113363428/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/182153182/large.jpg`
+
+## Plant #49
+
+- 学名：`Kalanchoe humilis`
+- 中文名：虎纹伽蓝菜 / 沙漠惊奇
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：5°C
+- 湿润淋雨耐受最低温（wetTemp）：8°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-11`；文件：`photos/49.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/63891360/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/437821484/large.jpeg`
+
+## Plant #50
+
+- 学名：`Crassula ovata 'Gollum'`
+- 中文名：吸财树 / 筒叶花月
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/50.jpg`
+- 参考图片：
+  - 无
+
+## Plant #51
+
+- 学名：`Graptopetalum paraguayense`
+- 中文名：胧月
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-8°C
+- 湿润淋雨耐受最低温（wetTemp）：-5°C
+- 巴黎冬季分类（paris）：`outdoor` — 巴黎露养可过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/51.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/118138316/large.jpg`
+  - `https://static.inaturalist.org/photos/43383441/large.jpg`
+
+## Plant #52
+
+- 学名：`Crassula arborescens subsp. undulatifolia`
+- 中文名：波叶玉树 / 蓝鸟玉树
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/52.jpg`
+- 参考图片：
+  - 无
+
+## Plant #53
+
+- 学名：`x Graptoveria 'Pink Ruby'`
+- 中文名：红宝石 / 粉红宝石
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：4°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/53.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/257507616/large.jpg`
+  - `https://static.inaturalist.org/photos/399627760/large.jpeg`
+
+## Plant #54
+
+- 学名：`Haworthia arachnoidea`
+- 中文名：曲水之宴 / 蛛丝十二卷
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-11`；文件：`photos/54.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/44937180/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/277803144/large.jpg`
+
+## Plant #55
+
+- 学名：`Pachyphytum / x Pachyveria sp.`
+- 中文名：厚叶草属 / 厚叶莲属（待确认）
+- 鉴定状态：`Guessed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/55.jpg`
+- 参考图片：
+  - `photos/55.jpg`
+
+## Plant #56
+
+- 学名：`Aloe perfoliata`
+- 中文名：不夜城芦荟 / 圣诞芦荟（待确认）
+- 鉴定状态：`Guessed`
+- 干燥耐受最低温（minTemp）：-4°C
+- 湿润淋雨耐受最低温（wetTemp）：3°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-10`；文件：`photos/56.jpg`
+- 参考图片：
+  - `photos/56.jpg`
+
+## Plant #57
+
+- 学名：`Crassula ovata`
+- 中文名：玉树 / 花月（待确认）
+- 鉴定状态：`Guessed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/57.jpg`
+- 参考图片：
+  - `photos/57.jpg`
+
+## Plant #58
+
+- 学名：`Unidentified (Glaucous rosette succulent)`
+- 中文名：未鉴定（白粉莲座多肉）
+- 鉴定状态：`Unknown`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/58.jpg`
+- 参考图片：
+  - `photos/58.jpg`
+
+## Plant #59
+
+- 学名：`Unidentified (Dark compact succulent)`
+- 中文名：未鉴定（暗色紧凑多肉）
+- 鉴定状态：`Unknown`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/59.jpg`
+- 参考图片：
+  - `photos/59.jpg`
+
+## Plant #60
+
+- 学名：`Euphorbia cv. 'Cocklebur'`
+- 中文名：铁甲丸（苏珊娜×铁甲杂交）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：5°C
+- 湿润淋雨耐受最低温（wetTemp）：10°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-11`；文件：`photos/60.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/665751107/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/318849208/large.jpeg`
+
+## Plant #61
+
+- 学名：`Aloe aculeata`
+- 中文名：锐刺芦荟（刺座芦荟）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：3°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/61.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/14593494/large.jpeg`
+  - `https://static.inaturalist.org/photos/489206691/large.jpeg`
+
+## Plant #62
+
+- 学名：`Unidentified (Echeveria / Graptoveria rosette)`
+- 中文名：未鉴定（拟石莲/风车莲属）
+- 鉴定状态：`Unknown`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-09`；文件：`photos/62.jpg`
+- 参考图片：
+  - `photos/62.jpg`
+
+## Plant #63
+
+- 学名：`Agave dragonis`
+- 中文名：龙舌兰·龙趾（龙之龙舌兰）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-11`；文件：`photos/63.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/766681036/large.jpg`
+  - `https://static.inaturalist.org/photos/606863881/large.jpg`
+
+## Plant #64
+
+- 学名：`Agave victoriae-reginae 'Superba'`
+- 中文名：超级笹之雪（女王龙舌兰）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-10°C
+- 湿润淋雨耐受最低温（wetTemp）：2°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-11`；文件：`photos/64.jpg`
+- 参考图片：
+  - `https://static.inaturalist.org/photos/9808364/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/3601493/large.jpg`
+
+## Plant #65
+
+- 学名：`Hildewintera colademononis (syn. Cleistocactus winteri subsp. colademononis)`
+- 中文名：猴尾柱
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：4°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-11`；文件：`photos/65.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/58489796/large.jpg`
+  - `https://static.inaturalist.org/photos/68727723/large.jpeg`
+
+## Plant #66
+
+- 学名：`Kleinia stapeliiformis (syn. Senecio stapeliiformis)`
+- 中文名：铁锡杖
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：7°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-11`；文件：`photos/66.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/94107457/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/94107449/large.jpeg`
+
+## Plant #67
+
+- 学名：`Agave titanota 'Mini'`
+- 中文名：迷你严龙
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-11`；文件：`photos/67.jpg`
+- 参考图片：
+  - 无
+
+## Plant #68
+
+- 学名：`Agave titanota 'Black & Blue' Variegata Marginata Aurea`
+- 中文名：严龙·黑蓝黄覆轮锦（BB锦）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：8°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-11`；文件：`photos/68.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/418917/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/11480223/large.jpeg`
+
+## Plant #69
+
+- 学名：`Agave titanota 'Juggernaut'`
+- 中文名：严龙·破坏神（巨兽）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-11`；文件：`photos/69.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/7017876/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/7014459/large.jpeg`
+
+## Plant #70
+
+- 学名：`Agave titanota 'Red Catweazle'`
+- 中文名：严龙·红猫
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-11`；文件：`photos/70.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/766694920/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/766692726/large.jpg`
+
+## Plant #71
+
+- 学名：`Haworthia heidelbergensis 'Variegata'`
+- 中文名：海德堡寿锦
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：5°C
+- 湿润淋雨耐受最低温（wetTemp）：9°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-06`；文件：`photos/71.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/133596114/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/133596115/large.jpg`
+
+## Plant #72
+
+- 学名：`Haworthia cooperi var. venusta`
+- 中文名：冰灯玉露 / 毛玉露
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：5°C
+- 湿润淋雨耐受最低温（wetTemp）：8°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-06`；文件：`photos/72.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/15996424/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/55434529/large.jpg`
+
+## Plant #73
+
+- 学名：`Crassula ovata 'Variegata'`
+- 中文名：花月锦 / 三色花月
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-11`；文件：`photos/73.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/290004254/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/282378973/large.jpeg`
+
+## Plant #74
+
+- 学名：`Agave isthmensis 'Ohi Raijin Shiro Nakafu'`
+- 中文名：王妃雷神白中斑
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：8°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-06`；文件：`photos/74.jpg`
+- 参考图片：
+  - `https://static.inaturalist.org/photos/24504208/large.jpg`
+  - `https://static.inaturalist.org/photos/151821766/large.jpeg`
+
+## Plant #75
+
+- 学名：`Euphorbia neriifolia f. cristata 'Variegata'`
+- 中文名：麒麟掌锦（金刚纂缀化锦）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：10°C
+- 湿润淋雨耐受最低温（wetTemp）：12°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-08`；文件：`photos/75.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/115050827/large.jpeg`
+  - `https://static.inaturalist.org/photos/112739878/large.jpeg`
+
+## Plant #76
+
+- 学名：`Euphorbia meloformis 'Variegata'`
+- 中文名：贵青玉锦
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：5°C
+- 湿润淋雨耐受最低温（wetTemp）：10°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-06`；文件：`photos/76.jpg`
+- 参考图片：
+  - `https://static.inaturalist.org/photos/19272617/large.jpg`
+  - `https://static.inaturalist.org/photos/15091346/large.jpg`
+
+## Plant #77
+
+- 学名：`Crassula capitella 'Campfire'`
+- 中文名：火祭
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-06`；文件：`photos/77.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/221799001/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/151691202/large.jpg`
+
+## Plant #78
+
+- 学名：`Cotyledon orbiculata var. orbiculata 'Engleri'`
+- 中文名：银波锦（恩格勒福娘）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-4°C
+- 湿润淋雨耐受最低温（wetTemp）：2°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-06`；文件：`photos/78.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/109527619/large.jpeg`
+  - `https://static.inaturalist.org/photos/372998/large.jpg`
+
+## Plant #79
+
+- 学名：`Curio articulatus (syn. Senecio articulatus)`
+- 中文名：七宝树（烛台植物）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：7°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 无
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/277548317/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/143803379/large.jpeg`
+
+## Plant #80
+
+- 学名：`Sedum kimnachii`
+- 中文名：金氏景天（韩国景天）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-10°C
+- 湿润淋雨耐受最低温（wetTemp）：-10°C
+- 巴黎冬季分类（paris）：`outdoor` — 巴黎露养可过冬
+- 在养状态：在养
+- 我的实拍：
+  - 无
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/118455718/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/118455719/large.jpg`
+
+## Plant #81
+
+- 学名：`Petrosedum rupestre (syn. Sedum reflexum) 'Cushion Yellow'`
+- 中文名：黄金反曲景天（黄金松叶景天）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-20°C
+- 湿润淋雨耐受最低温（wetTemp）：-15°C
+- 巴黎冬季分类（paris）：`outdoor` — 巴黎露养可过冬
+- 在养状态：在养
+- 我的实拍：
+  - 无
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/148595193/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/20954501/large.jpeg`
+
+## Plant #82
+
+- 学名：`Petrosedum rupestre (syn. Sedum reflexum) 'Angelina'`
+- 中文名：安吉丽娜松叶景天（黄金松叶景天）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-20°C
+- 湿润淋雨耐受最低温（wetTemp）：-15°C
+- 巴黎冬季分类（paris）：`outdoor` — 巴黎露养可过冬
+- 在养状态：在养
+- 我的实拍：
+  - 无
+- 参考图片：
+  - `https://static.inaturalist.org/photos/13138284/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/20709893/large.jpg`
+
+## Plant #83
+
+- 学名：`Phedimus spurius (syn. Sedum spurium) 'Red Carpet'`
+- 中文名：红毯高加索景天（龙血景天）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-20°C
+- 湿润淋雨耐受最低温（wetTemp）：-15°C
+- 巴黎冬季分类（paris）：`outdoor` — 巴黎露养可过冬
+- 在养状态：在养
+- 我的实拍：
+  - 无
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/64664600/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/45433449/large.jpeg`
+
+## Plant #84
+
+- 学名：`Curio radicans (syn. Senecio radicans)`
+- 中文名：弦月 / 香蕉串
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：7°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 无
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/6227215/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/15099838/large.jpg`
+
+## Plant #85
+
+- 学名：`Glottiphyllum nelii`
+- 中文名：宝绿（尼氏舌叶花）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：4°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-05`；文件：`photos/85.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/94794367/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/424838339/large.jpeg`
+
+## Plant #86
+
+- 学名：`Haworthiopsis limifolia 'Variegata'`
+- 中文名：琉璃殿锦
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：5°C
+- 湿润淋雨耐受最低温（wetTemp）：9°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-05`；文件：`photos/86.jpg`
+- 参考图片：
+  - 无
+
+## Plant #87
+
+- 学名：`Euphorbia obesa`
+- 中文名：布纹球 / 晃玉
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：8°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-06`；文件：`photos/87.jpg`
+- 参考图片：
+  - `https://static.inaturalist.org/photos/19272896/large.jpg`
+  - `https://static.inaturalist.org/photos/19272561/large.jpg`
+
+## Plant #88
+
+- 学名：`Crassula deceptor`
+- 中文名：白妙（巴氏青锁龙）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：7°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-05`；文件：`photos/88.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/15108632/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/156994341/large.jpeg`
+
+## Plant #89
+
+- 学名：`Haworthia retusa`
+- 中文名：寿（星之寿 / 窗寿）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：7°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-05`；文件：`photos/89.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/15193565/large.jpg`
+  - `https://static.inaturalist.org/photos/438203681/large.jpeg`
+
+## Plant #90
+
+- 学名：`Echeveria 'Pig Nose'`
+- 中文名：猪鼻拟石莲（喇叭粉红）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-05`；文件：`photos/90.jpg`
+- 参考图片：
+  - 无
+
+## Plant #91
+
+- 学名：`Euphorbia mammillaris 'Variegata'`
+- 中文名：白桦麒麟
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：7°C
+- 湿润淋雨耐受最低温（wetTemp）：10°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-05`；文件：`photos/91.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/621980552/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/74388936/large.jpeg`
+
+## Plant #92
+
+- 学名：`Echeveria 'Cubic Frost'`
+- 中文名：立方冻 / 立体霜
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-05`；文件：`photos/92.jpg`
+  - 日期：`2025-03`；文件：`photos/92_2025-03.jpg`
+- 参考图片：
+  - 无
+
+## Plant #93
+
+- 学名：`Kleinia petraea (syn. Senecio jacobsenii) 'Variegata'`
+- 中文名：雅乐之华 / 垂盆千里光锦
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：5°C
+- 湿润淋雨耐受最低温（wetTemp）：8°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-05`；文件：`photos/93.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/112992747/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/15527180/large.jpg`
+
+## Plant #94
+
+- 学名：`Aeonium 'Medusa' (Pink)`
+- 中文名：美杜莎法师（粉美杜莎）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-05`；文件：`photos/94.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/717410248/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/60179112/large.jpg`
+
+## Plant #95
+
+- 学名：`Aeonium 'Black Poison' Variegata`
+- 中文名：黑毒法师锦 / 巫毒法师锦
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-05`；文件：`photos/95.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/168049701/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/691864989/large.jpg`
+
+## Plant #96
+
+- 学名：`Cotyledon flanaganii 'Variegata' (Long Leaf)`
+- 中文名：长叶弗拉纳根福娘锦（长叶银波锦）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-05`；文件：`photos/96.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/15117550/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/166417824/large.jpg`
+
+## Plant #97
+
+- 学名：`Crassula ovata 'Hummel's Sunset' Variegata`
+- 中文名：落日之雁锦（黄金花月锦）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-05`；文件：`photos/97.jpg`
+- 参考图片：
+  - 无
+
+## Plant #98
+
+- 学名：`Astrophytum myriostigma`
+- 中文名：鸾凤玉
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-5°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-05`；文件：`photos/98.jpg`
+- 参考图片：
+  - `https://static.inaturalist.org/photos/74623719/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/59637664/large.jpeg`
+
+## Plant #99
+
+- 学名：`x Graptoveria 'Titubans' Variegata`
+- 中文名：白牡丹锦
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-06`；文件：`photos/99.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/486342238/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/497400365/large.jpeg`
+
+## Plant #100
+
+- 学名：`Haworthia truncata`
+- 中文名：玉扇
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：5°C
+- 湿润淋雨耐受最低温（wetTemp）：8°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-05`；文件：`photos/100.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/15389987/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/15960019/large.jpg`
+
+## Plant #101
+
+- 学名：`Aeonium 'Sunburst'`
+- 中文名：灿烂法师（日光法师锦）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-05`；文件：`photos/101.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/264021916/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/94627756/large.jpg`
+
+## Plant #102
+
+- 学名：`Crassula columella`
+- 中文名：小柱青锁龙（柱状青锁龙）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：7°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-05`；文件：`photos/102.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/15209017/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/15578027/large.jpg`
+
+## Plant #103
+
+- 学名：`Echeveria 'Trumpet Pinky'`
+- 中文名：粉红喇叭（喇叭粉红）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-05`；文件：`photos/103.jpg`
+- 参考图片：
+  - 无
+
+## Plant #104
+
+- 学名：`Sansevieria ehrenbergii 'Samurai' (syn. Dracaena hanningtonii)`
+- 中文名：武士虎尾兰（小武士）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：10°C
+- 湿润淋雨耐受最低温（wetTemp）：12°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-06`；文件：`photos/104.jpg`
+- 参考图片：
+  - `https://static.inaturalist.org/photos/169493068/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/328546638/large.jpeg`
+
+## Plant #105
+
+- 学名：`Anacampseros telephiastrum f. variegata 'Sunrise'`
+- 中文名：樱吹雪 / 吹雪之松锦
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：7°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-04`；文件：`photos/105.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/243084818/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/132342333/large.jpeg`
+
+## Plant #106
+
+- 学名：`Sempervivum arachnoideum`
+- 中文名：卷绢 / 蛛丝长生草
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-25°C
+- 湿润淋雨耐受最低温（wetTemp）：-15°C
+- 巴黎冬季分类（paris）：`outdoor` — 巴黎露养可过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-04`；文件：`photos/106.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/26684735/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/229688653/large.jpg`
+
+## Plant #107
+
+- 学名：`Fenestraria rhopalophylla`
+- 中文名：五十铃玉 / 群玉
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：8°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-04`；文件：`photos/107.jpg`
+- 参考图片：
+  - `https://static.inaturalist.org/photos/214360908/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/724614543/large.jpg`
+
+## Plant #108
+
+- 学名：`Aeonium 'Mardi Gras'`
+- 中文名：彩虹法师 / 狂欢节法师（待确认）
+- 鉴定状态：`Guessed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-04`；文件：`photos/108.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/665729085/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/665729907/large.jpg`
+
+## Plant #109
+
+- 学名：`Cotyledon tomentosa 'Variegata'`
+- 中文名：熊童子锦
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-04`；文件：`photos/109.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/45526945/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/43240133/large.jpeg`
+
+## Plant #110
+
+- 学名：`Crassula rupestris subsp. marnieriana (Baby's Necklace)`
+- 中文名：钱串 / 串钱景天（待确认）
+- 鉴定状态：`Guessed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-04`；文件：`photos/110.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/24297277/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/238439806/large.jpg`
+
+## Plant #111
+
+- 学名：`Conophytum bilobum subsp. altum (L.Bolus) S.A.Hammer`
+- 中文名：口笛
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：8°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-08`；文件：`photos/111.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/229917865/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/15308253/large.jpg`
+
+## Plant #112
+
+- 学名：`Titanopsis calcarea`
+- 中文名：天女
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-10°C
+- 湿润淋雨耐受最低温（wetTemp）：2°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-11`；文件：`photos/112.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/205712227/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/186422272/large.jpeg`
+
+## Plant #113
+
+- 学名：`Aeonium saundersii`
+- 中文名：桑德斯莲
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-11`；文件：`photos/113.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/723246217/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/132614370/large.jpg`
+
+## Plant #114
+
+- 学名：`Graptosedum 'Paseo'`
+- 中文名：Paseo 景天杂交种（待确认）
+- 鉴定状态：`Guessed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：4°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2025-03`；文件：`photos/114.jpg`
+- 参考图片：
+  - 无
+
+## Plant #115
+
+- 学名：`Echeveria pulvinata 'Devotion'`
+- 中文名：锦司晃（Devotion）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：4°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2025-03`；文件：`photos/115.jpg`
+- 参考图片：
+  - 无
+
+## Plant #116
+
+- 学名：`Cotyledon orbiculata var. oblonga`
+- 中文名：银波锦（长圆叶变种）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-4°C
+- 湿润淋雨耐受最低温（wetTemp）：2°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2025-03`；文件：`photos/116.jpg`
+- 参考图片：
+  - 无
+
+## Plant #117
+
+- 学名：`Sedum hirsutum subsp. baeticum`
+- 中文名：毛叶景天（贝蒂卡亚种）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-15°C
+- 湿润淋雨耐受最低温（wetTemp）：-8°C
+- 巴黎冬季分类（paris）：`outdoor` — 巴黎露养可过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2025-03`；文件：`photos/117.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/114368027/large.jpeg`
+  - `https://static.inaturalist.org/photos/290842470/large.jpg`
+
+## Plant #118
+
+- 学名：`Pachyveria scheideckeri 'Albocarinata'`
+- 中文名：Albocarinata 厚叶莲
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：4°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2025-03`；文件：`photos/118.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/166580081/large.jpg`
+
+## Plant #119
+
+- 学名：`Echeveria subcorymbosa Lau 026`
+- 中文名：劳氏拟石莲（Lau 026）
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：4°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2025-03`；文件：`photos/119.jpg`
+- 参考图片：
+  - `https://static.inaturalist.org/photos/733662273/large.jpg`
+
+## Plant #120
+
+- 学名：`Crassula orbiculata`
+- 中文名：圆叶青锁龙
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：4°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2025-03`；文件：`photos/120.jpg`
+- 参考图片：
+  - 无
+
+## Plant #121
+
+- 学名：`Echeveria tolimanensis`
+- 中文名：托利曼拟石莲
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2025-03`；文件：`photos/121.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/115208691/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/118068075/large.jpeg`
+
+## Plant #122
+
+- 学名：`Crassula 'Benjamin'`
+- 中文名：Benjamin 青锁龙（待确认）
+- 鉴定状态：`Guessed`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2025-03`；文件：`photos/122.jpg`
+- 参考图片：
+  - 无
+
+## Plant #123
+
+- 学名：`Sedeveria 'Blue Mist'`
+- 中文名：蓝雾景天石莲
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：4°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2025-03`；文件：`photos/123.jpg`
+- 参考图片：
+  - 无
+
+## Plant #124
+
+- 学名：`Graptoveria 'Arje'`
+- 中文名：Arje 拟石莲杂交种（待确认）
+- 鉴定状态：`Guessed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：4°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2025-03`；文件：`photos/124.jpg`
+- 参考图片：
+  - 无
+
+## Plant #125
+
+- 学名：`Sedum burrito`
+- 中文名：丸叶新玉缀
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：5°C
+- 湿润淋雨耐受最低温（wetTemp）：8°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2025-03`；文件：`photos/125.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/563230971/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/702489193/large.jpg`
+
+## Plant #126
+
+- 学名：`Aloe aristata`
+- 中文名：绫锦芦荟
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-4°C
+- 湿润淋雨耐受最低温（wetTemp）：2°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2025-03`；文件：`photos/126.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/21255998/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/227900560/large.jpeg`
+
+## Plant #127
+
+- 学名：`Sedum clavatum`
+- 中文名：薄叶景天
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：3°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2025-03`；文件：`photos/127.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/4138747/large.JPG`
+
+## Plant #128
+
+- 学名：`Crassula swazensis 'Variegata'`
+- 中文名：斑锦斯瓦济青锁龙
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：7°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2025-03`；文件：`photos/128.jpg`
+- 参考图片：
+  - 无
+
+## Plant #129
+
+- 学名：`Echeveria agavoides`
+- 中文名：口红 / 吉娃娃
+- 鉴定状态：`Confirmed`
+- 干燥耐受最低温（minTemp）：-2°C
+- 湿润淋雨耐受最低温（wetTemp）：4°C
+- 巴黎冬季分类（paris）：`shelter` — 需防雨/遮蔽过冬
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2025-03`；文件：`photos/129.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/84894740/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/60660051/large.jpg`
+
+## Plant #130
+
+- 学名：`Aeonium sp.`
+- 中文名：法师（品种待确认）
+- 鉴定状态：`Guessed`
+- 干燥耐受最低温（minTemp）：2°C
+- 湿润淋雨耐受最低温（wetTemp）：6°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2023-05`；文件：`photos/130.jpg`
+- 参考图片：
+  - 无
+
+## Plant #131
+
+- 学名：`Unidentified (Globular cactus)`
+- 中文名：未鉴定（球形仙人掌）
+- 鉴定状态：`Unknown`
+- 干燥耐受最低温（minTemp）：0°C
+- 湿润淋雨耐受最低温（wetTemp）：5°C
+- 巴黎冬季分类（paris）：`indoor` — 冬季需入室
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-11`；文件：`photos/131.jpg`
+- 参考图片：
+  - 无
