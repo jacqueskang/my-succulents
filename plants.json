@@ -126,9 +126,9 @@
     "nativeRange": "墨西哥",
     "status": "Confirmed",
     "minTemp": -2,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 35,
+    "winterWaterStop": false,
+    "careTip": "全日照至半阴（强光下呈蓝粉并带粉紫红叶尖），夏季避正午烈日；高颗粒透水土（50%+颗粒），-2°C 前入室放明亮处，冬季每月仅少许给水、严禁冷湿积水。",
     "myPhotos": [
       {
         "url": "photos/6.jpg",
@@ -149,9 +149,9 @@
     "nativeRange": "墨西哥",
     "status": "Confirmed",
     "minTemp": 0,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 35,
+    "winterWaterStop": false,
+    "careTip": "全日照至半阴（强光可使油亮肥叶泛红褐），高颗粒排水介质；0°C 前入室放南窗防徒长，冬季大幅减水、忌向叶心及冷湿介质淋水。",
     "myPhotos": [
       {
         "url": "photos/7.jpg",
@@ -172,9 +172,9 @@
     "nativeRange": "南非",
     "status": "Confirmed",
     "minTemp": 2,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 28,
+    "winterWaterStop": false,
+    "careTip": "明亮散射光（耐半阴，忌夏季强光直晒），疏松高颗粒多肉土；冬季入室保暖（宜>5–10°C），生长期干透浇透，冬季 3–6 周少水一次、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/8.jpg",
@@ -192,9 +192,9 @@
     "nativeRange": "马达加斯加",
     "status": "Confirmed",
     "minTemp": 5,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 29,
+    "winterWaterStop": false,
+    "careTip": "明亮光照带直射光（南/东/西窗），疏松排水土；不耐寒（宜≥10°C，最低 5°C），冬季 3–5 周干透再少水、停肥防黑腐；全株含强心苷对猫狗及人有毒。",
     "myPhotos": [
       {
         "url": "photos/9.jpg",
@@ -216,9 +216,9 @@
     "status": "Confirmed",
     "dead": true,
     "minTemp": -2,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 30,
+    "winterWaterStop": false,
+    "careTip": "全日照（室内放南窗防徒长），夏季高温遮阴通风；用高颗粒土，冬季 3–6 周待底叶微皱再浇并及时排空积水、严禁叶心积水、停肥。",
     "myPhotos": [
       {
         "url": "photos/10.jpg",
@@ -239,9 +239,9 @@
     "nativeRange": null,
     "status": "Confirmed",
     "minTemp": -2,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "全日照至明亮光照（室内放南/西窗防徒长），高颗粒排水土；干透再浇且勿淋叶心（易伤白粉），冬季入室约 3–4 周待底叶微皱少许给水。",
     "myPhotos": [
       {
         "url": "photos/11.jpg",
@@ -263,9 +263,9 @@
     "status": "Confirmed",
     "dead": true,
     "minTemp": 0,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "明亮光照（室内放南窗防徒长），疏松多肉颗粒土；0°C 前入室，冬季每 4–6 周少水一次、排空积水并停肥，忌冷湿烂根。",
     "myPhotos": [
       {
         "url": "photos/12.jpg",
@@ -286,9 +286,9 @@
     "nativeRange": "墨西哥",
     "status": "Confirmed",
     "minTemp": -2,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 35,
+    "winterWaterStop": false,
+    "careTip": "全日照（室内放南窗防徒长），高颗粒透水土；冬季入室每月最多少水一次（低温环境保持干土），严禁水留在匙状叶心引发黑腐。",
     "myPhotos": [
       {
         "url": "photos/13.jpg",
@@ -309,9 +309,9 @@
     "nativeRange": "巴西",
     "status": "Confirmed",
     "minTemp": 10,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 29,
+    "winterWaterStop": false,
+    "careTip": "明亮散射光（忌夏季强光暴晒），疏松透气腐殖颗粒土；秋冬孕蕾开花期保持介质微润防掉蕾（不可断水），花后短暂控水休整，忌低温冷风。",
     "myPhotos": [
       {
         "url": "photos/14.jpg",
@@ -332,9 +332,9 @@
     "nativeRange": "南非",
     "status": "Confirmed",
     "minTemp": 2,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 35,
+    "winterWaterStop": false,
+    "careTip": "明亮光照带柔和直射光（夏季>35°C休眠需遮阴通风），高颗粒透水土；冬季入室放南/东窗，3–4周待叶片微皱再少水，切忌水滴留叶面防黑斑。",
     "myPhotos": [
       {
         "url": "photos/15.jpg",
@@ -355,9 +355,9 @@
     "nativeRange": "南非",
     "status": "Confirmed",
     "minTemp": 5,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 28,
+    "winterWaterStop": false,
+    "careTip": "明亮散射光或柔和日照（南/东/西窗，忌强光直晒和冷风直吹），疏松透气土；生长期干透浇透，冬季 3–4 周待土全干后少水、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/16.jpg",
@@ -378,9 +378,9 @@
     "nativeRange": "南非",
     "status": "Confirmed",
     "minTemp": 0,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "全日照或强明亮光（保持标志性蓝白粉霜），高颗粒透水土；0°C 前入室，冬季每月少水一次、干透再浇且停肥，忌冷湿积水。",
     "myPhotos": [
       {
         "url": "photos/17.jpg",
@@ -401,9 +401,9 @@
     "nativeRange": "西班牙",
     "status": "Confirmed",
     "minTemp": 0,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 30,
+    "winterWaterStop": false,
+    "careTip": "冬型种（秋冬春生长、盛夏半休眠），全日照至半阴（夏季避高温暴晒）；冬季放明亮窗台，表土干约 3cm 即浇透（若环境阴冷再控水）。",
     "myPhotos": [
       {
         "url": "photos/18.jpg",
@@ -424,9 +424,9 @@
     "nativeRange": "非洲、阿拉伯半岛、南亚",
     "status": "Confirmed",
     "minTemp": 0,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 29,
+    "winterWaterStop": false,
+    "careTip": "明亮散射光或柔和晨光（避夏季午后烈日），高颗粒多肉土；冬季入室保暖，待介质完全干透后再极少给水、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/19.jpg",
@@ -447,9 +447,9 @@
     "nativeRange": "墨西哥",
     "status": "Confirmed",
     "minTemp": -2,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 35,
+    "winterWaterStop": false,
+    "careTip": "全日照（室内放南窗防徒长），高颗粒排水土；-2°C 前入室，冬季每 4–6 周或待底叶微皱再少水，严禁冷湿积水。",
     "myPhotos": [
       {
         "url": "photos/20.jpg",
@@ -470,9 +470,9 @@
     "nativeRange": "南非、纳米比亚",
     "status": "Confirmed",
     "minTemp": 0,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "明亮光照（防徒长），高颗粒多肉土；冬季入室保暖（宜≥4–7°C），3–4 周待土完全干透再少水、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/21.jpg",
@@ -494,9 +494,9 @@
     "status": "Confirmed",
     "dead": true,
     "minTemp": -2,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "全日照（凉爽强光下叶缘至全株变火红），高颗粒透水土；-2°C 前入室放南/西窗，冬季 3–4 周少水一次、忌冷湿积水。",
     "myPhotos": [
       {
         "url": "photos/22.jpg",
@@ -517,9 +517,9 @@
     "nativeRange": "南非",
     "status": "Confirmed",
     "minTemp": 0,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 35,
+    "winterWaterStop": false,
+    "careTip": "明亮至全日照（4–6 小时光照维持紧凑叠叶和红边），高颗粒排水土；5°C 前入室，冬季 3–4 周干透再少水、忌冷湿积水。",
     "myPhotos": [
       {
         "url": "photos/23.jpg",
@@ -537,9 +537,9 @@
     "nativeRange": "南非",
     "status": "Confirmed",
     "minTemp": 2,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "吊盆垂挂养护，明亮直射光（4–6 小时保留白粉和红边），高颗粒排水土；冬季入室减水，待厚叶微皱再浇、忌托盘积水。",
     "myPhotos": [
       {
         "url": "photos/24.jpg",
@@ -560,9 +560,9 @@
     "nativeRange": "墨西哥",
     "status": "Confirmed",
     "minTemp": 0,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 35,
+    "winterWaterStop": false,
+    "careTip": "全日照或南/西窗强光（50%+颗粒土），浇水只浇土面切勿淋叶面或擦碰白粉；冬季入室极少给水（低温处保持近乎干燥）。",
     "myPhotos": [
       {
         "url": "photos/25.jpg",
@@ -583,9 +583,9 @@
     "nativeRange": "南非",
     "status": "Confirmed",
     "minTemp": 2,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 29,
+    "winterWaterStop": false,
+    "careTip": "明亮散射光（东/西窗，忌强光直晒），高颗粒排水土；冬季入室，约每月少水一次（低温处可近乎断水），忌叶心及托盘积水、停肥。",
     "myPhotos": [
       {
         "url": "photos/26.jpg",
@@ -606,9 +606,9 @@
     "nativeRange": "安哥拉、刚果（布）、刚果（金）、加蓬、马拉维",
     "status": "Confirmed",
     "minTemp": 10,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "明亮直射光（南/西窗每日约 6 小时），疏松仙人掌颗粒土；10°C 前入室，冬季 4–6 周极少给水或近乎断水、停肥；白色乳汁有毒刺激皮肤眼睛，修剪需戴手套。",
     "myPhotos": [
       {
         "url": "photos/27.jpg",
@@ -629,9 +629,9 @@
     "nativeRange": "南非",
     "status": "Confirmed",
     "minTemp": 0,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "明亮直射光维持蓝灰白粉和紧凑株型，高颗粒透水土；冬季入室大幅减水（低温下约每月一次），冷凉冬季条件成熟时冬末春初可开星形白粉小花。",
     "myPhotos": [
       {
         "url": "photos/28.jpg",
@@ -649,9 +649,9 @@
     "nativeRange": "南非",
     "status": "Confirmed",
     "minTemp": 0,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 35,
+    "winterWaterStop": false,
+    "careTip": "全日照至明亮光，高颗粒排水土；0°C 前入室，暖气房 3–4 周少水一次，冷凉室可近乎断水，忌托盘积水烂根。",
     "myPhotos": [
       {
         "url": "photos/29.jpg",
@@ -672,9 +672,9 @@
     "nativeRange": "南非、纳米比亚",
     "status": "Confirmed",
     "minTemp": 0,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "明亮直射光（南/西窗防徒长），高颗粒排水土；冬季入室（理想 10–15°C），约每月干透后少水一次、停肥，严禁冷湿积水。",
     "myPhotos": [
       {
         "url": "photos/30.jpg",
@@ -695,9 +695,9 @@
     "nativeRange": null,
     "status": "Confirmed",
     "minTemp": -2,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 35,
+    "winterWaterStop": false,
+    "careTip": "全日照（每日4–6小时直射光与凉爽温差可使叶尖变红），50%+颗粒透水土；冬季入室每月最多一次（或待果冻叶微皱再少水）、停肥。",
     "myPhotos": [
       {
         "url": "photos/31.jpg",
@@ -718,9 +718,9 @@
     "nativeRange": "南非、纳米比亚",
     "status": "Confirmed",
     "minTemp": -2,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "全日照或南/西窗强光（4–6小时保持紧凑叶缘染色），高颗粒透水土；-2°C前入室，冬季 3–4 周干透少水、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/32.jpg",
@@ -742,9 +742,9 @@
     "status": "Confirmed",
     "dead": true,
     "minTemp": 0,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "明亮散射光或半阴（避夏季午后烈日），高颗粒多肉土；冬季入室，3–4 周干透再少水、忌托盘积水与施肥。",
     "myPhotos": [
       {
         "url": "photos/33.jpg",
@@ -765,9 +765,9 @@
     "nativeRange": "墨西哥",
     "status": "Confirmed",
     "minTemp": -2,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "全日照（室内放南窗防徒长），高颗粒排水土；-2°C前入室，冬季 2–3 周干透再浇且切勿淋入紧密莲座叶心、停肥。",
     "myPhotos": [
       {
         "url": "photos/34.jpg",
@@ -788,9 +788,9 @@
     "nativeRange": "南非、莫桑比克",
     "status": "Confirmed",
     "minTemp": 0,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "强直射光维持金黄与红边（弱光易返绿），高颗粒透水土；0°C前入室放南窗，冬季 4–6 周干透少水、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/35.jpg",
@@ -809,9 +809,9 @@
     "status": "Confirmed",
     "dead": true,
     "minTemp": 10,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 28,
+    "winterWaterStop": false,
+    "careTip": "明亮散射光（东/西窗，忌强光直晒与冷风直吹），疏松排水土；不耐寒（≥10°C），冬季 3–4 周待土全干再少水、停肥。",
     "myPhotos": [
       {
         "url": "photos/36.jpg",
@@ -832,9 +832,9 @@
     "nativeRange": "南非",
     "status": "Confirmed",
     "minTemp": 2,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "明亮散射光（东/西窗，忌烈日直晒），高颗粒多肉土；冬季入室（宜≥5–10°C），3–5 周待土全干再少水、忌叶心积水。",
     "myPhotos": [
       {
         "url": "photos/37.jpg",
@@ -855,9 +855,9 @@
     "nativeRange": null,
     "status": "Confirmed",
     "minTemp": 2,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "明亮散射光或柔和晨光（忌强光灼伤），高颗粒多肉土；冬季入室（宜 10–15°C），约每月干透少水一次、忌叶心积水。",
     "myPhotos": [
       {
         "url": "photos/38.jpg",
@@ -878,9 +878,9 @@
     "nativeRange": "南非、斯威士兰、莫桑比克、肯尼亚",
     "status": "Confirmed",
     "minTemp": 2,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 35,
+    "winterWaterStop": false,
+    "careTip": "全日照至明亮光（室内放南/西窗），高颗粒排水土；4°C前入室，冬季约每月少水一次防干瘪、停肥，耐修剪造型。",
     "myPhotos": [
       {
         "url": "photos/39.jpg",
@@ -901,9 +901,9 @@
     "nativeRange": null,
     "status": "Confirmed",
     "minTemp": 0,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "明亮光照（南/东窗助冬末春初开粉花），高颗粒排水土；入室保暖（宜 ≥5–10°C），冬季 3–4 周待厚叶微皱再少水、停肥。",
     "myPhotos": [
       {
         "url": "photos/40.jpg",
@@ -924,9 +924,9 @@
     "nativeRange": null,
     "status": "Confirmed",
     "minTemp": 0,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 35,
+    "winterWaterStop": false,
+    "careTip": "明亮散射光或柔和晨光（较耐半阴，忌烈日晒伤），高颗粒土；冬季入室（宜 ≥10°C），约每月待土全干少水一次、忌高湿闷热。",
     "myPhotos": [
       {
         "url": "photos/41.jpg",
@@ -947,9 +947,9 @@
     "nativeRange": null,
     "status": "Confirmed",
     "minTemp": 0,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "强直射光（南/西窗防徒长褪色），高颗粒透水土；0°C前入室，冬季 4–6 周干透再浇且严禁水留叶心。",
     "myPhotos": [
       {
         "url": "photos/42.jpg",
@@ -974,9 +974,9 @@
     "nativeRange": "南非、斯威士兰、莫桑比克、肯尼亚",
     "status": "Confirmed",
     "minTemp": 5,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 35,
+    "winterWaterStop": false,
+    "careTip": "比普通金枝玉叶更需强明亮光维持奶白斑锦（但避盛夏烈日灼伤锦斑），高颗粒土；5°C前入室，冬季数周少许给水、避暖气直吹。",
     "myPhotos": [
       {
         "url": "photos/43.jpg",
@@ -997,9 +997,9 @@
     "nativeRange": null,
     "status": "Confirmed",
     "minTemp": 10,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 30,
+    "winterWaterStop": false,
+    "careTip": "明亮散射光（透光窗叶喜光但忌正午烈日灼伤），高颗粒排水土；10°C以上室内养护，冬季约每月干透少水一次、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/44.jpg",
@@ -1020,9 +1020,9 @@
     "nativeRange": "南非、斯威士兰、莫桑比克",
     "status": "Confirmed",
     "minTemp": 2,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 30,
+    "winterWaterStop": false,
+    "careTip": "明亮散射光或晨光（东/西窗），高颗粒多肉土；冬季入室（宜 ≥5–10°C），约每月少水一次、忌叶心及盆底积水。",
     "myPhotos": [
       {
         "url": "photos/45.jpg",
@@ -1043,9 +1043,9 @@
     "nativeRange": "墨西哥",
     "status": "Confirmed",
     "minTemp": -4,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "全日照至明亮光（夏季热浪适当遮阴通风），高颗粒排水土；虽短时耐微霜但宜入室过冬，冬季 3–4 周少水一次、停肥。",
     "myPhotos": [
       {
         "url": "photos/46.jpg",
@@ -1066,9 +1066,9 @@
     "nativeRange": "安哥拉、刚果（金）、赞比亚、津巴布韦",
     "status": "Confirmed",
     "minTemp": 10,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 35,
+    "winterWaterStop": false,
+    "careTip": "耐阴也喜明亮散射光，高颗粒透气土；极怕冷湿（宜 ≥13–15°C，最低 10°C），冬季 4–8 周待盆土全干后极少给水。",
     "myPhotos": [
       {
         "url": "photos/47.jpg",
@@ -1090,9 +1090,9 @@
     "status": "Confirmed",
     "dead": true,
     "minTemp": -5,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 30,
+    "winterWaterStop": false,
+    "careTip": "全日照至半阴（夏季 >30°C 遮阴防晒），高颗粒排水土；冬季入室防冻雨，严控浇水或低温休眠近断水、忌簇心积水；单芽开花后母芽会枯萎但侧芽延续。",
     "myPhotos": [
       {
         "url": "photos/48.jpg",
@@ -1113,9 +1113,9 @@
     "nativeRange": "马拉维、莫桑比克、坦桑尼亚",
     "status": "Confirmed",
     "minTemp": 5,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "明亮直射光（南窗维持紫红虎纹斑），高颗粒透水土；10°C前入室，冬季半休眠约每月干透少水一次、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/49.jpg",
@@ -1136,9 +1136,9 @@
     "nativeRange": "南非、莫桑比克",
     "status": "Confirmed",
     "minTemp": 0,
-    "maxTemp": null,
-    "winterWaterStop": null,
-    "careTip": null,
+    "maxTemp": 35,
+    "winterWaterStop": false,
+    "careTip": "全日照至明亮光（南/东窗维持吸盘红尖），高颗粒排水土；入室保暖（宜 ≥10°C，最低 0°C），冬季 4–6 周待土全干且叶微皱再少水、停肥。",
     "myPhotos": [
       {
         "url": "photos/50.jpg",
