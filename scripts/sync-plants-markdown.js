@@ -55,6 +55,7 @@ const lines = [
   '',
   '- `minTemp`：最低耐受温度；`maxTemp`：最高耐受温度。数值仅在有来源明确支持时填写。',
   '- `family`：科；`genus`：属。未核实前为 `null`。',
+  '- `nativeRange`：原生分布区；仅记录有明确来源支持的原生范围，未确认时为 `null`。GBIF 观察记录地点不直接等同于原生分布。',
   '- `winterWaterStop`：冬季休眠期间是否需要彻底断水；`true` = 是，`false` = 不要求彻底断水，`null` = 未核实。',
   '- `careTip`：简短的植物养护建议；`null` = 尚未补充或核实。',
   '- 温度仅在有明确可靠来源时填写；`null` 表示本次核验未找到足够证据。',
@@ -70,6 +71,7 @@ for (const plant of plants) {
   lines.push(`- 中文名：${plant.zh || '未提供'}`);
   lines.push(`- 科（family）：${plant.family || '待核实'}`);
   lines.push(`- 属（genus）：${plant.genus || '待核实'}`);
+  lines.push(`- 原生分布区（nativeRange）：${plant.nativeRange || '待核实'}`);
   lines.push(`- 鉴定状态：${inline(plant.status)}`);
   lines.push(`- 最低耐受温度（minTemp）：${temperature(plant.minTemp)}`);
   lines.push(`- 最高耐受温度（maxTemp）：${temperature(plant.maxTemp)}`);

@@ -8,8 +8,8 @@
 - Confirmed：118
 - Guessed：9
 - Unknown：4
-- 阳台需防雨/遮蔽（最低耐温 ≤ -2°C）：41
-- 冬季需入室（最低耐温 > -2°C）：90
+- 阳台需防雨/遮蔽（最低耐温 ≤ -2°C）：38
+- 冬季需入室（最低耐温 > -2°C）：89
 - 有实拍：125
 - 无实拍：6
 - 在养：125
@@ -19,6 +19,7 @@
 
 - `minTemp`：最低耐受温度；`maxTemp`：最高耐受温度。数值仅在有来源明确支持时填写。
 - `family`：科；`genus`：属。未核实前为 `null`。
+- `nativeRange`：原生分布区；仅记录有明确来源支持的原生范围，未确认时为 `null`。GBIF 观察记录地点不直接等同于原生分布。
 - `winterWaterStop`：冬季休眠期间是否需要彻底断水；`true` = 是，`false` = 不要求彻底断水，`null` = 未核实。
 - `careTip`：简短的植物养护建议；`null` = 尚未补充或核实。
 - 温度仅在有明确可靠来源时填写；`null` 表示本次核验未找到足够证据。
@@ -30,15 +31,16 @@
 
 - 学名：`Delosperma cooperi`
 - 中文名：露子花 / 紫花日中花
-- 科（family）：待核实
-- 属（genus）：待核实
+- 科（family）：Aizoaceae
+- 属（genus）：Delosperma
+- 原生分布区（nativeRange）：南非（自由州）、莱索托
 - 鉴定状态：`Confirmed`
-- 最低耐受温度（minTemp）：-15°C
+- 最低耐受温度（minTemp）：未核实（null）
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
-- 养护建议（careTip）：待补充/核实
-- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
+- 养护建议（careTip）：全日照，使用疏松砂质或碎石、排水良好的介质；耐旱耐热，冬季避免介质长期潮湿或积水。
+- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：待评估（最低温数据不足）
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
 - 最高耐受温度来源：
@@ -54,15 +56,16 @@
 
 - 学名：`Sedum palmeri`
 - 中文名：薄化妆
-- 科（family）：待核实
-- 属（genus）：待核实
+- 科（family）：Crassulaceae
+- 属（genus）：Sedum
+- 原生分布区（nativeRange）：墨西哥（东北部、墨西哥湾地区、西南部）
 - 鉴定状态：`Confirmed`
-- 最低耐受温度（minTemp）：-10°C
+- 最低耐受温度（minTemp）：未核实（null）
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
-- 养护建议（careTip）：待补充/核实
-- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
+- 养护建议（careTip）：全日照，使用排水良好的贫瘠土壤；耐旱，避免积水。
+- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：待评估（最低温数据不足）
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
 - 最高耐受温度来源：
@@ -78,17 +81,18 @@
 
 - 学名：`Crassula perforata`
 - 中文名：星乙女 / 钱串景天
-- 科（family）：待核实
-- 属（genus）：待核实
+- 科（family）：Crassulaceae
+- 属（genus）：Crassula
+- 原生分布区（nativeRange）：南非（西开普省、东开普省、夸祖鲁-纳塔尔省）
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
-- 温度证据覆盖：未核实
+- 温度证据覆盖：中
 - 冬季是否彻底断水（winterWaterStop）：未核实
-- 养护建议（careTip）：待补充/核实
+- 养护建议（careTip）：全日照至半阴，炎热地区避开正午烈日；使用排水良好的介质，浇透后等土壤干透再浇。
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
-  - 暂无已核实来源；当前温度值未核实。
+  - [NC State Extension - Crassula perforata](https://plants.ces.ncsu.edu/plants/crassula-perforata/) — Not frost-tolerant; bring indoors before temperatures drop to 32°F (0°C).
 - 最高耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
 - 在养状态：在养
@@ -102,15 +106,16 @@
 
 - 学名：`Sedum stahlii`
 - 中文名：珊瑚珠
-- 科（family）：待核实
-- 属（genus）：待核实
+- 科（family）：Crassulaceae
+- 属（genus）：Sedum
+- 原生分布区（nativeRange）：墨西哥（中部、墨西哥湾地区、西南部）
 - 鉴定状态：`Confirmed`
-- 最低耐受温度（minTemp）：-2°C
+- 最低耐受温度（minTemp）：未核实（null）
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
-- 养护建议（careTip）：待补充/核实
-- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
+- 养护建议（careTip）：全日照，使用排水良好的贫瘠土壤；耐旱，避免积水。
+- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：待评估（最低温数据不足）
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
 - 最高耐受温度来源：
@@ -125,15 +130,16 @@
 
 - 学名：`Crassula ovata 'Obliqua'`
 - 中文名：斜叶玉树 / 斜叶花月
-- 科（family）：待核实
-- 属（genus）：待核实
+- 科（family）：Crassulaceae
+- 属（genus）：Crassula
+- 原生分布区（nativeRange）：南非（东开普省、夸祖鲁-纳塔尔省）、莫桑比克
 - 鉴定状态：`Confirmed`
-- 最低耐受温度（minTemp）：0°C
+- 最低耐受温度（minTemp）：未核实（null）
 - 最高耐受温度（maxTemp）：未核实（null）
 - 温度证据覆盖：未核实
 - 冬季是否彻底断水（winterWaterStop）：未核实
-- 养护建议（careTip）：待补充/核实
-- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
+- 养护建议（careTip）：明亮光照，使用排水良好的土壤；土壤干后适量浇水，秋末至冬末减少浇水。
+- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：待评估（最低温数据不足）
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
 - 最高耐受温度来源：
@@ -150,6 +156,7 @@
 - 中文名：杂景天
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -174,6 +181,7 @@
 - 中文名：肥叶景天 / 胖叶景天
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -198,6 +206,7 @@
 - 中文名：条纹十二卷
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -221,6 +230,7 @@
 - 中文名：落地生根 / 宽叶不死鸟
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -245,6 +255,7 @@
 - 中文名：白月影
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -269,6 +280,7 @@
 - 中文名：千代田之松
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -293,6 +305,7 @@
 - 中文名：多茎莲 / 铜壶
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -317,6 +330,7 @@
 - 中文名：特玉莲
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -341,6 +355,7 @@
 - 中文名：蟹爪兰
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -365,6 +380,7 @@
 - 中文名：熊童子
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -389,6 +405,7 @@
 - 中文名：佛珠 / 情人泪
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -413,6 +430,7 @@
 - 中文名：蓝松 / 蓝粉笔
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -437,6 +455,7 @@
 - 中文名：夕映（法师）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -461,6 +480,7 @@
 - 中文名：鱼尾青锁龙
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -485,6 +505,7 @@
 - 中文名：天使之泪
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -509,6 +530,7 @@
 - 中文名：短叶青锁龙
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -533,6 +555,7 @@
 - 中文名：蒂亚
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -557,6 +580,7 @@
 - 中文名：南十字星 / 博星
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -580,6 +604,7 @@
 - 中文名：悬垂银波锦 / 吊钟银波锦
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -604,6 +629,7 @@
 - 中文名：星美人 / 桃美人
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -628,6 +654,7 @@
 - 中文名：宝草
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -652,6 +679,7 @@
 - 中文名：彩云阁
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -676,6 +704,7 @@
 - 中文名：蓝鸟玉树 / 波叶银杏木
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -699,6 +728,7 @@
 - 中文名：方茎青锁龙 / 迷你松
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -723,6 +753,7 @@
 - 中文名：若绿
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -747,6 +778,7 @@
 - 中文名：虹之玉
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -771,6 +803,7 @@
 - 中文名：爱星 / 岩青锁龙
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -795,6 +828,7 @@
 - 中文名：群生青锁龙 / 姬星青锁龙
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -819,6 +853,7 @@
 - 中文名：子持白莲
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -843,6 +878,7 @@
 - 中文名：黄金花月 / 落日之雁
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -866,6 +902,7 @@
 - 中文名：开心豆椒草 / 塔椒草
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -890,6 +927,7 @@
 - 中文名：条纹十二卷
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -914,6 +952,7 @@
 - 中文名：卧牛（小疣卧牛 / 恐龙掌）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -938,6 +977,7 @@
 - 中文名：金枝玉叶
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -962,6 +1002,7 @@
 - 中文名：春之梦 / 春之奇迹
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -986,6 +1027,7 @@
 - 中文名：鲨鱼掌芦荟（流光）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1010,6 +1052,7 @@
 - 中文名：紫珍珠（纽伦堡珍珠）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1035,6 +1078,7 @@
 - 中文名：雅乐之舞
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1059,6 +1103,7 @@
 - 中文名：斧叶椒草
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1083,6 +1128,7 @@
 - 中文名：琉璃殿
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1107,6 +1153,7 @@
 - 中文名：花月夜
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-4°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1131,6 +1178,7 @@
 - 中文名：棒叶虎尾兰
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1155,6 +1203,7 @@
 - 中文名：四马路 / 云南石莲
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-5°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1179,6 +1228,7 @@
 - 中文名：虎纹伽蓝菜 / 沙漠惊奇
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1203,6 +1253,7 @@
 - 中文名：吸财树 / 筒叶花月
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1226,6 +1277,7 @@
 - 中文名：胧月
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-8°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1250,6 +1302,7 @@
 - 中文名：波叶玉树 / 蓝鸟玉树
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1273,6 +1326,7 @@
 - 中文名：红宝石 / 粉红宝石
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1297,6 +1351,7 @@
 - 中文名：曲水之宴 / 蛛丝十二卷
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1321,6 +1376,7 @@
 - 中文名：厚叶草属 / 厚叶莲属（待确认）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1344,6 +1400,7 @@
 - 中文名：不夜城芦荟 / 圣诞芦荟（待确认）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：-4°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1367,6 +1424,7 @@
 - 中文名：玉树 / 花月（待确认）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1390,6 +1448,7 @@
 - 中文名：未鉴定（白粉莲座多肉）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Unknown`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1413,6 +1472,7 @@
 - 中文名：未鉴定（暗色紧凑多肉）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Unknown`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1436,6 +1496,7 @@
 - 中文名：铁甲丸（苏珊娜×铁甲杂交）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1460,6 +1521,7 @@
 - 中文名：锐刺芦荟（刺座芦荟）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1484,6 +1546,7 @@
 - 中文名：未鉴定（拟石莲/风车莲属）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Unknown`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1507,6 +1570,7 @@
 - 中文名：龙舌兰·龙趾（龙之龙舌兰）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1531,6 +1595,7 @@
 - 中文名：超级笹之雪（女王龙舌兰）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-10°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1555,6 +1620,7 @@
 - 中文名：猴尾柱
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1579,6 +1645,7 @@
 - 中文名：铁锡杖
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1603,6 +1670,7 @@
 - 中文名：迷你严龙
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1626,6 +1694,7 @@
 - 中文名：严龙·黑蓝黄覆轮锦（BB锦）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1650,6 +1719,7 @@
 - 中文名：严龙·破坏神（巨兽）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1674,6 +1744,7 @@
 - 中文名：严龙·红猫
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1698,6 +1769,7 @@
 - 中文名：海德堡寿锦
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1722,6 +1794,7 @@
 - 中文名：冰灯玉露 / 毛玉露
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1746,6 +1819,7 @@
 - 中文名：花月锦 / 三色花月
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1770,6 +1844,7 @@
 - 中文名：王妃雷神白中斑
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1794,6 +1869,7 @@
 - 中文名：麒麟掌锦（金刚纂缀化锦）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1818,6 +1894,7 @@
 - 中文名：贵青玉锦
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1842,6 +1919,7 @@
 - 中文名：火祭
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1866,6 +1944,7 @@
 - 中文名：银波锦（恩格勒福娘）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-4°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1890,6 +1969,7 @@
 - 中文名：七宝树（烛台植物）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1914,6 +1994,7 @@
 - 中文名：金氏景天（韩国景天）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-10°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1938,6 +2019,7 @@
 - 中文名：黄金反曲景天（黄金松叶景天）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-20°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1962,6 +2044,7 @@
 - 中文名：安吉丽娜松叶景天（黄金松叶景天）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-20°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -1986,6 +2069,7 @@
 - 中文名：红毯高加索景天（龙血景天）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-20°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2010,6 +2094,7 @@
 - 中文名：弦月 / 香蕉串
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2034,6 +2119,7 @@
 - 中文名：宝绿（尼氏舌叶花）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2058,6 +2144,7 @@
 - 中文名：琉璃殿锦
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2081,6 +2168,7 @@
 - 中文名：布纹球 / 晃玉
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2105,6 +2193,7 @@
 - 中文名：白妙（巴氏青锁龙）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2129,6 +2218,7 @@
 - 中文名：寿（星之寿 / 窗寿）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2153,6 +2243,7 @@
 - 中文名：猪鼻拟石莲（喇叭粉红）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2176,6 +2267,7 @@
 - 中文名：白桦麒麟
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：7°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2200,6 +2292,7 @@
 - 中文名：立方冻 / 立体霜
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2224,6 +2317,7 @@
 - 中文名：雅乐之华 / 垂盆千里光锦
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2248,6 +2342,7 @@
 - 中文名：美杜莎法师（粉美杜莎）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2272,6 +2367,7 @@
 - 中文名：黑毒法师锦 / 巫毒法师锦
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2296,6 +2392,7 @@
 - 中文名：长叶弗拉纳根福娘锦（长叶银波锦）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2320,6 +2417,7 @@
 - 中文名：落日之雁锦（黄金花月锦）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2343,6 +2441,7 @@
 - 中文名：鸾凤玉
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-5°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2367,6 +2466,7 @@
 - 中文名：白牡丹锦
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2391,6 +2491,7 @@
 - 中文名：玉扇
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2415,6 +2516,7 @@
 - 中文名：灿烂法师（日光法师锦）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2439,6 +2541,7 @@
 - 中文名：小柱青锁龙（柱状青锁龙）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2463,6 +2566,7 @@
 - 中文名：粉红喇叭（喇叭粉红）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2486,6 +2590,7 @@
 - 中文名：武士虎尾兰（小武士）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：10°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2510,6 +2615,7 @@
 - 中文名：樱吹雪 / 吹雪之松锦
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2534,6 +2640,7 @@
 - 中文名：卷绢 / 蛛丝长生草
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-25°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2558,6 +2665,7 @@
 - 中文名：五十铃玉 / 群玉
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2582,6 +2690,7 @@
 - 中文名：彩虹法师 / 狂欢节法师（待确认）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2606,6 +2715,7 @@
 - 中文名：熊童子锦
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2630,6 +2740,7 @@
 - 中文名：钱串 / 串钱景天（待确认）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2654,6 +2765,7 @@
 - 中文名：口笛
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2678,6 +2790,7 @@
 - 中文名：天女
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-10°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2702,6 +2815,7 @@
 - 中文名：桑德斯莲
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2726,6 +2840,7 @@
 - 中文名：Paseo 景天杂交种（待确认）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2749,6 +2864,7 @@
 - 中文名：锦司晃（Devotion）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2772,6 +2888,7 @@
 - 中文名：银波锦（长圆叶变种）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-4°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2795,6 +2912,7 @@
 - 中文名：毛叶景天（贝蒂卡亚种）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-15°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2819,6 +2937,7 @@
 - 中文名：Albocarinata 厚叶莲
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2842,6 +2961,7 @@
 - 中文名：劳氏拟石莲（Lau 026）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2865,6 +2985,7 @@
 - 中文名：圆叶青锁龙
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2888,6 +3009,7 @@
 - 中文名：托利曼拟石莲
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2912,6 +3034,7 @@
 - 中文名：Benjamin 青锁龙（待确认）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2935,6 +3058,7 @@
 - 中文名：蓝雾景天石莲
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2958,6 +3082,7 @@
 - 中文名：Arje 拟石莲杂交种（待确认）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -2981,6 +3106,7 @@
 - 中文名：丸叶新玉缀
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：5°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -3005,6 +3131,7 @@
 - 中文名：绫锦芦荟
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-4°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -3029,6 +3156,7 @@
 - 中文名：薄叶景天
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -3052,6 +3180,7 @@
 - 中文名：斑锦斯瓦济青锁龙
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -3075,6 +3204,7 @@
 - 中文名：口红 / 吉娃娃
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Confirmed`
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -3099,6 +3229,7 @@
 - 中文名：法师（品种待确认）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Guessed`
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：未核实（null）
@@ -3122,6 +3253,7 @@
 - 中文名：未鉴定（球形仙人掌）
 - 科（family）：待核实
 - 属（genus）：待核实
+- 原生分布区（nativeRange）：待核实
 - 鉴定状态：`Unknown`
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：未核实（null）

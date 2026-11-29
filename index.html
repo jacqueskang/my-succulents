@@ -436,7 +436,7 @@
         if (q) {
           const dates = (p.myPhotos || []).map(x => x.date).join(' ');
           const deadTxt = p.dead ? '已故 已死 死了 dead rip' : '';
-          const hay = `#${p.id} ${p.name} ${p.zh || ''} ${p.status} ${dates} ${deadTxt} ${p.minTemp}°c ${p.maxTemp}°c`.toLowerCase();
+          const hay = `#${p.id} ${p.name} ${p.zh || ''} ${p.nativeRange || ''} ${p.status} ${dates} ${deadTxt} ${p.minTemp}°c ${p.maxTemp}°c`.toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
@@ -491,6 +491,7 @@
                     <div class="plant-name">${escapeHtml(p.name)}</div>
                     <div class="plant-zh">${escapeHtml(p.zh || '')}</div>
                     <div class="taxon-info">科：${escapeHtml(p.family || '待核实')} · 属：${escapeHtml(p.genus || '待核实')}</div>
+                    <div class="taxon-info">原生分布区：${escapeHtml(p.nativeRange || '待核实')}</div>
                   </div>
                 </div>
                 <div class="badges">
@@ -515,7 +516,7 @@
                 <tr>
                   <th>#</th>
                   <th>Plant Name / 中文名</th>
-                  <th>科 / 属</th>
+                  <th>科 / 属 / 原生分布区</th>
                   <th>最低/最高耐温</th>
                   <th>巴黎冬季估算</th>
                   <th>冬季彻底断水</th>
@@ -532,7 +533,11 @@
                       <strong>${escapeHtml(p.name)}</strong> ${p.dead ? '<span class="badge dead">已故</span>' : ''}
                       <div class="plant-zh">${escapeHtml(p.zh || '')}</div>
                     </td>
-                    <td>科：${escapeHtml(p.family || '待核实')}<br />属：${escapeHtml(p.genus || '待核实')}</td>
+                    <td>
+                      科：${escapeHtml(p.family || '待核实')}<br />
+                      属：${escapeHtml(p.genus || '待核实')}<br />
+                      原生分布区：${escapeHtml(p.nativeRange || '待核实')}
+                    </td>
                     <td>${tempBadge(p.minTemp, p.maxTemp)} ${temperatureConfidenceBadge(p)}</td>
                     <td>${parisBadge(p)}</td>
                     <td>${winterWaterBadge(p.winterWaterStop)}</td>
