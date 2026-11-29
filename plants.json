@@ -1222,6 +1222,7 @@
     "genus": "Haworthia",
     "nativeRange": "南非",
     "status": "Confirmed",
+    "dead": true,
     "minTemp": 0,
     "maxTemp": 32,
     "winterWaterStop": false,
