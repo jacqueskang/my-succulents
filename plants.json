@@ -1382,17 +1382,17 @@
   },
   {
     "id": 59,
-    "name": "Unidentified (Dark compact succulent)",
-    "zh": "未鉴定（暗色紧凑多肉）",
-    "family": null,
-    "genus": null,
+    "name": "Sedeveria 'Blue Mist'",
+    "zh": "蓝雾景天石莲",
+    "family": "Crassulaceae",
+    "genus": "Sedeveria",
     "nativeRange": null,
-    "status": "Unknown",
-    "rarity": null,
-    "minTemp": 0,
-    "maxTemp": 32,
+    "status": "Confirmed",
+    "rarity": 3,
+    "minTemp": -2,
+    "maxTemp": 34,
     "winterWaterStop": false,
-    "careTip": "品种待定，按紧凑多肉通用养护：明亮至全日照，高颗粒排水土，0°C 前入室，冬季 3–4 周干透少水、停肥防烂根。",
+    "careTip": "全日照至明亮光（保持蓝粉与红尖），高颗粒排水土；-2°C 前入室，冬季 3–4 周干透少水、忌冷湿积水。",
     "myPhotos": [
       {
         "url": "photos/59.jpg",
@@ -2878,27 +2878,6 @@
     "myPhotos": [
       {
         "url": "photos/122.jpg",
-        "date": "2025-03"
-      }
-    ],
-    "images": []
-  },
-  {
-    "id": 123,
-    "name": "Sedeveria 'Blue Mist'",
-    "zh": "蓝雾景天石莲",
-    "family": "Crassulaceae",
-    "genus": "Sedeveria",
-    "nativeRange": null,
-    "status": "Confirmed",
-    "rarity": 3,
-    "minTemp": -2,
-    "maxTemp": 34,
-    "winterWaterStop": false,
-    "careTip": "全日照至明亮光（保持蓝粉与红尖），高颗粒排水土；-2°C 前入室，冬季 3–4 周干透少水、忌冷湿积水。",
-    "myPhotos": [
-      {
-        "url": "photos/123.jpg",
         "date": "2025-03"
       }
     ],
