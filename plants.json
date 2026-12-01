@@ -997,10 +997,6 @@
       {
         "url": "photos/42.jpg",
         "date": "2022-10"
-      },
-      {
-        "url": "photos/42_2025-03.jpg",
-        "date": "2025-03"
       }
     ],
     "images": [
@@ -1872,7 +1868,12 @@
     "maxTemp": 35,
     "winterWaterStop": false,
     "careTip": "冬型种（秋冬春生长、盛夏休眠落叶），1:1 高颗粒土；秋冬春生长期干透浇透（低于 10°C 控水），夏季休眠保持干燥、偶防干瘪极少给水。",
-    "myPhotos": [],
+    "myPhotos": [
+      {
+        "url": "photos/79.jpg",
+        "date": "2026-12"
+      }
+    ],
     "images": [
       "https://inaturalist-open-data.s3.amazonaws.com/photos/277548317/large.jpg",
       "https://inaturalist-open-data.s3.amazonaws.com/photos/143803379/large.jpeg"
@@ -1891,7 +1892,12 @@
     "maxTemp": 35,
     "winterWaterStop": false,
     "careTip": "全日照（强光下叶缘呈杏红黄色），高颗粒排水土；耐寒但极忌冬季冻雨湿涝，露养需排水极佳或防雨，盆栽冬季极少给水。",
-    "myPhotos": [],
+    "myPhotos": [
+      {
+        "url": "photos/80.jpg",
+        "date": "2026-12"
+      }
+    ],
     "images": [
       "https://inaturalist-open-data.s3.amazonaws.com/photos/118455718/large.jpg",
       "https://inaturalist-open-data.s3.amazonaws.com/photos/118455719/large.jpg"
@@ -1910,7 +1916,12 @@
     "maxTemp": 35,
     "winterWaterStop": false,
     "careTip": "全日照（维持金黄叶色），高颗粒砂砾透水土；极耐寒可露养，冬季露养不需浇水（依赖自然降水且忌积水），盆栽遮雨少水。",
-    "myPhotos": [],
+    "myPhotos": [
+      {
+        "url": "photos/81.jpg",
+        "date": "2026-12"
+      }
+    ],
     "images": [
       "https://inaturalist-open-data.s3.amazonaws.com/photos/148595193/large.jpg",
       "https://inaturalist-open-data.s3.amazonaws.com/photos/20954501/large.jpeg"
@@ -1929,7 +1940,12 @@
     "maxTemp": 35,
     "winterWaterStop": false,
     "careTip": "全日照（秋冬低温出橘红金黄冬色），高颗粒砂砾透水土；极耐寒可露养，冬季不需人工浇水且忌盆土积水。",
-    "myPhotos": [],
+    "myPhotos": [
+      {
+        "url": "photos/82.jpg",
+        "date": "2026-12"
+      }
+    ],
     "images": [
       "https://static.inaturalist.org/photos/13138284/large.jpg",
       "https://inaturalist-open-data.s3.amazonaws.com/photos/20709893/large.jpg"
@@ -1948,7 +1964,12 @@
     "maxTemp": 35,
     "winterWaterStop": false,
     "careTip": "全日照（强光与低温呈深酒红色），高颗粒排水土；极耐寒可露养，冬季露养不需浇水且防积水，盆栽防冻融胀裂。",
-    "myPhotos": [],
+    "myPhotos": [
+      {
+        "url": "photos/83.jpg",
+        "date": "2026-12"
+      }
+    ],
     "images": [
       "https://inaturalist-open-data.s3.amazonaws.com/photos/64664600/large.jpeg",
       "https://inaturalist-open-data.s3.amazonaws.com/photos/45433449/large.jpeg"
@@ -1967,7 +1988,12 @@
     "maxTemp": 29,
     "winterWaterStop": false,
     "careTip": "明亮散射光或柔和日照（南/东/西窗防徒长），疏松排水土；不耐霜冻（宜 ≥7–10°C 入室），冬季 3–4 周干透少水、停肥。",
-    "myPhotos": [],
+    "myPhotos": [
+      {
+        "url": "photos/84.jpg",
+        "date": "2026-12"
+      }
+    ],
     "images": [
       "https://inaturalist-open-data.s3.amazonaws.com/photos/6227215/large.jpg",
       "https://inaturalist-open-data.s3.amazonaws.com/photos/15099838/large.jpg"

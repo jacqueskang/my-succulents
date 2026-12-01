@@ -329,8 +329,6 @@
           <button class="pill" data-filter="winter-stop">冬季彻底断水 (<span id="cWinterStop">0</span>)</button>
           <button class="pill" data-filter="winter-keep">冬季可少水 (<span id="cWinterKeep">0</span>)</button>
           <button class="pill" data-filter="winter-type">冬型种 (<span id="cWinterType">0</span>)</button>
-          <button class="pill" data-filter="has-photo">有实拍 (<span id="cHasPhoto">0</span>)</button>
-          <button class="pill" data-filter="no-photo">缺实拍 (<span id="cNoPhoto">0</span>)</button>
           <button class="pill" data-filter="alive">在养 (<span id="cAlive">0</span>)</button>
           <button class="pill" data-filter="dead">已故 (<span id="cDead">0</span>)</button>
         </div>
@@ -432,8 +430,6 @@
         if (activeFilter === 'winter-stop' && p.winterWaterStop !== true) return false;
         if (activeFilter === 'winter-keep' && p.winterWaterStop !== false) return false;
         if (activeFilter === 'winter-type' && !(p.careTip || '').includes('冬型种')) return false;
-        if (activeFilter === 'has-photo' && !(p.myPhotos && p.myPhotos.length)) return false;
-        if (activeFilter === 'no-photo' && (p.myPhotos && p.myPhotos.length)) return false;
         if (activeFilter === 'alive' && p.dead) return false;
         if (activeFilter === 'dead' && !p.dead) return false;
         if (activeFilter === 'rare' && !(Number.isFinite(p.rarity) && p.rarity >= 4)) return false;
@@ -534,8 +530,6 @@
         cWinterStop: count(p => p.winterWaterStop === true),
         cWinterKeep: count(p => p.winterWaterStop === false),
         cWinterType: count(p => (p.careTip || '').includes('冬型种')),
-        cHasPhoto: count(p => p.myPhotos && p.myPhotos.length > 0),
-        cNoPhoto: count(p => !p.myPhotos || p.myPhotos.length === 0),
         cAlive: count(p => !p.dead),
         cDead: count(p => p.dead)
       };

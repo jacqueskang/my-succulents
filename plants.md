@@ -10,8 +10,8 @@
 - Unknown：4
 - 阳台需防雨/遮蔽（最低耐温 ≤ -2°C）：40
 - 冬季需入室（最低耐温 > -2°C）：91
-- 有实拍：125
-- 无实拍：6
+- 有实拍：131
+- 无实拍：0
 - 在养：123
 - 已故：8
 
@@ -1067,7 +1067,6 @@
 - 在养状态：在养
 - 我的实拍：
   - 日期：`2022-10`；文件：`photos/42.jpg`
-  - 日期：`2025-03`；文件：`photos/42_2025-03.jpg`
 - 参考图片：
   - `https://inaturalist-open-data.s3.amazonaws.com/photos/171228956/large.jpg`
   - `https://inaturalist-open-data.s3.amazonaws.com/photos/171228957/large.jpg`
@@ -1983,7 +1982,7 @@
   - 暂无已核实来源；当前温度值未核实。
 - 在养状态：在养
 - 我的实拍：
-  - 无
+  - 日期：`2026-12`；文件：`photos/79.jpg`
 - 参考图片：
   - `https://inaturalist-open-data.s3.amazonaws.com/photos/277548317/large.jpg`
   - `https://inaturalist-open-data.s3.amazonaws.com/photos/143803379/large.jpeg`
@@ -2008,7 +2007,7 @@
   - 暂无已核实来源；当前温度值未核实。
 - 在养状态：在养
 - 我的实拍：
-  - 无
+  - 日期：`2026-12`；文件：`photos/80.jpg`
 - 参考图片：
   - `https://inaturalist-open-data.s3.amazonaws.com/photos/118455718/large.jpg`
   - `https://inaturalist-open-data.s3.amazonaws.com/photos/118455719/large.jpg`
@@ -2033,7 +2032,7 @@
   - 暂无已核实来源；当前温度值未核实。
 - 在养状态：在养
 - 我的实拍：
-  - 无
+  - 日期：`2026-12`；文件：`photos/81.jpg`
 - 参考图片：
   - `https://inaturalist-open-data.s3.amazonaws.com/photos/148595193/large.jpg`
   - `https://inaturalist-open-data.s3.amazonaws.com/photos/20954501/large.jpeg`
@@ -2058,7 +2057,7 @@
   - 暂无已核实来源；当前温度值未核实。
 - 在养状态：在养
 - 我的实拍：
-  - 无
+  - 日期：`2026-12`；文件：`photos/82.jpg`
 - 参考图片：
   - `https://static.inaturalist.org/photos/13138284/large.jpg`
   - `https://inaturalist-open-data.s3.amazonaws.com/photos/20709893/large.jpg`
@@ -2083,7 +2082,7 @@
   - 暂无已核实来源；当前温度值未核实。
 - 在养状态：在养
 - 我的实拍：
-  - 无
+  - 日期：`2026-12`；文件：`photos/83.jpg`
 - 参考图片：
   - `https://inaturalist-open-data.s3.amazonaws.com/photos/64664600/large.jpeg`
   - `https://inaturalist-open-data.s3.amazonaws.com/photos/45433449/large.jpeg`
@@ -2108,7 +2107,7 @@
   - 暂无已核实来源；当前温度值未核实。
 - 在养状态：在养
 - 我的实拍：
-  - 无
+  - 日期：`2026-12`；文件：`photos/84.jpg`
 - 参考图片：
   - `https://inaturalist-open-data.s3.amazonaws.com/photos/6227215/large.jpg`
   - `https://inaturalist-open-data.s3.amazonaws.com/photos/15099838/large.jpg`
