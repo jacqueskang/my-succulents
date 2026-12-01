@@ -1313,17 +1313,17 @@
   },
   {
     "id": 56,
-    "name": "Aloe perfoliata",
-    "zh": "不夜城芦荟 / 圣诞芦荟（待确认）",
+    "name": "Aloe melanacantha 'Ovaljaws'",
+    "zh": "黑刺芦荟 'Ovaljaws'",
     "family": "Asphodelaceae",
     "genus": "Aloe",
-    "nativeRange": null,
-    "status": "Guessed",
-    "rarity": 2,
-    "minTemp": -4,
-    "maxTemp": 35,
+    "nativeRange": "南非、纳米比亚（园艺选育品种）",
+    "status": "Confirmed",
+    "rarity": 3,
+    "minTemp": 0,
+    "maxTemp": 38,
     "winterWaterStop": false,
-    "careTip": "全日照或强明亮光，高颗粒排水土；虽短时耐微霜但忌冷湿，冬季入室或防雨控水（约每月少水一次或更少）。",
+    "careTip": "全日照或强明亮光（充足光照使黑刺粗壮浓黑），高颗粒排水土；不耐霜冻（0°C 前入室），冬季 3–4 周干透少水、严防冷湿烂根。",
     "myPhotos": [
       {
         "url": "photos/56.jpg",
@@ -1331,7 +1331,8 @@
       }
     ],
     "images": [
-      "photos/56.jpg"
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/21898899/large.jpg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/261332846/large.jpg"
     ]
   },
   {
@@ -2542,27 +2543,24 @@
   },
   {
     "id": 108,
-    "name": "Aeonium 'Mardi Gras'",
-    "zh": "彩虹法师 / 狂欢节法师（待确认）",
+    "name": "Aeonium 'Green Tea'",
+    "zh": "绿茶法师",
     "family": "Crassulaceae",
     "genus": "Aeonium",
     "nativeRange": null,
-    "status": "Guessed",
+    "status": "Confirmed",
     "rarity": 3,
     "minTemp": 2,
     "maxTemp": 30,
     "winterWaterStop": false,
-    "careTip": "冬型种（秋冬春生长、盛夏半休眠），高颗粒透水土；冬季入室放明亮窗台，表土干约 3cm 即浇透（阴冷则控水），盛夏遮阴控水。",
+    "careTip": "冬型种（秋冬春生长、盛夏半休眠），高颗粒透水土；明亮散射光或柔和直射光（盛夏忌暴晒防锦斑晒伤），冬季入室放明亮窗台、表土干约 3cm 即浇透（阴冷则控水），盛夏遮阴控水。",
     "myPhotos": [
       {
         "url": "photos/108.jpg",
         "date": "2026-04"
       }
     ],
-    "images": [
-      "https://inaturalist-open-data.s3.amazonaws.com/photos/665729085/large.jpg",
-      "https://inaturalist-open-data.s3.amazonaws.com/photos/665729907/large.jpg"
-    ]
+    "images": []
   },
   {
     "id": 109,

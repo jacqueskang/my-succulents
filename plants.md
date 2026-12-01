@@ -5,11 +5,11 @@
 ## 数据概览
 
 - 植物总数：131
-- Confirmed：125
-- Guessed：4
+- Confirmed：127
+- Guessed：2
 - Unknown：2
-- 阳台需防雨/遮蔽（最低耐温 ≤ -2°C）：41
-- 冬季需入室（最低耐温 > -2°C）：90
+- 阳台需防雨/遮蔽（最低耐温 ≤ -2°C）：40
+- 冬季需入室（最低耐温 > -2°C）：91
 - 有实拍：131
 - 无实拍：0
 - 在养：123
@@ -1395,18 +1395,18 @@
 
 ## Plant #56
 
-- 学名：`Aloe perfoliata`
-- 中文名：不夜城芦荟 / 圣诞芦荟（待确认）
+- 学名：`Aloe melanacantha 'Ovaljaws'`
+- 中文名：黑刺芦荟 'Ovaljaws'
 - 科（family）：Asphodelaceae
 - 属（genus）：Aloe
-- 原生分布区（nativeRange）：待核实
-- 鉴定状态：`Guessed`
-- 稀有度（rarity）：2/5
-- 最低耐受温度（minTemp）：-4°C
-- 最高耐受温度（maxTemp）：35°C
+- 原生分布区（nativeRange）：南非、纳米比亚（园艺选育品种）
+- 鉴定状态：`Confirmed`
+- 稀有度（rarity）：3/5
+- 最低耐受温度（minTemp）：0°C
+- 最高耐受温度（maxTemp）：38°C
 - 冬季是否彻底断水（winterWaterStop）：否
-- 养护建议（careTip）：全日照或强明亮光，高颗粒排水土；虽短时耐微霜但忌冷湿，冬季入室或防雨控水（约每月少水一次或更少）。
-- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
+- 养护建议（careTip）：全日照或强明亮光（充足光照使黑刺粗壮浓黑），高颗粒排水土；不耐霜冻（0°C 前入室），冬季 3–4 周干透少水、严防冷湿烂根。
+- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
 - 最高耐受温度来源：
@@ -1415,7 +1415,8 @@
 - 我的实拍：
   - 日期：`2022-10`；文件：`photos/56.jpg`
 - 参考图片：
-  - `photos/56.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/21898899/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/261332846/large.jpg`
 
 ## Plant #57
 
@@ -2685,17 +2686,17 @@
 
 ## Plant #108
 
-- 学名：`Aeonium 'Mardi Gras'`
-- 中文名：彩虹法师 / 狂欢节法师（待确认）
+- 学名：`Aeonium 'Green Tea'`
+- 中文名：绿茶法师
 - 科（family）：Crassulaceae
 - 属（genus）：Aeonium
 - 原生分布区（nativeRange）：待核实
-- 鉴定状态：`Guessed`
+- 鉴定状态：`Confirmed`
 - 稀有度（rarity）：3/5
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：30°C
 - 冬季是否彻底断水（winterWaterStop）：否
-- 养护建议（careTip）：冬型种（秋冬春生长、盛夏半休眠），高颗粒透水土；冬季入室放明亮窗台，表土干约 3cm 即浇透（阴冷则控水），盛夏遮阴控水。
+- 养护建议（careTip）：冬型种（秋冬春生长、盛夏半休眠），高颗粒透水土；明亮散射光或柔和直射光（盛夏忌暴晒防锦斑晒伤），冬季入室放明亮窗台、表土干约 3cm 即浇透（阴冷则控水），盛夏遮阴控水。
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -2705,8 +2706,7 @@
 - 我的实拍：
   - 日期：`2026-04`；文件：`photos/108.jpg`
 - 参考图片：
-  - `https://inaturalist-open-data.s3.amazonaws.com/photos/665729085/large.jpg`
-  - `https://inaturalist-open-data.s3.amazonaws.com/photos/665729907/large.jpg`
+  - 无
 
 ## Plant #109
 

@@ -117,6 +117,7 @@
       h1 { font-size: 1.15rem; }
       .right-controls { width: 100%; }
       input[type="search"] { flex: 1 1 100%; width: 100%; }
+      select.sort-select { flex: 1 1 0; min-width: 0; font-size: 0.78rem; padding: 5px 6px; }
       .filters {
         flex-wrap: nowrap;
         overflow-x: auto;
@@ -307,6 +308,12 @@
       <div class="header-top">
         <div class="right-controls">
           <input id="searchInput" type="search" placeholder="搜索编号、学名、中文名、科属、分布区、养护或实拍日期..." />
+          <select id="familySelect" class="sort-select" aria-label="按科筛选">
+            <option value="">全部科</option>
+          </select>
+          <select id="genusSelect" class="sort-select" aria-label="按属筛选">
+            <option value="">全部属</option>
+          </select>
           <select id="sortSelect" class="sort-select">
             <option value="id">按编号排序 (#)</option>
             <option value="rarity-desc">按稀有度（最稀有在前）</option>
@@ -357,6 +364,79 @@
     let activeFilter = 'all';
     let searchQuery = '';
     let sortMode = 'id';
+    let familyFilter = '';
+    let genusFilter = '';
+
+    const FAMILY_ZH = {
+      Crassulaceae: '景天科',
+      Asphodelaceae: '阿福花科',
+      Asparagaceae: '天门冬科',
+      Asteraceae: '菊科',
+      Euphorbiaceae: '大戟科',
+      Aizoaceae: '番杏科',
+      Cactaceae: '仙人掌科',
+      Piperaceae: '胡椒科',
+      Didiereaceae: '刺戟木科',
+      Anacampserotaceae: '回欢草科'
+    };
+
+    const GENUS_ZH = {
+      Crassula: '青锁龙属',
+      Echeveria: '拟石莲花属',
+      Sedum: '景天属',
+      Aeonium: '莲花掌属',
+      Agave: '龙舌兰属',
+      Cotyledon: '银波锦属',
+      Haworthia: '十二卷属',
+      Euphorbia: '大戟属',
+      Haworthiopsis: '条纹十二卷属',
+      Curio: '千里光/仙人笔属',
+      Graptoveria: '风车石莲属',
+      Pachyphytum: '厚叶草属',
+      Sedeveria: '景天石莲属',
+      Aloe: '芦荟属',
+      Kalanchoe: '伽蓝菜属',
+      Portulacaria: '马齿苋树属',
+      Petrosedum: '岩景天属',
+      Peperomia: '草胡椒属',
+      Kleinia: '仙人笔属'
+    };
+
+    function populateTaxonFilters() {
+      const famSelect = document.getElementById('familySelect');
+      const genSelect = document.getElementById('genusSelect');
+
+      const famCounts = new Map();
+      PLANTS.forEach(p => {
+        if (p.family) famCounts.set(p.family, (famCounts.get(p.family) || 0) + 1);
+      });
+      const famOptions = [...famCounts.entries()]
+        .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+        .map(([fam, cnt]) => {
+          const zh = FAMILY_ZH[fam] ? `${FAMILY_ZH[fam]} ` : '';
+          return `<option value="${escapeHtml(fam)}">${zh}${escapeHtml(fam)} (${cnt})</option>`;
+        });
+      famSelect.innerHTML = `<option value="">全部科 (${famCounts.size})</option>` + famOptions.join('');
+      famSelect.value = familyFilter;
+
+      const genCounts = new Map();
+      PLANTS.forEach(p => {
+        if (p.genus && (!familyFilter || p.family === familyFilter)) {
+          genCounts.set(p.genus, (genCounts.get(p.genus) || 0) + 1);
+        }
+      });
+      if (genusFilter && !genCounts.has(genusFilter)) {
+        genusFilter = '';
+      }
+      const genOptions = [...genCounts.entries()]
+        .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+        .map(([gen, cnt]) => {
+          const zh = GENUS_ZH[gen] ? `${GENUS_ZH[gen]} ` : '';
+          return `<option value="${escapeHtml(gen)}">${zh}${escapeHtml(gen)} (${cnt})</option>`;
+        });
+      genSelect.innerHTML = `<option value="">全部属 (${genCounts.size})</option>` + genOptions.join('');
+      genSelect.value = genusFilter;
+    }
 
     function tempBadge(min, max) {
       const hasMin = Number.isFinite(min);
@@ -434,12 +514,16 @@
         if (activeFilter === 'dead' && !p.dead) return false;
         if (activeFilter === 'rare' && !(Number.isFinite(p.rarity) && p.rarity >= 4)) return false;
         if (['Confirmed','Guessed','Unknown'].includes(activeFilter) && p.status !== activeFilter) return false;
+        if (familyFilter && p.family !== familyFilter) return false;
+        if (genusFilter && p.genus !== genusFilter) return false;
         if (q) {
           const dates = (p.myPhotos || []).map(x => x.date).join(' ');
           const deadTxt = p.dead ? '已故 已死 死了 dead rip' : '';
           const waterTxt = p.winterWaterStop === true ? '冬季彻底断水 断水' : p.winterWaterStop === false ? '冬季可少水 不要求断水' : '';
           const rarityTxt = Number.isFinite(p.rarity) ? `稀有度 ★${p.rarity}` : '';
-          const hay = `#${p.id} ${p.name} ${p.zh || ''} ${p.family || ''} ${p.genus || ''} ${p.nativeRange || ''} ${p.careTip || ''} ${p.status} ${dates} ${deadTxt} ${waterTxt} ${rarityTxt} ${p.minTemp}°c ${p.maxTemp}°c`.toLowerCase();
+          const famZh = p.family && FAMILY_ZH[p.family] ? FAMILY_ZH[p.family] : '';
+          const genZh = p.genus && GENUS_ZH[p.genus] ? GENUS_ZH[p.genus] : '';
+          const hay = `#${p.id} ${p.name} ${p.zh || ''} ${p.family || ''} ${famZh} ${p.genus || ''} ${genZh} ${p.nativeRange || ''} ${p.careTip || ''} ${p.status} ${dates} ${deadTxt} ${waterTxt} ${rarityTxt} ${p.minTemp}°c ${p.maxTemp}°c`.toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
@@ -546,6 +630,7 @@
         if (!Array.isArray(data)) throw new Error('plants.json must contain an array');
         PLANTS = data;
         updateCounts();
+        populateTaxonFilters();
         render();
       } catch (error) {
         console.error('Unable to load plants.json:', error);
@@ -564,6 +649,17 @@
 
     document.getElementById('searchInput').addEventListener('input', e => {
       searchQuery = e.target.value;
+      render();
+    });
+
+    document.getElementById('familySelect').addEventListener('change', e => {
+      familyFilter = e.target.value;
+      populateTaxonFilters();
+      render();
+    });
+
+    document.getElementById('genusSelect').addEventListener('change', e => {
+      genusFilter = e.target.value;
       render();
     });
 
