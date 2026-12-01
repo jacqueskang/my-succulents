@@ -5,9 +5,9 @@
 ## 数据概览
 
 - 植物总数：132
-- Confirmed：124
+- Confirmed：125
 - Guessed：4
-- Unknown：4
+- Unknown：3
 - 阳台需防雨/遮蔽（最低耐温 ≤ -2°C）：41
 - 冬季需入室（最低耐温 > -2°C）：91
 - 有实拍：132
@@ -3249,17 +3249,17 @@
 
 ## Plant #131
 
-- 学名：`Unidentified (Globular cactus)`
-- 中文名：未鉴定（球形仙人掌）
-- 科（family）：待核实
-- 属（genus）：待核实
-- 原生分布区（nativeRange）：待核实
-- 鉴定状态：`Unknown`
-- 稀有度（rarity）：待定
+- 学名：`Gymnocalycium horstii`
+- 中文名：魔天龙（霍斯特裸萼球）
+- 科（family）：Cactaceae
+- 属（genus）：Gymnocalycium
+- 原生分布区（nativeRange）：巴西（南里奥格兰德州）
+- 鉴定状态：`Confirmed`
+- 稀有度（rarity）：2/5
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：35°C
 - 冬季是否彻底断水（winterWaterStop）：是
-- 养护建议（careTip）：品种待定，按球形仙人掌通用养护：全日照，50%+ 高颗粒矿物土；0°C 前入室，冬季休眠期彻底断水防冷湿烂根。
+- 养护建议（careTip）：明亮光照或柔和直射光（盛夏忌暴晒），50%+ 高颗粒透水土（喜微酸性至中性、忌石灰质硬水）；0°C 前入室，冬季休眠期彻底断水防冷湿烂根。
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -3269,7 +3269,8 @@
 - 我的实拍：
   - 日期：`2022-11`；文件：`photos/131.jpg`
 - 参考图片：
-  - 无
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/351318384/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/254796824/large.jpg`
 
 ## Plant #132
 

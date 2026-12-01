@@ -3067,24 +3067,27 @@
   },
   {
     "id": 131,
-    "name": "Unidentified (Globular cactus)",
-    "zh": "未鉴定（球形仙人掌）",
-    "family": null,
-    "genus": null,
-    "nativeRange": null,
-    "status": "Unknown",
-    "rarity": null,
+    "name": "Gymnocalycium horstii",
+    "zh": "魔天龙（霍斯特裸萼球）",
+    "family": "Cactaceae",
+    "genus": "Gymnocalycium",
+    "nativeRange": "巴西（南里奥格兰德州）",
+    "status": "Confirmed",
+    "rarity": 2,
     "minTemp": 0,
     "maxTemp": 35,
     "winterWaterStop": true,
-    "careTip": "品种待定，按球形仙人掌通用养护：全日照，50%+ 高颗粒矿物土；0°C 前入室，冬季休眠期彻底断水防冷湿烂根。",
+    "careTip": "明亮光照或柔和直射光（盛夏忌暴晒），50%+ 高颗粒透水土（喜微酸性至中性、忌石灰质硬水）；0°C 前入室，冬季休眠期彻底断水防冷湿烂根。",
     "myPhotos": [
       {
         "url": "photos/131.jpg",
         "date": "2022-11"
       }
     ],
-    "images": []
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/351318384/large.jpeg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/254796824/large.jpg"
+    ]
   },
   {
     "id": 132,
