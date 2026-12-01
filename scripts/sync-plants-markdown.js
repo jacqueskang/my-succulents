@@ -37,8 +37,8 @@ const lines = [
   `- Confirmed：${count(p => p.status === 'Confirmed')}`,
   `- Guessed：${count(p => p.status === 'Guessed')}`,
   `- Unknown：${count(p => p.status === 'Unknown')}`,
-  `- 阳台需防雨/遮蔽（最低耐温 ≤ -2°C）：${count(p => parisFor(p) === 'shelter')}`,
-  `- 冬季需入室（最低耐温 > -2°C）：${count(p => parisFor(p) === 'indoor')}`,
+  `- 阳台需防雨/遮蔽（最低耐温 ≤ -5°C）：${count(p => parisFor(p) === 'shelter')}`,
+  `- 冬季需入室（最低耐温 > -5°C）：${count(p => parisFor(p) === 'indoor')}`,
   `- 有实拍：${count(p => p.myPhotos?.length > 0)}`,
   `- 无实拍：${count(p => !p.myPhotos?.length)}`,
   `- 在养：${count(p => !p.dead)}`,
@@ -56,7 +56,7 @@ const lines = [
   '- `rarity`：稀有度评分，范围 `1`–`5`（`5` = 最稀有），`null` = 尚未鉴定或未评级。',
   '- `careTip`：简短的植物养护建议；`null` = 尚未补充或核实。',
   '- 温度仅在有明确可靠来源时填写；`null` 表示本次核验未找到足够证据。',
-  '  - 巴黎冬季估算只根据 `minTemp`：`minTemp ≤ -2°C` 标记为阳台需防雨/遮蔽，较高温度标记为冬季需入室；该估算不判断露天淋雨耐受。缺少 `minTemp` 时标为待评估。',
+  '  - 巴黎冬季估算只根据 `minTemp`：`minTemp ≤ -5°C` 标记为阳台需防雨/遮蔽，较高温度标记为冬季需入室；该估算不判断露天淋雨耐受。缺少 `minTemp` 时标为待评估。',
   '- 实拍照片保留照片日期和本地路径；参考图片保留原始 URL。温度为摄氏度。',
   ''
 ];

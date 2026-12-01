@@ -67,7 +67,7 @@
     "winterWaterStop": false,
     "rainHardy": false,
     "season": "spring-autumn",
-    "light": "bright-direct",
+    "light": "full-sun",
     "careTip": "全日照至明亮半阴（每日约6小时光照保持紧凑并出粉红叶缘），夏季避正午暴晒；用疏松颗粒土，生长期干透浇透，冬季半休眠大幅减水、停肥防烂根。",
     "temperatureSources": {
       "minTemp": [
@@ -194,7 +194,7 @@
   },
   {
     "id": 8,
-    "name": "Zebra haworthia",
+    "name": "Haworthiopsis attenuata",
     "zh": "条纹十二卷",
     "family": "Asphodelaceae",
     "genus": "Haworthiopsis",
@@ -202,7 +202,7 @@
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 2,
-    "maxTemp": 28,
+    "maxTemp": 32,
     "winterWaterStop": false,
     "rainHardy": false,
     "season": "spring-autumn",
@@ -226,7 +226,7 @@
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 5,
-    "maxTemp": 29,
+    "maxTemp": 35,
     "winterWaterStop": false,
     "rainHardy": false,
     "season": "summer",
@@ -300,7 +300,7 @@
   },
   {
     "id": 12,
-    "name": "Echeveria Multicaulis",
+    "name": "Echeveria multicaulis",
     "zh": "多茎莲 / 铜壶",
     "family": "Crassulaceae",
     "genus": "Echeveria",
@@ -313,7 +313,7 @@
     "winterWaterStop": false,
     "rainHardy": false,
     "season": "spring-autumn",
-    "light": "bright-direct",
+    "light": "full-sun",
     "careTip": "明亮光照（室内放南窗防徒长），疏松多肉颗粒土；0°C 前入室，冬季每 4–6 周少水一次、排空积水并停肥，忌冷湿烂根。",
     "myPhotos": [
       {
@@ -393,9 +393,9 @@
     "maxTemp": 35,
     "winterWaterStop": false,
     "rainHardy": false,
-    "season": "spring-autumn",
+    "season": "winter",
     "light": "bright-direct",
-    "careTip": "明亮光照带柔和直射光（夏季>35°C休眠需遮阴通风），高颗粒透水土；冬季入室放南/东窗，3–4周待叶片微皱再少水，切忌水滴留叶面防黑斑。",
+    "careTip": "冬型种（秋冬春生长、盛夏休眠期严格控水通风防闷烂），明亮光照带柔和直射光，高颗粒透水土；冬季入室放南/东窗，3–4 周待叶片微皱再少水，切忌水滴留叶面防黑斑。",
     "myPhotos": [
       {
         "url": "photos/15.jpg",
@@ -417,7 +417,7 @@
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 5,
-    "maxTemp": 28,
+    "maxTemp": 32,
     "winterWaterStop": false,
     "rainHardy": false,
     "season": "spring-autumn",
@@ -436,7 +436,7 @@
   },
   {
     "id": 17,
-    "name": "Senecio serpens",
+    "name": "Curio repens",
     "zh": "蓝松 / 蓝粉笔",
     "family": "Asteraceae",
     "genus": "Curio",
@@ -555,9 +555,9 @@
     "maxTemp": 32,
     "winterWaterStop": false,
     "rainHardy": false,
-    "season": "spring-autumn",
+    "season": "winter",
     "light": "bright-direct",
-    "careTip": "明亮光照（防徒长），高颗粒多肉土；冬季入室保暖（宜≥4–7°C），3–4 周待土完全干透再少水、停肥防烂根。",
+    "careTip": "冬型种（秋冬春生长、盛夏休眠期控水防闷烂），明亮光照（防徒长），高颗粒多肉土；冬季入室保暖（宜 ≥4–7°C），3–4 周待土完全干透再少水、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/21.jpg",
@@ -611,7 +611,7 @@
     "winterWaterStop": false,
     "rainHardy": false,
     "season": "spring-autumn",
-    "light": "bright-direct",
+    "light": "full-sun",
     "careTip": "明亮至全日照（4–6 小时光照维持紧凑叠叶和红边），高颗粒排水土；5°C 前入室，冬季 3–4 周干透再少水、忌冷湿积水。",
     "myPhotos": [
       {
@@ -684,13 +684,13 @@
     "nativeRange": "南非",
     "status": "Confirmed",
     "rarity": 1,
-    "minTemp": 2,
+    "minTemp": -2,
     "maxTemp": 29,
     "winterWaterStop": false,
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光（东/西窗，忌强光直晒），高颗粒排水土；冬季入室，约每月少水一次（低温处可近乎断水），忌叶心及托盘积水、停肥。",
+    "careTip": "明亮散射光（东/西窗，忌强光直晒），高颗粒排水土；巴黎阳台避雨处实测可耐短时 -2°C，仍建议防雨/入室过冬，约每月少水一次（低温处近断水）、忌叶心及托盘积水。",
     "myPhotos": [
       {
         "url": "photos/26.jpg",
@@ -713,11 +713,11 @@
     "rarity": 1,
     "minTemp": 10,
     "maxTemp": 32,
-    "winterWaterStop": false,
+    "winterWaterStop": true,
     "rainHardy": false,
     "season": "summer",
     "light": "bright-direct",
-    "careTip": "明亮直射光（南/西窗每日约 6 小时），疏松仙人掌颗粒土；10°C 前入室，冬季 4–6 周极少给水或近乎断水、停肥；白色乳汁有毒刺激皮肤眼睛，修剪需戴手套。",
+    "careTip": "明亮直射光（南/西窗每日约 6 小时），疏松仙人掌颗粒土；10°C 前入室，冷凉房冬季休眠彻底断水防烂根、停肥；白色乳汁有毒刺激皮肤眼睛，修剪需戴手套。",
     "myPhotos": [
       {
         "url": "photos/27.jpg",
@@ -1385,7 +1385,7 @@
     "winterWaterStop": false,
     "rainHardy": false,
     "season": "spring-autumn",
-    "light": "bright-direct",
+    "light": "full-sun",
     "careTip": "明亮直射光维持蓝灰白粉与波浪叶型，高颗粒透水土；0°C 前入室，冬季约每月干透少水一次，冷凉冬春可开星形白粉小花。",
     "myPhotos": [
       {
@@ -1593,11 +1593,11 @@
     "rarity": 3,
     "minTemp": 5,
     "maxTemp": 30,
-    "winterWaterStop": false,
+    "winterWaterStop": true,
     "rainHardy": false,
     "season": "summer",
     "light": "bright-direct",
-    "careTip": "明亮直射光，50%+ 高颗粒矿物土；冬季常休眠落叶，宜 ≥10°C 入室并大幅控水（近断水或每月极少补水防皱）；白色乳汁有毒，操作戴手套。",
+    "careTip": "明亮直射光，50%+ 高颗粒矿物土；冬季休眠常落叶，宜 ≥10°C 入室，冷凉房彻底断水防烂根；白色乳汁有毒，操作戴手套。",
     "myPhotos": [
       {
         "url": "photos/60.jpg",
@@ -1612,7 +1612,7 @@
   {
     "id": 61,
     "name": "Aloe marlothii",
-    "zh": "山地芦荟（马氏芦荟）",
+    "zh": "鬼切芦荟（马氏芦荟 / 山地芦荟）",
     "family": "Asphodelaceae",
     "genus": "Aloe",
     "nativeRange": "博茨瓦纳、莫桑比克、南非、斯威士兰、津巴布韦",
@@ -1718,20 +1718,20 @@
   },
   {
     "id": 65,
-    "name": "Hildewintera colademononis (syn. Cleistocactus winteri subsp. colademononis)",
+    "name": "Cleistocactus winteri subsp. colademononis (syn. Hildewintera colademononis)",
     "zh": "猴尾柱",
     "family": "Cactaceae",
-    "genus": "Borzicactus",
+    "genus": "Cleistocactus",
     "nativeRange": null,
     "status": "Confirmed",
     "rarity": 2,
-    "minTemp": -2,
+    "minTemp": 2,
     "maxTemp": 35,
-    "winterWaterStop": false,
+    "winterWaterStop": true,
     "rainHardy": false,
     "season": "summer",
     "light": "bright-direct",
-    "careTip": "吊盆垂挂、明亮直射光（盛夏适当遮阴），高颗粒仙人掌土；冬季入室宜保持 10–13°C 冷凉休眠以促春夏季开花，4–6 周极少水或近断水。",
+    "careTip": "吊盆垂挂、明亮直射光（盛夏适当遮阴），高颗粒仙人掌土；2°C 前入室，冬季保持 10–13°C 冷凉休眠并彻底断水，以促春夏季开花、防烂根。",
     "myPhotos": [
       {
         "url": "photos/65.jpg",
@@ -1994,11 +1994,11 @@
     "rarity": 4,
     "minTemp": 10,
     "maxTemp": 38,
-    "winterWaterStop": false,
+    "winterWaterStop": true,
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照或南/西窗强光，高颗粒仙人掌土；极其怕冷（≥10°C 入室过冬），冬季半休眠近断水或每月极少补水；白色乳汁有毒刺激皮肤眼睛。",
+    "careTip": "全日照或南/西窗强光（锦斑避盛夏正午暴晒），高颗粒仙人掌土；极其怕冷（≥10°C 入室过冬），冷凉房冬季休眠彻底断水防烂根；白色乳汁有毒刺激皮肤眼睛。",
     "myPhotos": [
       {
         "url": "photos/75.jpg",
@@ -2344,9 +2344,9 @@
     "maxTemp": 32,
     "winterWaterStop": false,
     "rainHardy": false,
-    "season": "spring-autumn",
-    "light": "bright-direct",
-    "careTip": "强明亮直射光（南/西窗维持灰白紧致叶型），高颗粒透水土；入室宜 ≥5°C，冬季 2–3 周干透极少给水、停肥防烂根。",
+    "season": "winter",
+    "light": "full-sun",
+    "careTip": "冬型种（秋冬春生长、盛夏休眠期控水防闷烂），全日照或南/西窗强光（维持灰白紧致叶型），高颗粒透水土；入室宜 ≥5°C，冬季 2–3 周干透极少给水、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/88.jpg",
@@ -2420,11 +2420,11 @@
     "rarity": 2,
     "minTemp": 7,
     "maxTemp": 35,
-    "winterWaterStop": false,
+    "winterWaterStop": true,
     "rainHardy": false,
     "season": "summer",
     "light": "bright-direct",
-    "careTip": "明亮直射光（锦斑避盛夏烈日灼伤），50%+ 高颗粒矿物土；怕冷（宜 ≥10°C 入室），冬季休眠近断水或每月极少补水；乳汁有毒。",
+    "careTip": "明亮直射光（锦斑避盛夏烈日灼伤），50%+ 高颗粒矿物土；怕冷（宜 ≥10°C 入室），冷凉房冬季休眠彻底断水防烂根；乳汁有毒。",
     "myPhotos": [
       {
         "url": "photos/91.jpg",
@@ -2505,8 +2505,8 @@
     "winterWaterStop": false,
     "rainHardy": false,
     "season": "winter",
-    "light": "full-sun",
-    "careTip": "冬型种（秋冬春生长、盛夏半休眠），高颗粒透水土；冬季放南/西明亮窗台，表土干约 3cm 即浇透（阴冷则控水），盛夏遮阴控水。",
+    "light": "bright-direct",
+    "careTip": "冬型种（秋冬春生长、盛夏半休眠），柔和直射光，高颗粒透水土；冬季放南/西明亮窗台，表土干约 3cm 即浇透（阴冷则控水），盛夏休眠期严格遮阴控水防焦边。",
     "myPhotos": [
       {
         "url": "photos/94.jpg",
@@ -2532,8 +2532,8 @@
     "winterWaterStop": false,
     "rainHardy": false,
     "season": "winter",
-    "light": "full-sun",
-    "careTip": "冬型种（秋冬春生长、盛夏半休眠），高颗粒透水土；冬季入室放明亮窗台，表土干透即浇（阴冷控水），盛夏高温遮阴断水或极少水。",
+    "light": "bright-direct",
+    "careTip": "冬型种（秋冬春生长、盛夏半休眠），柔和直射光，高颗粒透水土；冬季入室放明亮窗台，表土干透即浇（阴冷控水），盛夏休眠期严格遮阴断水或极少水防焦边。",
     "myPhotos": [
       {
         "url": "photos/95.jpg",
@@ -2605,13 +2605,13 @@
     "nativeRange": "墨西哥",
     "status": "Confirmed",
     "rarity": 2,
-    "minTemp": -5,
+    "minTemp": 2,
     "maxTemp": 35,
     "winterWaterStop": true,
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照（每日 ≥6 小时），50–80% 高颗粒矿物土；冬季休眠入室或防雨冷凉处（宜 ≥5–10°C）需彻底断水（微皱属正常），春暖再恢复浇水。",
+    "careTip": "全日照（每日 ≥6 小时），50–80% 高颗粒矿物土；2°C 前入室放冷凉处（宜 ≥5–10°C），冬季休眠期彻底断水（微皱属正常），春暖再恢复浇水。",
     "myPhotos": [
       {
         "url": "photos/98.jpg",
@@ -2691,8 +2691,8 @@
     "winterWaterStop": false,
     "rainHardy": false,
     "season": "winter",
-    "light": "full-sun",
-    "careTip": "冬型种（秋冬春生长、盛夏休眠），高颗粒透水土；冬季放明亮窗台，表土干透即浇（锦斑较娇嫩忌冷湿），盛夏遮阴控水。",
+    "light": "bright-direct",
+    "careTip": "冬型种（秋冬春生长、盛夏休眠），柔和直射光，高颗粒透水土；冬季放明亮窗台表土干透即浇（锦斑较娇嫩忌冷湿），盛夏休眠期严格遮阴控水防焦边。",
     "myPhotos": [
       {
         "url": "photos/101.jpg",
@@ -2717,9 +2717,9 @@
     "maxTemp": 32,
     "winterWaterStop": false,
     "rainHardy": false,
-    "season": "spring-autumn",
-    "light": "bright-direct",
-    "careTip": "明亮直射光（南/西窗维持紧凑柱状与红褐色叶尖），高颗粒矿物土；入室宜 10–15°C（最低 2°C），冬季 3–4 周干透少水、停肥。",
+    "season": "winter",
+    "light": "full-sun",
+    "careTip": "冬型种（秋冬春生长、盛夏休眠期控水防闷烂），全日照或南/西窗强光（维持紧凑柱状与红褐色叶尖），高颗粒矿物土；入室宜 10–15°C（最低 2°C），冬季 3–4 周干透少水、停肥。",
     "myPhotos": [
       {
         "url": "photos/102.jpg",
@@ -2900,9 +2900,9 @@
     "maxTemp": 32,
     "winterWaterStop": false,
     "rainHardy": false,
-    "season": "spring-autumn",
+    "season": "winter",
     "light": "bright-direct",
-    "careTip": "明亮散射光或柔和直射光（锦斑比绿熊更怕暴晒和冷湿），高颗粒土；入室放南/东窗，冬季 3–4 周待叶微皱沿盆边少水，切忌沾湿绒毛叶。",
+    "careTip": "冬型种（秋冬春生长、盛夏休眠期严格控水遮阴防闷烂），明亮散射光或柔和直射光（锦斑比绿熊更怕暴晒和冷湿），高颗粒土；入室放南/东窗，冬季 3–4 周待叶微皱沿盆边少水，切忌沾湿绒毛叶。",
     "myPhotos": [
       {
         "url": "photos/109.jpg",
@@ -3238,7 +3238,7 @@
     "winterWaterStop": false,
     "rainHardy": false,
     "season": "spring-autumn",
-    "light": "bright-direct",
+    "light": "full-sun",
     "careTip": "明亮直射光（维持紧凑株型），高颗粒多肉土；0°C 前入室，冬季 3–4 周干透少水、停肥防烂根。",
     "myPhotos": [
       {
@@ -3286,8 +3286,8 @@
     "winterWaterStop": false,
     "rainHardy": false,
     "season": "spring-autumn",
-    "light": "bright-indirect",
-    "careTip": "吊盆养在少碰触处（圆胖叶片极易脱落），明亮散射光至晨光；5°C 前入室（宜 ≥10°C），冬季约每月干透后少水一次防烂根。",
+    "light": "bright-direct",
+    "careTip": "吊盆养在少碰触处（圆胖叶片极易脱落），明亮柔和直射光（缺直射光易拉长掉叶）；5°C 前入室（宜 ≥10°C），冬季约每月干透后少水一次防烂根。",
     "myPhotos": [
       {
         "url": "photos/125.jpg",
@@ -3340,8 +3340,8 @@
     "winterWaterStop": false,
     "rainHardy": false,
     "season": "spring-autumn",
-    "light": "bright-indirect",
-    "careTip": "明亮散射光至柔和晨光（避盛夏烈日晒伤），高颗粒红陶盆佳；-2°C 前入室，冬季约每月待叶片微皱再少水、忌冷湿。",
+    "light": "full-sun",
+    "careTip": "全日照或南窗强光（强光景天，散射光极易徒长；盛夏略遮阴通风），高颗粒红陶盆佳；入室过冬，冬季约每月待叶片微皱再少水、忌冷湿。",
     "myPhotos": [
       {
         "url": "photos/127.jpg",
@@ -3379,7 +3379,7 @@
   {
     "id": 129,
     "name": "Echeveria agavoides",
-    "zh": "口红 / 吉娃娃",
+    "zh": "东云 / 魅惑之宵（口红）",
     "family": "Crassulaceae",
     "genus": "Echeveria",
     "nativeRange": "墨西哥",
@@ -3444,7 +3444,7 @@
     "winterWaterStop": true,
     "rainHardy": false,
     "season": "summer",
-    "light": "bright-direct",
+    "light": "full-sun",
     "careTip": "明亮光照或柔和直射光（盛夏忌暴晒），50%+ 高颗粒透水土（喜微酸性至中性、忌石灰质硬水）；0°C 前入室，冬季休眠期彻底断水防冷湿烂根。",
     "myPhotos": [
       {
@@ -3538,7 +3538,7 @@
   {
     "id": 135,
     "name": "Pachyveria glauca",
-    "zh": "宝草 / 玉宝石（厚叶石莲）",
+    "zh": "玉宝石 / 小宝石（厚叶石莲）",
     "family": "Crassulaceae",
     "genus": "Pachyveria",
     "nativeRange": null,

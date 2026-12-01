@@ -2,7 +2,7 @@
 
 function classifyParis(minTemp) {
   if (!Number.isFinite(minTemp)) return null;
-  if (minTemp <= -2) return 'shelter';
+  if (minTemp <= -5) return 'shelter';
   return 'indoor';
 }
 

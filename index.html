@@ -194,8 +194,8 @@
         return '<span class="badge p-outdoor" title="极耐寒且耐冬雨，巴黎阳台可全年露养（需高颗粒排水）">🌧 可露养耐雨</span>';
       }
       const paris = parisFor(plant);
-      if (paris === 'shelter') return '<span class="badge p-shelter" title="估算：最低耐温 ≤ -2°C；阳台过冬需防雨/遮蔽">☂ 需防雨/遮蔽</span>';
-      if (paris === 'indoor') return '<span class="badge p-indoor" title="估算：最低耐温高于 -2°C，建议冬季入室">🏠 冬季需入室</span>';
+      if (paris === 'shelter') return '<span class="badge p-shelter" title="估算：最低耐温 ≤ -5°C；阳台过冬需防雨/遮蔽">☂ 需防雨/遮蔽</span>';
+      if (paris === 'indoor') return '<span class="badge p-indoor" title="估算：最低耐温高于 -5°C，建议冬季入室">🏠 冬季需入室</span>';
       return '<span class="badge t-mild" title="缺少最低耐温数据，无法估算">待评估</span>';
     }
 
