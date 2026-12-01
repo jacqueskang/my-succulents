@@ -4,303 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Les Succulentes de Jacques</title>
-  <style>
-    :root {
-      --bg: #f6f7f4;
-      --card: #ffffff;
-      --text: #1f2923;
-      --muted: #647067;
-      --border: #dfe4dd;
-      --accent: #2e7d52;
-      --accent-soft: #e6f4ec;
-      --warn: #b45309;
-      --warn-soft: #fef3c7;
-      --err: #b91c1c;
-      --err-soft: #fee2e2;
-      --blue: #1d4ed8;
-      --blue-soft: #dbeafe;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #121614;
-        --card: #1a201d;
-        --text: #eef2ef;
-        --muted: #9aa79f;
-        --border: #2b3530;
-        --accent: #4ade80;
-        --accent-soft: rgba(74, 222, 128, 0.14);
-        --warn: #fbbf24;
-        --warn-soft: rgba(251, 191, 36, 0.14);
-        --err: #f87171;
-        --err-soft: rgba(248, 113, 113, 0.14);
-        --blue: #60a5fa;
-        --blue-soft: rgba(96, 165, 250, 0.14);
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.45;
-    }
-    .container { max-width: 1320px; margin: 0 auto; padding: 16px 20px 48px; }
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: var(--bg);
-      border-bottom: 1px solid var(--border);
-      padding: 14px 0 12px;
-      margin-bottom: 20px;
-    }
-    .header-top {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 12px;
-    }
-    h1 { margin: 0; font-size: 1.35rem; font-weight: 700; }
-    .subtitle { font-size: 0.85rem; color: var(--muted); margin-top: 2px; }
-    .subtitle a { color: var(--accent); text-decoration: none; }
-    .subtitle a:hover { text-decoration: underline; }
-    .controls {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-    .filters { display: flex; flex-wrap: wrap; gap: 6px; }
-    button.pill {
-      border: 1px solid var(--border);
-      background: var(--card);
-      color: var(--text);
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 0.82rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 0.15s;
-    }
-    button.pill:hover { border-color: var(--accent); }
-    button.pill.active {
-      background: var(--accent);
-      color: #fff;
-      border-color: var(--accent);
-    }
-    .right-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-    input[type="search"] {
-      padding: 7px 12px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      background: var(--card);
-      color: var(--text);
-      font-size: 0.85rem;
-      width: 240px;
-    }
-    input[type="search"]:focus { outline: none; border-color: var(--accent); }
-
-    /* Grid View */
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-      gap: 16px;
-    }
-    @media (max-width: 768px) {
-      .container { padding: 10px 12px 36px; }
-      header { padding: 8px 0; margin-bottom: 12px; }
-      .header-top { gap: 8px; margin-bottom: 8px; }
-      h1 { font-size: 1.15rem; }
-      .right-controls { width: 100%; }
-      input[type="search"] { flex: 1 1 100%; width: 100%; }
-      select.sort-select { flex: 1 1 0; min-width: 0; font-size: 0.78rem; padding: 5px 6px; }
-      .filters {
-        flex-wrap: nowrap;
-        overflow-x: auto;
-        -webkit-overflow-scrolling: touch;
-        scrollbar-width: none;
-        padding-bottom: 2px;
-      }
-      .filters::-webkit-scrollbar { display: none; }
-      button.pill { flex-shrink: 0; padding: 5px 10px; font-size: 0.78rem; }
-      .grid { grid-template-columns: 1fr; gap: 12px; }
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .card-head {
-      display: flex;
-      flex-direction: column;
-      align-items: stretch;
-      gap: 8px;
-    }
-    .card-title-wrap { display: flex; align-items: flex-start; gap: 8px; min-width: 0; }
-    .card-title-wrap > div { flex: 1; min-width: 0; }
-    .plant-id {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 0.78rem;
-      color: var(--muted);
-      background: var(--bg);
-      border: 1px solid var(--border);
-      padding: 1px 6px;
-      border-radius: 5px;
-      flex-shrink: 0;
-    }
-    .plant-name { font-size: 0.96rem; font-weight: 600; overflow-wrap: anywhere; }
-    .plant-zh { font-size: 0.82rem; color: var(--muted); margin-top: 2px; }
-    .taxon-info { font-size: 0.76rem; color: var(--muted); margin-top: 3px; }
-    .badges { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; justify-content: flex-start; }
-    .badge {
-      font-size: 0.72rem;
-      font-weight: 600;
-      padding: 2px 8px;
-      border-radius: 999px;
-    }
-    .badge.Confirmed { background: var(--accent-soft); color: var(--accent); }
-    .badge.Guessed { background: var(--warn-soft); color: var(--warn); }
-    .badge.Unknown { background: var(--err-soft); color: var(--err); }
-    .badge.date { background: var(--blue-soft); color: var(--blue); }
-    .badge.t-hardy { background: #dbeafe; color: #1e40af; }
-    .badge.t-cool { background: #e0f2fe; color: #0369a1; }
-    .badge.t-mild { background: var(--warn-soft); color: var(--warn); }
-    .badge.t-warm { background: var(--err-soft); color: var(--err); }
-    .badge.winter-water.yes { background: var(--warn-soft); color: var(--warn); }
-    .badge.winter-water.no { background: var(--accent-soft); color: var(--accent); }
-    .badge.winter-water.unknown { background: var(--blue-soft); color: var(--blue); }
-    .badge.p-shelter { background: var(--warn-soft); color: var(--warn); }
-    .badge.p-indoor { background: var(--err-soft); color: var(--err); }
-    .badge.r-1 { background: rgba(107, 114, 128, 0.14); color: var(--muted); }
-    .badge.r-2 { background: var(--accent-soft); color: var(--accent); }
-    .badge.r-3 { background: var(--blue-soft); color: var(--blue); }
-    .badge.r-4 { background: #ede9fe; color: #6d28d9; }
-    .badge.r-5 { background: #fef3c7; color: #b45309; border: 1px solid rgba(217, 119, 6, 0.35); }
-    .badge.r-unknown { background: rgba(107, 114, 128, 0.14); color: var(--muted); }
-    .badge.dead { background: rgba(107, 114, 128, 0.2); color: #6b7280; }
-    .card.dead .plant-name, .card.dead .plant-zh { color: var(--muted); }
-    .photo-box.mine.dead { border-color: #9ca3af; }
-    .photo-box.mine.dead img { filter: grayscale(100%); opacity: 0.85; }
-    .photo-box.mine.dead .my-tag { background: #6b7280; }
-    @media (prefers-color-scheme: dark) {
-      .badge.t-hardy { background: rgba(59, 130, 246, 0.2); color: #93c5fd; }
-      .badge.t-cool { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; }
-      .badge.r-4 { background: rgba(139, 92, 246, 0.22); color: #c4b5fd; }
-      .badge.r-5 { background: rgba(245, 158, 11, 0.2); color: #fbbf24; border-color: rgba(251, 191, 36, 0.35); }
-    }
-    select.sort-select {
-      padding: 6px 10px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      background: var(--card);
-      color: var(--text);
-      font-size: 0.82rem;
-      cursor: pointer;
-    }
-
-    .photos {
-      display: grid;
-      gap: 6px;
-    }
-    .photos.duo { grid-template-columns: repeat(2, 1fr); }
-    .photos.multi { grid-template-columns: repeat(3, 1fr); }
-    .photos.quad { grid-template-columns: repeat(4, 1fr); }
-    .photo-box.mine { border: 2px solid var(--accent); }
-    .my-tag {
-      position: absolute;
-      top: 4px;
-      left: 4px;
-      background: var(--accent);
-      color: #fff;
-      font-size: 0.65rem;
-      font-weight: 700;
-      padding: 1px 5px;
-      border-radius: 4px;
-      pointer-events: none;
-    }
-    .photos.single { grid-template-columns: 1fr; }
-    .care-tip {
-      margin: 0;
-      padding: 8px 10px;
-      border-radius: 8px;
-      background: var(--bg);
-      color: var(--muted);
-      font-size: 0.82rem;
-    }
-    .care-tip strong { color: var(--text); }
-    .photo-box {
-      position: relative;
-      aspect-ratio: 1 / 1;
-      border-radius: 8px;
-      overflow: hidden;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      cursor: zoom-in;
-    }
-    .photos.single .photo-box { aspect-ratio: 4 / 3; }
-    .photo-box img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.2s;
-    }
-    .photo-box:hover img { transform: scale(1.05); }
-
-    /* Lightbox */
-    .lightbox {
-      position: fixed;
-      inset: 0;
-      z-index: 100;
-      background: rgba(0, 0, 0, 0.86);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-    }
-    .lightbox.open { display: flex; }
-    .lb-inner {
-      max-width: 92vw;
-      max-height: 92vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
-    }
-    .lb-inner img {
-      max-width: 90vw;
-      max-height: 80vh;
-      object-fit: contain;
-      border-radius: 10px;
-      background: #000;
-    }
-    .lb-bar {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      color: #fff;
-      font-size: 0.88rem;
-    }
-    .lb-bar a { color: #86efac; }
-    .lb-bar button {
-      background: rgba(255, 255, 255, 0.18);
-      color: #fff;
-      border: none;
-      padding: 5px 12px;
-      border-radius: 6px;
-      cursor: pointer;
-    }
-    .lb-bar button:hover { background: rgba(255, 255, 255, 0.3); }
-    .empty { text-align: center; padding: 48px; color: var(--muted); }
-  </style>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="container">
@@ -487,13 +191,17 @@
     }
 
     function openLb(url, title) {
-      document.getElementById('lbImg').src = url;
+      const img = document.getElementById('lbImg');
+      img.src = url;
+      img.alt = title;
       document.getElementById('lbTitle').textContent = title;
       document.getElementById('lbLink').href = url;
       document.getElementById('lightbox').classList.add('open');
+      document.body.style.overflow = 'hidden';
     }
     function closeLb() {
       document.getElementById('lightbox').classList.remove('open');
+      document.body.style.overflow = '';
     }
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
 
@@ -565,9 +273,10 @@
             const tagText = ph.date ? `实拍 ${ph.date}` : '实拍';
             const lbLabel = ph.mine ? (ph.date ? ` (实拍 ${ph.date}${p.dead ? ' · 已故' : ''})` : ` (实拍${p.dead ? ' · 已故' : ''})`) : ' (参考图)';
             const boxCls = ph.mine ? (p.dead ? 'mine dead' : 'mine') : '';
+            const lbTitle = `#${p.id} ${p.zh || ''} · ${p.name}${lbLabel}`;
             return `
-              <div class="photo-box ${boxCls}" onclick="openLb('${ph.url}', '#${p.id} ${escapeHtml(p.zh)} · ${escapeHtml(p.name)}${lbLabel}')">
-                <img src="${ph.url}" alt="${escapeHtml(p.name)}" loading="lazy" />
+              <div class="photo-box ${boxCls}" data-lb-url="${escapeHtml(ph.url)}" data-lb-title="${escapeHtml(lbTitle)}">
+                <img src="${escapeHtml(ph.url)}" alt="${escapeHtml(p.name)}" loading="lazy" />
                 ${ph.mine ? `<span class="my-tag">${tagText}</span>` : ''}
               </div>
             `;
@@ -666,6 +375,12 @@
     document.getElementById('sortSelect').addEventListener('change', e => {
       sortMode = e.target.value;
       render();
+    });
+
+    document.getElementById('content').addEventListener('click', e => {
+      const box = e.target.closest('.photo-box[data-lb-url]');
+      if (!box) return;
+      openLb(box.dataset.lbUrl, box.dataset.lbTitle || '');
     });
 
     loadPlants();
