@@ -5,8 +5,8 @@
 ## 数据概览
 
 - 植物总数：132
-- Confirmed：119
-- Guessed：9
+- Confirmed：124
+- Guessed：4
 - Unknown：4
 - 阳台需防雨/遮蔽（最低耐温 ≤ -2°C）：41
 - 冬季需入室（最低耐温 > -2°C）：91
@@ -2736,11 +2736,11 @@
 ## Plant #110
 
 - 学名：`Crassula rupestris subsp. marnieriana (Baby's Necklace)`
-- 中文名：钱串 / 串钱景天（待确认）
+- 中文名：钱串 / 串钱景天
 - 科（family）：Crassulaceae
 - 属（genus）：Crassula
 - 原生分布区（nativeRange）：待核实
-- 鉴定状态：`Guessed`
+- 鉴定状态：`Confirmed`
 - 稀有度（rarity）：2/5
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：32°C
@@ -2836,11 +2836,11 @@
 ## Plant #114
 
 - 学名：`Graptosedum 'Paseo'`
-- 中文名：Paseo 景天杂交种（待确认）
+- 中文名：Paseo 景天杂交种
 - 科（family）：Crassulaceae
 - 属（genus）：Graptosedum
 - 原生分布区（nativeRange）：待核实
-- 鉴定状态：`Guessed`
+- 鉴定状态：`Confirmed`
 - 稀有度（rarity）：3/5
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：35°C
@@ -3030,11 +3030,11 @@
 ## Plant #122
 
 - 学名：`Crassula 'Benjamin'`
-- 中文名：Benjamin 青锁龙（待确认）
+- 中文名：Benjamin 青锁龙
 - 科（family）：Crassulaceae
 - 属（genus）：Crassula
 - 原生分布区（nativeRange）：待核实
-- 鉴定状态：`Guessed`
+- 鉴定状态：`Confirmed`
 - 稀有度（rarity）：4/5
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：32°C
@@ -3078,11 +3078,11 @@
 ## Plant #124
 
 - 学名：`Graptoveria 'Arje'`
-- 中文名：Arje 拟石莲杂交种（待确认）
+- 中文名：Arje 拟石莲杂交种
 - 科（family）：Crassulaceae
 - 属（genus）：Graptoveria
 - 原生分布区（nativeRange）：待核实
-- 鉴定状态：`Guessed`
+- 鉴定状态：`Confirmed`
 - 稀有度（rarity）：3/5
 - 最低耐受温度（minTemp）：-2°C
 - 最高耐受温度（maxTemp）：32°C
@@ -3224,17 +3224,17 @@
 
 ## Plant #130
 
-- 学名：`Aeonium sp.`
-- 中文名：法师（品种待确认）
+- 学名：`Aeonium nigrum (syn. Aeonium arboreum 'Atropurpureum')`
+- 中文名：黑法师
 - 科（family）：Crassulaceae
 - 属（genus）：Aeonium
-- 原生分布区（nativeRange）：待核实
-- 鉴定状态：`Guessed`
-- 稀有度（rarity）：2/5
+- 原生分布区（nativeRange）：摩洛哥、加那利群岛（园艺栽培品种）
+- 鉴定状态：`Confirmed`
+- 稀有度（rarity）：1/5
 - 最低耐受温度（minTemp）：2°C
 - 最高耐受温度（maxTemp）：30°C
 - 冬季是否彻底断水（winterWaterStop）：否
-- 养护建议（careTip）：冬型种（秋冬春生长、盛夏半休眠），高颗粒透水土；冬季入室放明亮窗台，表土干透即浇（阴冷控水），盛夏遮阴控水。
+- 养护建议（careTip）：冬型种（秋冬春生长、盛夏半休眠），高颗粒透水土；强光维持黑紫色，冬季入室放明亮窗台、表土干透即浇（阴冷控水），盛夏遮阴控水。
 - 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
 - 最低耐受温度来源：
   - 暂无已核实来源；当前温度值未核实。
@@ -3244,7 +3244,8 @@
 - 我的实拍：
   - 日期：`2023-05`；文件：`photos/130.jpg`
 - 参考图片：
-  - 无
+  - `https://static.inaturalist.org/photos/184806624/large.jpg`
+  - `https://static.inaturalist.org/photos/688437253/large.jpg`
 
 ## Plant #131
 

@@ -2591,11 +2591,11 @@
   {
     "id": 110,
     "name": "Crassula rupestris subsp. marnieriana (Baby's Necklace)",
-    "zh": "钱串 / 串钱景天（待确认）",
+    "zh": "钱串 / 串钱景天",
     "family": "Crassulaceae",
     "genus": "Crassula",
     "nativeRange": null,
-    "status": "Guessed",
+    "status": "Confirmed",
     "rarity": 2,
     "minTemp": 0,
     "maxTemp": 32,
@@ -2687,11 +2687,11 @@
   {
     "id": 114,
     "name": "Graptosedum 'Paseo'",
-    "zh": "Paseo 景天杂交种（待确认）",
+    "zh": "Paseo 景天杂交种",
     "family": "Crassulaceae",
     "genus": "Graptosedum",
     "nativeRange": null,
-    "status": "Guessed",
+    "status": "Confirmed",
     "rarity": 3,
     "minTemp": -2,
     "maxTemp": 35,
@@ -2865,11 +2865,11 @@
   {
     "id": 122,
     "name": "Crassula 'Benjamin'",
-    "zh": "Benjamin 青锁龙（待确认）",
+    "zh": "Benjamin 青锁龙",
     "family": "Crassulaceae",
     "genus": "Crassula",
     "nativeRange": null,
-    "status": "Guessed",
+    "status": "Confirmed",
     "rarity": 4,
     "minTemp": 0,
     "maxTemp": 32,
@@ -2907,11 +2907,11 @@
   {
     "id": 124,
     "name": "Graptoveria 'Arje'",
-    "zh": "Arje 拟石莲杂交种（待确认）",
+    "zh": "Arje 拟石莲杂交种",
     "family": "Crassulaceae",
     "genus": "Graptoveria",
     "nativeRange": null,
-    "status": "Guessed",
+    "status": "Confirmed",
     "rarity": 3,
     "minTemp": -2,
     "maxTemp": 32,
@@ -3043,24 +3043,27 @@
   },
   {
     "id": 130,
-    "name": "Aeonium sp.",
-    "zh": "法师（品种待确认）",
+    "name": "Aeonium nigrum (syn. Aeonium arboreum 'Atropurpureum')",
+    "zh": "黑法师",
     "family": "Crassulaceae",
     "genus": "Aeonium",
-    "nativeRange": null,
-    "status": "Guessed",
-    "rarity": 2,
+    "nativeRange": "摩洛哥、加那利群岛（园艺栽培品种）",
+    "status": "Confirmed",
+    "rarity": 1,
     "minTemp": 2,
     "maxTemp": 30,
     "winterWaterStop": false,
-    "careTip": "冬型种（秋冬春生长、盛夏半休眠），高颗粒透水土；冬季入室放明亮窗台，表土干透即浇（阴冷控水），盛夏遮阴控水。",
+    "careTip": "冬型种（秋冬春生长、盛夏半休眠），高颗粒透水土；强光维持黑紫色，冬季入室放明亮窗台、表土干透即浇（阴冷控水），盛夏遮阴控水。",
     "myPhotos": [
       {
         "url": "photos/130.jpg",
         "date": "2023-05"
       }
     ],
-    "images": []
+    "images": [
+      "https://static.inaturalist.org/photos/184806624/large.jpg",
+      "https://static.inaturalist.org/photos/688437253/large.jpg"
+    ]
   },
   {
     "id": 131,
