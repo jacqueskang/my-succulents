@@ -3114,5 +3114,92 @@
       "https://inaturalist-open-data.s3.amazonaws.com/photos/15949279/large.jpg",
       "https://inaturalist-open-data.s3.amazonaws.com/photos/584930672/large.jpg"
     ]
+  },
+  {
+    "id": 134,
+    "name": "Echeveria 'Raindrops'",
+    "zh": "雨滴拟石莲（待确认）",
+    "family": "Crassulaceae",
+    "genus": "Echeveria",
+    "nativeRange": null,
+    "status": "Guessed",
+    "rarity": 3,
+    "minTemp": 0,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "careTip": "全日照或南窗强光（充足温差与强光促出叶面“雨滴”疣突与红边），高颗粒排水土；0°C 前入室，冬季 3–4 周干透少水、严禁水留叶心。",
+    "myPhotos": [
+      {
+        "url": "photos/134.jpg",
+        "date": "2026-06"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": 135,
+    "name": "Pachyveria glauca",
+    "zh": "宝草 / 玉宝石（厚叶石莲）",
+    "family": "Crassulaceae",
+    "genus": "Pachyveria",
+    "nativeRange": null,
+    "status": "Confirmed",
+    "rarity": 2,
+    "minTemp": -2,
+    "maxTemp": 34,
+    "winterWaterStop": false,
+    "careTip": "全日照或南窗强光（维持蓝绿白粉与棱面光泽），高颗粒透水土；-2°C 前入室，冬季 3–4 周干透少水、忌叶心积水。",
+    "myPhotos": [
+      {
+        "url": "photos/135.jpg",
+        "date": "2026-06"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": 136,
+    "name": "Opuntia monacantha f. variegata",
+    "zh": "圣衣掌 / 金武扇锦（斑叶单刺仙人掌）",
+    "family": "Cactaceae",
+    "genus": "Opuntia",
+    "nativeRange": "巴西、阿根廷、乌拉圭、巴拉圭",
+    "status": "Confirmed",
+    "rarity": 1,
+    "minTemp": 2,
+    "maxTemp": 38,
+    "winterWaterStop": true,
+    "careTip": "全日照或南窗强光（充足光照维持黄白锦斑与红嫩新芽），50%+ 高颗粒透水土；2°C 前入室，冬季休眠期彻底断水防冷湿烂根。",
+    "myPhotos": [
+      {
+        "url": "photos/136.jpg",
+        "date": "2026-05"
+      }
+    ],
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/201154168/large.jpeg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/471214934/large.jpeg"
+    ]
+  },
+  {
+    "id": 137,
+    "name": "Echeveria 'Blue Bird'",
+    "zh": "蓝鸟拟石莲",
+    "family": "Crassulaceae",
+    "genus": "Echeveria",
+    "nativeRange": null,
+    "status": "Confirmed",
+    "rarity": 2,
+    "minTemp": -2,
+    "maxTemp": 34,
+    "winterWaterStop": false,
+    "careTip": "全日照（勿擦碰厚白粉，强光温差出粉红叶尖），高颗粒排水土；-2°C 前入室，冬季 3–4 周干透少水、严禁水留叶心。",
+    "myPhotos": [
+      {
+        "url": "photos/137.jpg",
+        "date": "2026-06"
+      }
+    ],
+    "images": []
   }
 ]

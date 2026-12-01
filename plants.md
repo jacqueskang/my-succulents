@@ -4,15 +4,15 @@
 
 ## 数据概览
 
-- 植物总数：132
-- Confirmed：129
-- Guessed：1
+- 植物总数：136
+- Confirmed：132
+- Guessed：2
 - Unknown：2
-- 阳台需防雨/遮蔽（最低耐温 ≤ -2°C）：40
-- 冬季需入室（最低耐温 > -2°C）：92
-- 有实拍：132
+- 阳台需防雨/遮蔽（最低耐温 ≤ -2°C）：42
+- 冬季需入室（最低耐温 > -2°C）：94
+- 有实拍：136
 - 无实拍：0
-- 在养：124
+- 在养：128
 - 已故：8
 
 ## 字段说明
@@ -3298,3 +3298,100 @@
 - 参考图片：
   - `https://inaturalist-open-data.s3.amazonaws.com/photos/15949279/large.jpg`
   - `https://inaturalist-open-data.s3.amazonaws.com/photos/584930672/large.jpg`
+
+## Plant #134
+
+- 学名：`Echeveria 'Raindrops'`
+- 中文名：雨滴拟石莲（待确认）
+- 科（family）：Crassulaceae
+- 属（genus）：Echeveria
+- 原生分布区（nativeRange）：待核实
+- 鉴定状态：`Guessed`
+- 稀有度（rarity）：3/5
+- 最低耐受温度（minTemp）：0°C
+- 最高耐受温度（maxTemp）：32°C
+- 冬季是否彻底断水（winterWaterStop）：否
+- 养护建议（careTip）：全日照或南窗强光（充足温差与强光促出叶面“雨滴”疣突与红边），高颗粒排水土；0°C 前入室，冬季 3–4 周干透少水、严禁水留叶心。
+- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
+- 最低耐受温度来源：
+  - 暂无已核实来源；当前温度值未核实。
+- 最高耐受温度来源：
+  - 暂无已核实来源；当前温度值未核实。
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-06`；文件：`photos/134.jpg`
+- 参考图片：
+  - 无
+
+## Plant #135
+
+- 学名：`Pachyveria glauca`
+- 中文名：宝草 / 玉宝石（厚叶石莲）
+- 科（family）：Crassulaceae
+- 属（genus）：Pachyveria
+- 原生分布区（nativeRange）：待核实
+- 鉴定状态：`Confirmed`
+- 稀有度（rarity）：2/5
+- 最低耐受温度（minTemp）：-2°C
+- 最高耐受温度（maxTemp）：34°C
+- 冬季是否彻底断水（winterWaterStop）：否
+- 养护建议（careTip）：全日照或南窗强光（维持蓝绿白粉与棱面光泽），高颗粒透水土；-2°C 前入室，冬季 3–4 周干透少水、忌叶心积水。
+- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
+- 最低耐受温度来源：
+  - 暂无已核实来源；当前温度值未核实。
+- 最高耐受温度来源：
+  - 暂无已核实来源；当前温度值未核实。
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-06`；文件：`photos/135.jpg`
+- 参考图片：
+  - 无
+
+## Plant #136
+
+- 学名：`Opuntia monacantha f. variegata`
+- 中文名：圣衣掌 / 金武扇锦（斑叶单刺仙人掌）
+- 科（family）：Cactaceae
+- 属（genus）：Opuntia
+- 原生分布区（nativeRange）：巴西、阿根廷、乌拉圭、巴拉圭
+- 鉴定状态：`Confirmed`
+- 稀有度（rarity）：1/5
+- 最低耐受温度（minTemp）：2°C
+- 最高耐受温度（maxTemp）：38°C
+- 冬季是否彻底断水（winterWaterStop）：是
+- 养护建议（careTip）：全日照或南窗强光（充足光照维持黄白锦斑与红嫩新芽），50%+ 高颗粒透水土；2°C 前入室，冬季休眠期彻底断水防冷湿烂根。
+- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
+- 最低耐受温度来源：
+  - 暂无已核实来源；当前温度值未核实。
+- 最高耐受温度来源：
+  - 暂无已核实来源；当前温度值未核实。
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-05`；文件：`photos/136.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/201154168/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/471214934/large.jpeg`
+
+## Plant #137
+
+- 学名：`Echeveria 'Blue Bird'`
+- 中文名：蓝鸟拟石莲
+- 科（family）：Crassulaceae
+- 属（genus）：Echeveria
+- 原生分布区（nativeRange）：待核实
+- 鉴定状态：`Confirmed`
+- 稀有度（rarity）：2/5
+- 最低耐受温度（minTemp）：-2°C
+- 最高耐受温度（maxTemp）：34°C
+- 冬季是否彻底断水（winterWaterStop）：否
+- 养护建议（careTip）：全日照（勿擦碰厚白粉，强光温差出粉红叶尖），高颗粒排水土；-2°C 前入室，冬季 3–4 周干透少水、严禁水留叶心。
+- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
+- 最低耐受温度来源：
+  - 暂无已核实来源；当前温度值未核实。
+- 最高耐受温度来源：
+  - 暂无已核实来源；当前温度值未核实。
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-06`；文件：`photos/137.jpg`
+- 参考图片：
+  - 无
