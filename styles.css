@@ -170,8 +170,15 @@ input[type="search"]:focus { outline: none; border-color: var(--accent); }
 .badge.winter-water.yes { background: var(--warn-soft); color: var(--warn); }
 .badge.winter-water.no { background: var(--accent-soft); color: var(--accent); }
 .badge.winter-water.unknown { background: var(--blue-soft); color: var(--blue); }
+.badge.p-outdoor { background: var(--accent-soft); color: var(--accent); }
 .badge.p-shelter { background: var(--warn-soft); color: var(--warn); }
 .badge.p-indoor { background: var(--err-soft); color: var(--err); }
+.badge.season.winter { background: #e0f2fe; color: #0369a1; }
+.badge.season.summer { background: #fef3c7; color: #b45309; }
+.badge.season.spring-autumn { background: var(--accent-soft); color: var(--accent); }
+.badge.light.full-sun { background: #fef3c7; color: #b45309; }
+.badge.light.bright-direct { background: #e0f2fe; color: #0369a1; }
+.badge.light.bright-indirect { background: rgba(107, 114, 128, 0.14); color: var(--muted); }
 .badge.r-1 { background: rgba(107, 114, 128, 0.14); color: var(--muted); }
 .badge.r-2 { background: var(--accent-soft); color: var(--accent); }
 .badge.r-3 { background: var(--blue-soft); color: var(--blue); }
@@ -188,6 +195,8 @@ input[type="search"]:focus { outline: none; border-color: var(--accent); }
   .badge.t-cool { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; }
   .badge.r-4 { background: rgba(139, 92, 246, 0.22); color: #c4b5fd; }
   .badge.r-5 { background: rgba(245, 158, 11, 0.2); color: #fbbf24; border-color: rgba(251, 191, 36, 0.35); }
+  .badge.season.winter, .badge.light.bright-direct { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; }
+  .badge.season.summer, .badge.light.full-sun { background: rgba(245, 158, 11, 0.18); color: #fbbf24; }
 }
 select.sort-select {
   padding: 6px 10px;

@@ -50,6 +50,9 @@ const lines = [
   '- `family`：科；`genus`：属。未核实前为 `null`。',
   '- `nativeRange`：原生分布区；仅记录有明确来源支持的原生范围，未确认时为 `null`。GBIF 观察记录地点不直接等同于原生分布。',
   '- `winterWaterStop`：冬季休眠期间是否需要彻底断水；`true` = 是，`false` = 不要求彻底断水，`null` = 未核实。',
+  '- `rainHardy`：巴黎冬季露天淋雨耐受；`true` = 极耐寒且耐冬雨可露养，`false` = 需防雨或入室。',
+  '- `season`：生长季型；`winter` = 冬型种，`summer` = 夏型种，`spring-autumn` = 春秋型。',
+  '- `light`：光照需求；`full-sun` = 全日照，`bright-direct` = 柔和直射，`bright-indirect` = 明亮散射光。',
   '- `rarity`：稀有度评分，范围 `1`–`5`（`5` = 最稀有），`null` = 尚未鉴定或未评级。',
   '- `careTip`：简短的植物养护建议；`null` = 尚未补充或核实。',
   '- 温度仅在有明确可靠来源时填写；`null` 表示本次核验未找到足够证据。',
@@ -69,7 +72,12 @@ for (const plant of plants) {
   lines.push(`- 稀有度（rarity）：${Number.isFinite(plant.rarity) ? `${plant.rarity}/5` : '待定'}`);
   lines.push(`- 最低耐受温度（minTemp）：${temperature(plant.minTemp)}`);
   lines.push(`- 最高耐受温度（maxTemp）：${temperature(plant.maxTemp)}`);
+  const seasonLabels = { winter: '冬型种', summer: '夏型种', 'spring-autumn': '春秋型' };
+  const lightLabels = { 'full-sun': '全日照', 'bright-direct': '柔和直射', 'bright-indirect': '散射光' };
   lines.push(`- 冬季是否彻底断水（winterWaterStop）：${winterWaterLabels[String(plant.winterWaterStop)] ?? '未核实'}`);
+  lines.push(`- 巴黎露养耐淋雨（rainHardy）：${plant.rainHardy ? '是（可露养耐雨）' : '否（需防雨或入室）'}`);
+  lines.push(`- 生长季型（season）：${seasonLabels[plant.season] || '待核实'}`);
+  lines.push(`- 光照需求（light）：${lightLabels[plant.light] || '待核实'}`);
   lines.push(`- 养护建议（careTip）：${plant.careTip || '待补充/核实'}`);
   const paris = parisFor(plant);
   lines.push(`- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：${paris ? `${inline(paris)} — ${parisLabels[paris]}` : '待评估（最低温数据不足）'}`);
