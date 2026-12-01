@@ -5,8 +5,8 @@
 ## 数据概览
 
 - 植物总数：131
-- Confirmed：127
-- Guessed：2
+- Confirmed：128
+- Guessed：1
 - Unknown：2
 - 阳台需防雨/遮蔽（最低耐温 ≤ -2°C）：40
 - 冬季需入室（最低耐温 > -2°C）：91
@@ -1421,11 +1421,11 @@
 ## Plant #57
 
 - 学名：`Crassula ovata`
-- 中文名：玉树 / 花月（待确认）
+- 中文名：玉树 / 花月
 - 科（family）：Crassulaceae
 - 属（genus）：Crassula
 - 原生分布区（nativeRange）：南非、莫桑比克
-- 鉴定状态：`Guessed`
+- 鉴定状态：`Confirmed`
 - 稀有度（rarity）：1/5
 - 最低耐受温度（minTemp）：0°C
 - 最高耐受温度（maxTemp）：32°C
@@ -1440,7 +1440,8 @@
 - 我的实拍：
   - 日期：`2022-09`；文件：`photos/57.jpg`
 - 参考图片：
-  - `photos/57.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/241998621/large.jpeg`
+  - `https://static.inaturalist.org/photos/229727669/large.jpeg`
 
 ## Plant #58
 

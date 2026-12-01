@@ -1338,11 +1338,11 @@
   {
     "id": 57,
     "name": "Crassula ovata",
-    "zh": "玉树 / 花月（待确认）",
+    "zh": "玉树 / 花月",
     "family": "Crassulaceae",
     "genus": "Crassula",
     "nativeRange": "南非、莫桑比克",
-    "status": "Guessed",
+    "status": "Confirmed",
     "rarity": 1,
     "minTemp": 0,
     "maxTemp": 32,
@@ -1355,7 +1355,8 @@
       }
     ],
     "images": [
-      "photos/57.jpg"
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/241998621/large.jpeg",
+      "https://static.inaturalist.org/photos/229727669/large.jpeg"
     ]
   },
   {
