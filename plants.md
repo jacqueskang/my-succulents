@@ -4,15 +4,15 @@
 
 ## 数据概览
 
-- 植物总数：131
-- Confirmed：128
+- 植物总数：132
+- Confirmed：129
 - Guessed：1
 - Unknown：2
 - 阳台需防雨/遮蔽（最低耐温 ≤ -2°C）：40
-- 冬季需入室（最低耐温 > -2°C）：91
-- 有实拍：131
+- 冬季需入室（最低耐温 > -2°C）：92
+- 有实拍：132
 - 无实拍：0
-- 在养：123
+- 在养：124
 - 已故：8
 
 ## 字段说明
@@ -3273,3 +3273,28 @@
 - 参考图片：
   - `https://inaturalist-open-data.s3.amazonaws.com/photos/284103606/large.jpg`
   - `https://inaturalist-open-data.s3.amazonaws.com/photos/392247838/large.jpg`
+
+## Plant #133
+
+- 学名：`Lithops karasmontana`
+- 中文名：花纹玉 / 生石花
+- 科（family）：Aizoaceae
+- 属（genus）：Lithops
+- 原生分布区（nativeRange）：纳米比亚
+- 鉴定状态：`Confirmed`
+- 稀有度（rarity）：2/5
+- 最低耐受温度（minTemp）：0°C
+- 最高耐受温度（maxTemp）：35°C
+- 冬季是否彻底断水（winterWaterStop）：是
+- 养护建议（careTip）：强直射光或南窗明亮光，80%+ 纯颗粒矿物土；冬季入室（宜 ≥5°C）并从入冬至春季蜕皮完成期间彻底断水，待旧叶完全干瘪吸收后再恢复少量给水。
+- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
+- 最低耐受温度来源：
+  - 暂无已核实来源；当前温度值未核实。
+- 最高耐受温度来源：
+  - 暂无已核实来源；当前温度值未核实。
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-12`；文件：`photos/133.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/15949279/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/584930672/large.jpg`

@@ -3090,5 +3090,29 @@
       "https://inaturalist-open-data.s3.amazonaws.com/photos/284103606/large.jpg",
       "https://inaturalist-open-data.s3.amazonaws.com/photos/392247838/large.jpg"
     ]
+  },
+  {
+    "id": 133,
+    "name": "Lithops karasmontana",
+    "zh": "花纹玉 / 生石花",
+    "family": "Aizoaceae",
+    "genus": "Lithops",
+    "nativeRange": "纳米比亚",
+    "status": "Confirmed",
+    "rarity": 2,
+    "minTemp": 0,
+    "maxTemp": 35,
+    "winterWaterStop": true,
+    "careTip": "强直射光或南窗明亮光，80%+ 纯颗粒矿物土；冬季入室（宜 ≥5°C）并从入冬至春季蜕皮完成期间彻底断水，待旧叶完全干瘪吸收后再恢复少量给水。",
+    "myPhotos": [
+      {
+        "url": "photos/133.jpg",
+        "date": "2026-12"
+      }
+    ],
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/15949279/large.jpg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/584930672/large.jpg"
+    ]
   }
 ]
