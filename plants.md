@@ -4,15 +4,15 @@
 
 ## 数据概览
 
-- 植物总数：131
-- Confirmed：118
+- 植物总数：132
+- Confirmed：119
 - Guessed：9
 - Unknown：4
-- 阳台需防雨/遮蔽（最低耐温 ≤ -2°C）：40
+- 阳台需防雨/遮蔽（最低耐温 ≤ -2°C）：41
 - 冬季需入室（最低耐温 > -2°C）：91
-- 有实拍：131
+- 有实拍：132
 - 无实拍：0
-- 在养：123
+- 在养：124
 - 已故：8
 
 ## 字段说明
@@ -3269,3 +3269,28 @@
   - 日期：`2022-11`；文件：`photos/131.jpg`
 - 参考图片：
   - 无
+
+## Plant #132
+
+- 学名：`Sedum spathulifolium 'Cape Blanco'`
+- 中文名：白厚叶景天（匙叶景天 'Cape Blanco'）
+- 科（family）：Crassulaceae
+- 属（genus）：Sedum
+- 原生分布区（nativeRange）：北美西部（俄勒冈州至加利福尼亚州沿海）
+- 鉴定状态：`Confirmed`
+- 稀有度（rarity）：2/5
+- 最低耐受温度（minTemp）：-20°C
+- 最高耐受温度（maxTemp）：30°C
+- 冬季是否彻底断水（winterWaterStop）：否
+- 养护建议（careTip）：明亮光照或全日照（盛夏高温略遮阴并保持通风），高颗粒砂砾透水土；极耐寒可巴黎阳台露养，冬季不需人工浇水且忌盆土积水。
+- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`shelter` — 阳台需防雨/遮蔽
+- 最低耐受温度来源：
+  - 暂无已核实来源；当前温度值未核实。
+- 最高耐受温度来源：
+  - 暂无已核实来源；当前温度值未核实。
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-12`；文件：`photos/132.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/284103606/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/392247838/large.jpg`

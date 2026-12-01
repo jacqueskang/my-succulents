@@ -3082,5 +3082,29 @@
       }
     ],
     "images": []
+  },
+  {
+    "id": 132,
+    "name": "Sedum spathulifolium 'Cape Blanco'",
+    "zh": "白厚叶景天（匙叶景天 'Cape Blanco'）",
+    "family": "Crassulaceae",
+    "genus": "Sedum",
+    "nativeRange": "北美西部（俄勒冈州至加利福尼亚州沿海）",
+    "status": "Confirmed",
+    "rarity": 2,
+    "minTemp": -20,
+    "maxTemp": 30,
+    "winterWaterStop": false,
+    "careTip": "明亮光照或全日照（盛夏高温略遮阴并保持通风），高颗粒砂砾透水土；极耐寒可巴黎阳台露养，冬季不需人工浇水且忌盆土积水。",
+    "myPhotos": [
+      {
+        "url": "photos/132.jpg",
+        "date": "2026-12"
+      }
+    ],
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/284103606/large.jpg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/392247838/large.jpg"
+    ]
   }
 ]
