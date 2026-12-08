@@ -4,15 +4,15 @@
 
 ## 数据概览
 
-- 植物总数：136
+- 植物总数：137
 - Confirmed：132
-- Guessed：2
+- Guessed：3
 - Unknown：2
 - 阳台需防雨/遮蔽（最低耐温 ≤ -5°C）：13
-- 冬季需入室（最低耐温 > -5°C）：123
-- 有实拍：136
+- 冬季需入室（最低耐温 > -5°C）：124
+- 有实拍：137
 - 无实拍：0
-- 在养：128
+- 在养：129
 - 已故：8
 
 ## 字段说明
@@ -3806,3 +3806,31 @@
   - 日期：`2026-06`；文件：`photos/137.jpg`
 - 参考图片：
   - 无
+
+## Plant #138
+
+- 学名：`Espostoa lanata`
+- 中文名：老乐 / 秘鲁老翁柱（待确认）
+- 科（family）：Cactaceae
+- 属（genus）：Espostoa
+- 原生分布区（nativeRange）：秘鲁、厄瓜多尔
+- 鉴定状态：`Guessed`
+- 稀有度（rarity）：2/5
+- 最低耐受温度（minTemp）：5°C
+- 最高耐受温度（maxTemp）：35°C
+- 冬季是否彻底断水（winterWaterStop）：是
+- 巴黎露养耐淋雨（rainHardy）：否（需防雨或入室）
+- 生长季型（season）：夏型种
+- 光照需求（light）：全日照
+- 养护建议（careTip）：全日照或南窗强光（充足光照使白色绒毛更浓密），50%+ 高颗粒矿物土；5°C 前入室（宜 ≥8–10°C），冬季休眠期彻底断水，切忌向绒毛淋水防发黄烂茎。
+- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
+- 最低耐受温度来源：
+  - 暂无已核实来源；当前温度值未核实。
+- 最高耐受温度来源：
+  - 暂无已核实来源；当前温度值未核实。
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2022-08`；文件：`photos/138.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/602050161/large.jpg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/193042092/large.jpg`

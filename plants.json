@@ -3609,5 +3609,32 @@
       }
     ],
     "images": []
+  },
+  {
+    "id": 138,
+    "name": "Espostoa lanata",
+    "zh": "老乐 / 秘鲁老翁柱（待确认）",
+    "family": "Cactaceae",
+    "genus": "Espostoa",
+    "nativeRange": "秘鲁、厄瓜多尔",
+    "status": "Guessed",
+    "rarity": 2,
+    "minTemp": 5,
+    "maxTemp": 35,
+    "winterWaterStop": true,
+    "rainHardy": false,
+    "season": "summer",
+    "light": "full-sun",
+    "careTip": "全日照或南窗强光（充足光照使白色绒毛更浓密），50%+ 高颗粒矿物土；5°C 前入室（宜 ≥8–10°C），冬季休眠期彻底断水，切忌向绒毛淋水防发黄烂茎。",
+    "myPhotos": [
+      {
+        "url": "photos/138.jpg",
+        "date": "2022-08"
+      }
+    ],
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/602050161/large.jpg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/193042092/large.jpg"
+    ]
   }
 ]
