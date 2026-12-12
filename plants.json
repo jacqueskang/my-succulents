@@ -1530,24 +1530,24 @@
   },
   {
     "id": 58,
-    "name": "Unidentified (Glaucous rosette succulent)",
-    "zh": "未鉴定（白粉莲座多肉）",
-    "family": null,
-    "genus": null,
-    "nativeRange": null,
-    "status": "Unknown",
-    "rarity": null,
-    "minTemp": 0,
-    "maxTemp": 32,
+    "name": "x Graptoveria sp.",
+    "zh": "风车石莲属杂交种（待确认）",
+    "family": "Crassulaceae",
+    "genus": "Graptoveria",
+    "nativeRange": "园艺杂交种",
+    "status": "Guessed",
+    "rarity": 2,
+    "minTemp": -2,
+    "maxTemp": 34,
     "winterWaterStop": false,
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "品种待定，按白粉莲座景天科通用养护：全日照至明亮光，50%+ 高颗粒土，0°C 前入室，冬季 3–4 周干透少水、忌叶心积水。",
+    "careTip": "全日照或南/西窗强光（维持古铜粉与白粉状态），高颗粒排水土；巴黎阳台靠墙防雨可扛轻霜，强寒潮（≤-2°C）前入室，冬季 3–4 周干透少水、忌叶心积水。",
     "myPhotos": [
       {
         "url": "photos/58.jpg",
-        "date": "2022-09"
+        "date": "2026-06"
       }
     ],
     "images": []
@@ -3810,30 +3810,6 @@
       {
         "url": "photos/144.jpg",
         "date": "2026-12"
-      }
-    ],
-    "images": []
-  },
-  {
-    "id": 145,
-    "name": "x Graptoveria sp.",
-    "zh": "风车石莲属杂交种（待确认）",
-    "family": "Crassulaceae",
-    "genus": "Graptoveria",
-    "nativeRange": "园艺杂交种",
-    "status": "Guessed",
-    "rarity": 2,
-    "minTemp": -2,
-    "maxTemp": 34,
-    "winterWaterStop": false,
-    "rainHardy": false,
-    "season": "spring-autumn",
-    "light": "full-sun",
-    "careTip": "全日照或南/西窗强光（维持古铜粉与白粉状态），高颗粒排水土；巴黎阳台靠墙防雨可扛轻霜，强寒潮（≤-2°C）前入室，冬季 3–4 周干透少水、忌叶心积水。",
-    "myPhotos": [
-      {
-        "url": "photos/145.jpg",
-        "date": "2026-06"
       }
     ],
     "images": []
