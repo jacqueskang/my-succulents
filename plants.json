@@ -3636,5 +3636,32 @@
       "https://inaturalist-open-data.s3.amazonaws.com/photos/602050161/large.jpg",
       "https://inaturalist-open-data.s3.amazonaws.com/photos/193042092/large.jpg"
     ]
+  },
+  {
+    "id": 139,
+    "name": "Kalanchoe laetivirens",
+    "zh": "蕾丝姑娘（鲜绿落地生根）",
+    "family": "Crassulaceae",
+    "genus": "Kalanchoe",
+    "nativeRange": "马达加斯加",
+    "status": "Confirmed",
+    "rarity": 1,
+    "minTemp": 5,
+    "maxTemp": 35,
+    "winterWaterStop": false,
+    "rainHardy": false,
+    "season": "summer",
+    "light": "bright-direct",
+    "careTip": "明亮光照带柔和直射光（南/东/西窗防徒长），疏松排水土；不耐霜冻（宜 ≥10°C 入室，最低 5°C），冬季 3–5 周干透少水、停肥防黑腐；叶缘不定芽极易落地自播；全株含强心苷对宠物及人有毒。",
+    "myPhotos": [
+      {
+        "url": "photos/139.jpg",
+        "date": "2026-12"
+      }
+    ],
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/486705068/large.jpeg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/185541233/large.jpg"
+    ]
   }
 ]

@@ -4,15 +4,15 @@
 
 ## 数据概览
 
-- 植物总数：137
-- Confirmed：132
+- 植物总数：138
+- Confirmed：133
 - Guessed：3
 - Unknown：2
 - 阳台需防雨/遮蔽（最低耐温 ≤ -5°C）：13
-- 冬季需入室（最低耐温 > -5°C）：124
-- 有实拍：137
+- 冬季需入室（最低耐温 > -5°C）：125
+- 有实拍：138
 - 无实拍：0
-- 在养：129
+- 在养：130
 - 已故：8
 
 ## 字段说明
@@ -3834,3 +3834,31 @@
 - 参考图片：
   - `https://inaturalist-open-data.s3.amazonaws.com/photos/602050161/large.jpg`
   - `https://inaturalist-open-data.s3.amazonaws.com/photos/193042092/large.jpg`
+
+## Plant #139
+
+- 学名：`Kalanchoe laetivirens`
+- 中文名：蕾丝姑娘（鲜绿落地生根）
+- 科（family）：Crassulaceae
+- 属（genus）：Kalanchoe
+- 原生分布区（nativeRange）：马达加斯加
+- 鉴定状态：`Confirmed`
+- 稀有度（rarity）：1/5
+- 最低耐受温度（minTemp）：5°C
+- 最高耐受温度（maxTemp）：35°C
+- 冬季是否彻底断水（winterWaterStop）：否
+- 巴黎露养耐淋雨（rainHardy）：否（需防雨或入室）
+- 生长季型（season）：夏型种
+- 光照需求（light）：柔和直射
+- 养护建议（careTip）：明亮光照带柔和直射光（南/东/西窗防徒长），疏松排水土；不耐霜冻（宜 ≥10°C 入室，最低 5°C），冬季 3–5 周干透少水、停肥防黑腐；叶缘不定芽极易落地自播；全株含强心苷对宠物及人有毒。
+- 巴黎冬季估算（仅按 minTemp，不含淋雨耐受）：`indoor` — 冬季需入室
+- 最低耐受温度来源：
+  - 暂无已核实来源；当前温度值未核实。
+- 最高耐受温度来源：
+  - 暂无已核实来源；当前温度值未核实。
+- 在养状态：在养
+- 我的实拍：
+  - 日期：`2026-12`；文件：`photos/139.jpg`
+- 参考图片：
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/486705068/large.jpeg`
+  - `https://inaturalist-open-data.s3.amazonaws.com/photos/185541233/large.jpg`
