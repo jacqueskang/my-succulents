@@ -3798,5 +3798,29 @@
       "https://inaturalist-open-data.s3.amazonaws.com/photos/176686513/large.jpeg",
       "https://inaturalist-open-data.s3.amazonaws.com/photos/29542830/large.jpg"
     ]
+  },
+  {
+    "id": 144,
+    "name": "Echeveria 'Madiba'",
+    "zh": "马迪巴拟石莲",
+    "family": "Crassulaceae",
+    "genus": "Echeveria",
+    "nativeRange": null,
+    "status": "Confirmed",
+    "rarity": 3,
+    "minTemp": -2,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "rainHardy": false,
+    "season": "spring-autumn",
+    "light": "full-sun",
+    "careTip": "全日照或南窗强光（强光与温差可促出标志性的粉紫红边与叶缘皱褶，盛夏高温适当遮阴通风），高颗粒透水土；-2°C 前入室，冬季 3–4 周干透少水、严禁叶心积水防黑腐。",
+    "myPhotos": [
+      {
+        "url": "photos/144.jpg",
+        "date": "2026-12"
+      }
+    ],
+    "images": []
   }
 ]
