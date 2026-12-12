@@ -3717,5 +3717,32 @@
       "https://inaturalist-open-data.s3.amazonaws.com/photos/303271093/large.jpg",
       "https://inaturalist-open-data.s3.amazonaws.com/photos/604881488/large.jpg"
     ]
+  },
+  {
+    "id": 141,
+    "name": "Opuntia microdasys (f. albispina)",
+    "zh": "白乌帽子 / 兔耳仙人掌",
+    "family": "Cactaceae",
+    "genus": "Opuntia",
+    "nativeRange": "墨西哥中北部",
+    "status": "Confirmed",
+    "rarity": 1,
+    "minTemp": 0,
+    "maxTemp": 38,
+    "winterWaterStop": true,
+    "rainHardy": false,
+    "season": "summer",
+    "light": "full-sun",
+    "careTip": "全日照或南窗强直射光（缺强光新茎片极易徒长变细条），50%+ 高颗粒矿物土；0°C 前入室放冷凉处（宜 5–10°C），冬季休眠期彻底断水防湿冷烂根；白色钩毛芒刺极易脱落扎手，操作需用夹子或厚手套。",
+    "myPhotos": [
+      {
+        "url": "photos/141.jpg",
+        "date": "2026-12"
+      }
+    ],
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/5114482/large.jpeg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/12669902/large.jpeg"
+    ]
   }
 ]
