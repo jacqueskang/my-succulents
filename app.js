@@ -122,11 +122,25 @@ let searchDebounceTimer = null;
 let toastTimer = null;
 let highlightTimer = null;
 
+const EMPTY_IMG_DATA_URI = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==';
+
 let lbPhotos = [];
 let lbIndex = 0;
 let lbTriggerEl = null;
 let lbTouchStartX = 0;
 let lbTouchStartY = 0;
+
+function getThumbUrl(url) {
+  if (!url) return url;
+  if (/^https?:\/\/(static\.inaturalist\.org|inaturalist-open-data\.s3\.amazonaws\.com)\//i.test(url)) {
+    return url.replace(/\/large\.(jpe?g|png|webp)(\?.*)?$/i, '/medium.$1$2');
+  }
+  const localMatch = /^photos\/([^/]+)\.(jpe?g|png)$/i.exec(url);
+  if (localMatch) {
+    return `photos/thumbs/${localMatch[1]}.webp`;
+  }
+  return url;
+}
 
 function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, c => ({
@@ -702,9 +716,12 @@ function render() {
         : ' (参考图)';
       const boxCls = ph.mine ? (p.dead ? 'mine dead' : 'mine') : '';
       const lbTitle = `#${p.id} ${p.zh || ''} · ${p.name}${lbLabel}`;
+      const thumbUrl = getThumbUrl(ph.url);
+      const fallbackAttr = thumbUrl !== ph.url ? ` data-fallback-src="${escapeHtml(ph.url)}"` : '';
+      const imgAlt = `${p.zh ? `${p.zh} (${p.name})` : p.name} - ${ph.mine ? tagText : '参考图'}`;
       return `
         <button type="button" class="photo-box ${boxCls}" data-plant-id="${p.id}" data-photo-index="${idx}" aria-label="查看大图：${escapeHtml(lbTitle)}">
-          <img src="${escapeHtml(ph.url)}" alt="${escapeHtml(p.name)}" loading="lazy" decoding="async" />
+          <img src="${escapeHtml(thumbUrl)}"${fallbackAttr} alt="${escapeHtml(imgAlt)}" loading="lazy" decoding="async" />
           ${ph.mine ? `<span class="my-tag">${escapeHtml(tagText)}</span>` : ''}
         </button>
       `;
@@ -789,6 +806,8 @@ function renderLightboxPhoto() {
   if (!lbPhotos.length) return;
   const ph = lbPhotos[lbIndex];
   const img = document.getElementById('lbImg');
+  const stage = img.closest('.lb-stage');
+  if (stage) stage.classList.remove('img-broken');
   img.src = ph.url;
   img.alt = ph.title;
   document.getElementById('lbTitle').textContent = ph.title;
@@ -877,7 +896,7 @@ function handleInitialAnchor() {
 
 async function loadPlants() {
   try {
-    const response = await fetch('plants.json');
+    const response = await fetch('plants.json', { cache: 'no-cache' });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     if (!Array.isArray(data)) throw new Error('plants.json must contain an array');
@@ -1058,8 +1077,32 @@ function setupEventListeners() {
     }
   });
 
+  // Two-stage image error fallback for thumbnails
+  content.addEventListener('error', e => {
+    const img = e.target;
+    if (!img || img.tagName !== 'IMG') return;
+    if (img.dataset.fallbackSrc && !img.dataset.fallbackTried) {
+      img.dataset.fallbackTried = '1';
+      img.src = img.dataset.fallbackSrc;
+      return;
+    }
+    if (!img.dataset.brokenHandled) {
+      img.dataset.brokenHandled = '1';
+      img.src = EMPTY_IMG_DATA_URI;
+      img.alt = '图片加载失败';
+      const box = img.closest('.photo-box');
+      if (box) box.classList.add('img-broken');
+    }
+  }, true);
+
   // Lightbox controls
   const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lbImg');
+  lbImg.addEventListener('error', () => {
+    if (!lb.classList.contains('open')) return;
+    const stage = lbImg.closest('.lb-stage');
+    if (stage) stage.classList.add('img-broken');
+  });
   lb.addEventListener('click', e => {
     if (e.target === lb) closeLb();
   });
@@ -1094,6 +1137,20 @@ function setupEventListeners() {
     } else if (e.key === 'ArrowRight') {
       e.preventDefault();
       stepLb(1);
+    } else if (e.key === 'Tab') {
+      const focusables = Array.from(lb.querySelectorAll('button:not([hidden]), a[href]:not([hidden])'));
+      if (!focusables.length) return;
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (e.shiftKey) {
+        if (document.activeElement === first || !lb.contains(document.activeElement)) {
+          e.preventDefault();
+          last.focus();
+        }
+      } else if (document.activeElement === last || !lb.contains(document.activeElement)) {
+        e.preventDefault();
+        first.focus();
+      }
     }
   });
 

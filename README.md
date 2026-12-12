@@ -9,6 +9,7 @@
 - `careTip` 保存简短养护建议；未查证前为 `null`，网页会显示“待补充/核实”。
 - 巴黎冬季估算仅依据 `minTemp`：≤ -5°C 标记为需防雨/遮蔽，否则建议入室；不估算露天淋雨耐受。缺少 `minTemp` 时待评估。
 - 运行 `node scripts/sync-plants-markdown.js` 可手动重新生成 Markdown。
+- 运行 `node scripts/generate-thumbs.js` 可增量生成/更新 `photos/thumbs/` 下的 WebP 缩略图。
 
 本仓库的 pre-commit hook 会自动生成并暂存更新后的 `plants.md`。新克隆仓库后启用 hook：
 

@@ -560,7 +560,7 @@
 - **分类**：Crassulaceae / Echeveria｜已确认｜★2
 - **环境**：0°C ~ 32°C｜冬季需入室｜冬季可少水｜春秋型｜全日照
 - **养护**：全日照（南/西窗保粉紫霜色，勿擦白粉），高颗粒透水土；0°C 前入室，冬季 3–4 周干透少水、忌叶心积水。
-- **实拍**：`photos/92.jpg` (2026-05)、`photos/92_2025-03.jpg` (2025-03)
+- **实拍**：`photos/92.jpg` (2025-03)
 
 ### #93 Kleinia petraea (syn. Senecio jacobsenii) 'Variegata' — 雅乐之华 / 垂盆千里光锦
 - **分类**：Asteraceae / Kleinia｜原生：肯尼亚、坦桑尼亚｜已确认｜★3
