@@ -3771,5 +3771,32 @@
       "https://inaturalist-open-data.s3.amazonaws.com/photos/26814881/large.jpeg",
       "https://static.inaturalist.org/photos/5521768/large.jpg"
     ]
+  },
+  {
+    "id": 143,
+    "name": "Mammillaria matudae",
+    "zh": "白蛇丸（马图达乳突球）",
+    "family": "Cactaceae",
+    "genus": "Mammillaria",
+    "nativeRange": "墨西哥中部",
+    "status": "Confirmed",
+    "rarity": 2,
+    "minTemp": 0,
+    "maxTemp": 38,
+    "winterWaterStop": true,
+    "rainHardy": false,
+    "season": "summer",
+    "light": "full-sun",
+    "careTip": "全日照或南窗强直射光（柱体长高后呈蛇形弯曲或半匍匐属白蛇丸自然习性，非病态），50%+ 高颗粒矿物土；0°C 前入室放 5–10°C 冷凉明亮处并彻底断水休眠，有助于春季顶端开出紫红色小花环。",
+    "myPhotos": [
+      {
+        "url": "photos/143.jpg",
+        "date": "2026-12"
+      }
+    ],
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/176686513/large.jpeg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/29542830/large.jpg"
+    ]
   }
 ]
