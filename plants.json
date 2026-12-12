@@ -3097,10 +3097,10 @@
     "minTemp": -15,
     "maxTemp": 35,
     "winterWaterStop": false,
-    "rainHardy": false,
+    "rainHardy": true,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照（至少 6 小时），30–40%+ 高颗粒岩石土；耐寒但极忌冬季冻雨湿涝（露养须防雨或排水极佳），冬季不需人工浇水。",
+    "careTip": "全日照（至少 6 小时），50%+ 高颗粒岩石排水土（忌盆土长期积涝）；极耐寒且巴黎阳台可全年露养耐雨，冬季露养不需人工浇水。",
     "myPhotos": [
       {
         "url": "photos/117.jpg",
