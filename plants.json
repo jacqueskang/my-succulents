@@ -1353,10 +1353,10 @@
     "minTemp": -8,
     "maxTemp": 38,
     "winterWaterStop": false,
-    "rainHardy": false,
+    "rainHardy": true,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照至明亮光（南/西窗防徒长，勿擦拭叶面粉霜），高颗粒排水土；较耐寒但盆栽忌冻雨积水，冬季 3–4 周干透少水、停肥。",
+    "careTip": "全日照至明亮光（勿擦拭叶面粉霜），高颗粒排水土；耐寒且巴黎阳台可全年露养耐雨（忌盆土积水），冬季露养不需额外浇水、停肥。",
     "myPhotos": [
       {
         "url": "photos/51.jpg",

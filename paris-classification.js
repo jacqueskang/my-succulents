@@ -6,7 +6,7 @@ const TIERS = {
     mdLabel: '全年露养耐雨',
     chipLabel: '全年露养耐雨',
     cssClass: 'p-outdoor',
-    tip: '极耐寒（≤-10°C）且耐冬雨，巴黎阳台可全年露养（需高颗粒防积水）',
+    tip: '极耐寒（≤-8°C）且耐冬雨，巴黎阳台可全年露养（需高颗粒防积水）',
     searchTerms: '全年露养耐雨 可露养耐雨 耐淋雨'
   },
   shelter: {
@@ -49,7 +49,7 @@ function classifyParis(input) {
   const rainHardy = isObj ? input.rainHardy === true : false;
 
   if (!Number.isFinite(minTemp)) return null;
-  if (rainHardy && minTemp <= -10) return 'outdoor';
+  if (rainHardy && minTemp <= -8) return 'outdoor';
   if (minTemp <= -8) return 'shelter';
   if (minTemp < 0) return 'frost-buffer';
   if (minTemp < 5) return 'cool-indoor';

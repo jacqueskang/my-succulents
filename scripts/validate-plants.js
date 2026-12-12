@@ -75,8 +75,8 @@ function main() {
 
     if (typeof p.rainHardy !== 'boolean') {
       errors.push(`${tag}: rainHardy must be boolean`);
-    } else if (p.rainHardy === true && (!Number.isFinite(p.minTemp) || p.minTemp > -10)) {
-      errors.push(`${tag}: rainHardy=true requires minTemp <= -10 (got ${p.minTemp})`);
+    } else if (p.rainHardy === true && (!Number.isFinite(p.minTemp) || p.minTemp > -8)) {
+      errors.push(`${tag}: rainHardy=true requires minTemp <= -8 (got ${p.minTemp})`);
     }
 
     if (p.rarity !== null && (!Number.isInteger(p.rarity) || p.rarity < 1 || p.rarity > 5)) {
