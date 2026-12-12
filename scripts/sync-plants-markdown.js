@@ -59,7 +59,9 @@ for (const plant of plants) {
   const taxonParts = [];
   const fg = [plant.family, plant.genus].filter(Boolean).join(' / ');
   taxonParts.push(fg || '科属待核实');
-  if (plant.nativeRange) taxonParts.push(`原生：${plant.nativeRange}`);
+  if (plant.nativeRange) {
+    taxonParts.push(plant.nativeRange.startsWith('园艺') ? `来源：${plant.nativeRange}` : `原生：${plant.nativeRange}`);
+  }
   taxonParts.push(statusLabels[plant.status] || plant.status);
   if (Number.isFinite(plant.rarity)) taxonParts.push(`★${plant.rarity}`);
   lines.push(`- **分类**：${taxonParts.join('｜')}`);

@@ -102,7 +102,10 @@
         "date": "2022-09"
       }
     ],
-    "images": []
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/31239617/large.jpg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/80413684/large.jpeg"
+    ]
   },
   {
     "id": 5,
@@ -205,7 +208,10 @@
         "date": "2022-09"
       }
     ],
-    "images": []
+    "images": [
+      "https://static.inaturalist.org/photos/106908149/large.jpg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/769987821/large.jpg"
+    ]
   },
   {
     "id": 9,
@@ -268,7 +274,7 @@
     "zh": "千代田之松",
     "family": "Crassulaceae",
     "genus": "Pachyphytum",
-    "nativeRange": null,
+    "nativeRange": "墨西哥（园艺栽培品种）",
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -2,
@@ -566,7 +572,7 @@
     "zh": "蒂亚",
     "family": "Crassulaceae",
     "genus": "Sedeveria",
-    "nativeRange": null,
+    "nativeRange": "园艺杂交种",
     "status": "Confirmed",
     "rarity": 2,
     "dead": true,
@@ -804,7 +810,7 @@
     "zh": "虹之玉",
     "family": "Crassulaceae",
     "genus": "Sedum",
-    "nativeRange": null,
+    "nativeRange": "园艺杂交种（亲本原产墨西哥）",
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": -2,
@@ -992,7 +998,7 @@
     "zh": "卧牛（小疣卧牛 / 恐龙掌）",
     "family": "Asphodelaceae",
     "genus": "Gasteria",
-    "nativeRange": null,
+    "nativeRange": "南非（园艺栽培品种）",
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 2,
@@ -1046,7 +1052,7 @@
     "zh": "春之梦 / 春之奇迹",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": null,
+    "nativeRange": "园艺杂交种",
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 0,
@@ -1073,7 +1079,7 @@
     "zh": "鲨鱼掌芦荟（流光）",
     "family": "Asphodelaceae",
     "genus": "Gasteraloe",
-    "nativeRange": null,
+    "nativeRange": "园艺杂交种",
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 0,
@@ -1100,7 +1106,7 @@
     "zh": "紫珍珠（纽伦堡珍珠）",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": null,
+    "nativeRange": "园艺杂交种",
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 0,
@@ -1154,7 +1160,7 @@
     "zh": "斧叶椒草",
     "family": "Piperaceae",
     "genus": "Peperomia",
-    "nativeRange": null,
+    "nativeRange": "秘鲁",
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 10,
@@ -1384,7 +1390,10 @@
         "date": "2022-09"
       }
     ],
-    "images": []
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/52325212/large.jpeg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/16001856/large.jpg"
+    ]
   },
   {
     "id": 53,
@@ -1392,7 +1401,7 @@
     "zh": "红宝石 / 粉红宝石",
     "family": "Crassulaceae",
     "genus": "Graptoveria",
-    "nativeRange": null,
+    "nativeRange": "园艺杂交种",
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -2,
@@ -1463,9 +1472,7 @@
         "date": "2022-09"
       }
     ],
-    "images": [
-      "photos/55.jpg"
-    ]
+    "images": []
   },
   {
     "id": 56,
@@ -1543,9 +1550,7 @@
         "date": "2022-09"
       }
     ],
-    "images": [
-      "photos/58.jpg"
-    ]
+    "images": []
   },
   {
     "id": 59,
@@ -1553,7 +1558,7 @@
     "zh": "蓝雾景天石莲",
     "family": "Crassulaceae",
     "genus": "Sedeveria",
-    "nativeRange": null,
+    "nativeRange": "园艺杂交种",
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": -2,
@@ -1569,9 +1574,7 @@
         "date": "2022-09"
       }
     ],
-    "images": [
-      "photos/59.jpg"
-    ]
+    "images": []
   },
   {
     "id": 60,
@@ -1579,7 +1582,7 @@
     "zh": "铁甲丸（苏珊娜×铁甲杂交）",
     "family": "Euphorbiaceae",
     "genus": "Euphorbia",
-    "nativeRange": null,
+    "nativeRange": "园艺杂交种",
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 5,
@@ -1649,9 +1652,7 @@
         "date": "2022-09"
       }
     ],
-    "images": [
-      "photos/62.jpg"
-    ]
+    "images": []
   },
   {
     "id": 63,
@@ -1659,7 +1660,7 @@
     "zh": "龙舌兰·龙趾（龙之龙舌兰）",
     "family": "Asparagaceae",
     "genus": "Agave",
-    "nativeRange": null,
+    "nativeRange": "园艺栽培品种",
     "status": "Confirmed",
     "rarity": 5,
     "minTemp": 0,
@@ -1713,7 +1714,7 @@
     "zh": "猴尾柱",
     "family": "Cactaceae",
     "genus": "Cleistocactus",
-    "nativeRange": null,
+    "nativeRange": "玻利维亚（圣克鲁斯省）",
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 2,
@@ -2382,7 +2383,7 @@
     "zh": "猪鼻拟石莲（喇叭粉红）",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": null,
+    "nativeRange": "园艺栽培品种",
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 2,
@@ -2433,7 +2434,7 @@
     "zh": "立方冻 / 立体霜",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": null,
+    "nativeRange": "园艺栽培品种",
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 0,
@@ -2484,7 +2485,7 @@
     "zh": "美杜莎法师（粉美杜莎）",
     "family": "Crassulaceae",
     "genus": "Aeonium",
-    "nativeRange": null,
+    "nativeRange": "园艺栽培品种",
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 2,
@@ -2511,7 +2512,7 @@
     "zh": "黑毒法师锦 / 巫毒法师锦",
     "family": "Crassulaceae",
     "genus": "Aeonium",
-    "nativeRange": null,
+    "nativeRange": "园艺栽培品种",
     "status": "Confirmed",
     "rarity": 5,
     "minTemp": 2,
@@ -2565,7 +2566,7 @@
     "zh": "落日之雁锦（黄金花月锦）",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": null,
+    "nativeRange": "南非、莫桑比克（园艺栽培品种）",
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 2,
@@ -2616,7 +2617,7 @@
     "zh": "白牡丹锦",
     "family": "Crassulaceae",
     "genus": "Graptoveria",
-    "nativeRange": null,
+    "nativeRange": "园艺杂交种",
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 2,
@@ -2670,7 +2671,7 @@
     "zh": "灿烂法师（日光法师锦）",
     "family": "Crassulaceae",
     "genus": "Aeonium",
-    "nativeRange": null,
+    "nativeRange": "园艺栽培品种",
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 2,
@@ -2724,7 +2725,7 @@
     "zh": "粉红喇叭（喇叭粉红）",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": null,
+    "nativeRange": "园艺栽培品种",
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 2,
@@ -2748,7 +2749,7 @@
     "zh": "武士虎尾兰（小武士）",
     "family": "Asparagaceae",
     "genus": "Dracaena",
-    "nativeRange": null,
+    "nativeRange": "东非、阿拉伯半岛（园艺栽培品种）",
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 10,
@@ -2856,7 +2857,7 @@
     "zh": "绿茶法师",
     "family": "Crassulaceae",
     "genus": "Aeonium",
-    "nativeRange": null,
+    "nativeRange": "园艺栽培品种",
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 2,
@@ -2907,7 +2908,7 @@
     "zh": "钱串 / 串钱景天",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": null,
+    "nativeRange": "南非",
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 0,
@@ -3015,7 +3016,7 @@
     "zh": "Paseo 景天杂交种",
     "family": "Crassulaceae",
     "genus": "Graptosedum",
-    "nativeRange": null,
+    "nativeRange": "园艺杂交种",
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": -2,
@@ -3079,7 +3080,10 @@
         "date": "2025-03"
       }
     ],
-    "images": []
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/52507602/large.jpg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/446501206/large.jpg"
+    ]
   },
   {
     "id": 117,
@@ -3114,7 +3118,7 @@
     "zh": "Albocarinata 厚叶莲",
     "family": "Crassulaceae",
     "genus": "Pachyveria",
-    "nativeRange": null,
+    "nativeRange": "园艺杂交种",
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": -2,
@@ -3217,7 +3221,7 @@
     "zh": "Benjamin 青锁龙",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": null,
+    "nativeRange": "园艺栽培品种",
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 0,
@@ -3268,7 +3272,7 @@
     "zh": "Arje 拟石莲杂交种",
     "family": "Crassulaceae",
     "genus": "Graptoveria",
-    "nativeRange": null,
+    "nativeRange": "园艺杂交种",
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": -2,
@@ -3372,7 +3376,7 @@
     "zh": "斑锦斯瓦济青锁龙",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": null,
+    "nativeRange": "南非、斯威士兰、津巴布韦（园艺栽培品种）",
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 2,
@@ -3531,7 +3535,7 @@
     "zh": "雨滴拟石莲（待确认）",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": null,
+    "nativeRange": "园艺栽培品种",
     "status": "Guessed",
     "rarity": 3,
     "minTemp": 0,
@@ -3555,7 +3559,7 @@
     "zh": "玉宝石 / 小宝石（厚叶石莲）",
     "family": "Crassulaceae",
     "genus": "Pachyveria",
-    "nativeRange": null,
+    "nativeRange": "园艺杂交种",
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -2,
@@ -3606,7 +3610,7 @@
     "zh": "蓝鸟拟石莲",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": null,
+    "nativeRange": "园艺栽培品种",
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -2,
@@ -3792,7 +3796,7 @@
     "zh": "马迪巴拟石莲",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": null,
+    "nativeRange": "园艺栽培品种",
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": -2,

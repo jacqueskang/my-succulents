@@ -8,5 +8,6 @@ if ! git diff --quiet -- plants.json; then
   exit 1
 fi
 
+node scripts/validate-plants.js
 node scripts/sync-plants-markdown.js
 git add -- plants.md

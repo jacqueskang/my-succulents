@@ -735,6 +735,9 @@ function render() {
     const genBtn = p.genus
       ? `<button type="button" class="taxon-btn${state.genus === p.genus ? ' active' : ''}" data-filter-genus="${escapeHtml(p.genus)}" title="按该属筛选">${escapeHtml(genZh + p.genus)}</button>`
       : '<span class="origin-text">属待核实</span>';
+    const originText = p.nativeRange && p.nativeRange.startsWith('园艺')
+      ? `来源：${escapeHtml(p.nativeRange)}`
+      : `原生：${escapeHtml(p.nativeRange || '待核实')}`;
 
     return `
       <article class="card${p.dead ? ' dead' : ''}" id="plant-${p.id}">
@@ -757,7 +760,7 @@ function render() {
           <span class="meta-sep" aria-hidden="true">·</span>
           ${genBtn}
           <span class="meta-sep" aria-hidden="true">·</span>
-          <span class="origin-text">原生：${escapeHtml(p.nativeRange || '待核实')}</span>
+          <span class="origin-text">${originText}</span>
         </div>
         <div class="photos ${cls}">${imgsHtml}</div>
         ${renderSpecs(p)}

@@ -1,0 +1,19 @@
+{
+  "name": "Les Succulentes de Jacques · 多肉植物图鉴",
+  "short_name": "多肉图鉴",
+  "description": "巴黎南向阳台多肉植物图鉴：科属检索、巴黎越冬分类、耐温与冬季浇水养护指南。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "zh-CN",
+  "background_color": "#f6f7f4",
+  "theme_color": "#2e7d52",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
