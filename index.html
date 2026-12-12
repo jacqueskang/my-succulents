@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,434 +8,119 @@
 </head>
 <body>
   <div class="container">
-    <header>
-      <div class="header-top">
-        <div class="right-controls">
-          <input id="searchInput" type="search" placeholder="搜索编号、学名、中文名、科属、分布区、养护或实拍日期..." />
-          <select id="familySelect" class="sort-select" aria-label="按科筛选">
-            <option value="">全部科</option>
-          </select>
-          <select id="genusSelect" class="sort-select" aria-label="按属筛选">
-            <option value="">全部属</option>
-          </select>
-          <select id="sortSelect" class="sort-select">
-            <option value="id">按编号排序 (#)</option>
-            <option value="rarity-desc">按稀有度（最稀有在前）</option>
-            <option value="rarity-asc">按稀有度（最常见在前）</option>
-            <option value="temp-desc">按最低耐温（最不耐寒在前）</option>
-            <option value="temp-asc">按最低耐温（最耐寒在前）</option>
-          </select>
-        </div>
-      </div>
-      <div class="controls">
-        <div class="filters" id="filterBar">
-          <button class="pill active" data-filter="all">All (<span id="cAll">0</span>)</button>
-          <button class="pill" data-filter="Confirmed">Confirmed (<span id="cConfirmed">0</span>)</button>
-          <button class="pill" data-filter="Guessed">Guessed (<span id="cGuessed">0</span>)</button>
-          <button class="pill" data-filter="Unknown">Unknown (<span id="cUnknown">0</span>)</button>
-          <button class="pill" data-filter="rare">高稀有 ★4–5 (<span id="cRare">0</span>)</button>
-          <button class="pill" data-filter="hardy">耐严寒 ≤-8°C (<span id="cHardy">0</span>)</button>
-          <button class="pill" data-filter="rain-hardy">可露养耐雨 (<span id="cRainHardy">0</span>)</button>
-          <button class="pill" data-filter="paris-shelter">需防雨/遮蔽 (<span id="cShelter">0</span>)</button>
-          <button class="pill" data-filter="paris-indoor">冬季需入室 (<span id="cIndoor">0</span>)</button>
-          <button class="pill" data-filter="winter-stop">冬季彻底断水 (<span id="cWinterStop">0</span>)</button>
-          <button class="pill" data-filter="winter-keep">冬季可少水 (<span id="cWinterKeep">0</span>)</button>
-          <button class="pill" data-filter="winter-type">冬型种 (<span id="cWinterType">0</span>)</button>
-          <button class="pill" data-filter="summer-type">夏型种 (<span id="cSummerType">0</span>)</button>
-          <button class="pill" data-filter="spring-autumn-type">春秋型 (<span id="cSpringAutumnType">0</span>)</button>
-          <button class="pill" data-filter="full-sun">全日照 (<span id="cFullSun">0</span>)</button>
-          <button class="pill" data-filter="bright-direct">柔和直射 (<span id="cBrightDirect">0</span>)</button>
-          <button class="pill" data-filter="bright-indirect">散射光 (<span id="cBrightIndirect">0</span>)</button>
-          <button class="pill" data-filter="alive">在养 (<span id="cAlive">0</span>)</button>
-          <button class="pill" data-filter="dead">已故 (<span id="cDead">0</span>)</button>
-        </div>
-      </div>
+    <header class="site-header">
+      <h1>Les Succulentes de Jacques</h1>
+      <p class="subtitle" id="siteSummary">正在加载植物数据...</p>
     </header>
+
+    <section class="toolbar" id="toolbar" aria-label="搜索与筛选">
+      <div class="toolbar-main">
+        <input id="searchInput" type="search" placeholder="搜索编号、学名、中文名、科属、分布区、养护或实拍日期（支持空格多词）..." aria-label="搜索植物" />
+        <select id="familySelect" class="sort-select" aria-label="按科筛选">
+          <option value="">全部科</option>
+        </select>
+        <select id="genusSelect" class="sort-select" aria-label="按属筛选">
+          <option value="">全部属</option>
+        </select>
+        <select id="sortSelect" class="sort-select" aria-label="排序方式">
+          <option value="id">按编号排序 (#)</option>
+          <option value="rarity-desc">按稀有度（最稀有在前）</option>
+          <option value="rarity-asc">按稀有度（最常见在前）</option>
+          <option value="temp-desc">按最低耐温（最不耐寒在前）</option>
+          <option value="temp-asc">按最低耐温（最耐寒在前）</option>
+        </select>
+        <button type="button" id="filterToggleBtn" class="filter-toggle-btn" aria-expanded="false" aria-controls="filterPanel">
+          <span>筛选</span>
+          <span id="activeFilterCount" class="filter-badge" hidden>0</span>
+          <span class="chevron" aria-hidden="true">▾</span>
+        </button>
+      </div>
+
+      <div class="toolbar-status">
+        <div class="life-switch" role="group" aria-label="在养状态">
+          <button type="button" class="life-btn active" data-life="alive" aria-pressed="true">在养 (<span id="cLifeAlive">0</span>)</button>
+          <button type="button" class="life-btn" data-life="all" aria-pressed="false">全部 (<span id="cLifeAll">0</span>)</button>
+          <button type="button" class="life-btn" data-life="dead" aria-pressed="false">已故 (<span id="cLifeDead">0</span>)</button>
+        </div>
+        <span id="resultCount" class="result-count" aria-live="polite">显示 0 / 0 株</span>
+        <div id="activeChips" class="active-chips" hidden></div>
+        <button type="button" id="resetFiltersBtn" class="reset-btn" hidden>重置筛选</button>
+      </div>
+
+      <div id="filterPanel" class="filter-panel" hidden>
+        <div class="filter-group">
+          <span class="filter-group-label">巴黎越冬</span>
+          <div class="filter-pills">
+            <button type="button" class="pill" data-group="paris" data-value="rain-hardy" aria-pressed="false">🌧 可露养耐雨 (<span class="pill-count">0</span>)</button>
+            <button type="button" class="pill" data-group="paris" data-value="paris-shelter" aria-pressed="false">☂ 需防雨/遮蔽 (<span class="pill-count">0</span>)</button>
+            <button type="button" class="pill" data-group="paris" data-value="paris-indoor" aria-pressed="false">🏠 冬季需入室 (<span class="pill-count">0</span>)</button>
+          </div>
+        </div>
+        <div class="filter-group">
+          <span class="filter-group-label">冬季浇水</span>
+          <div class="filter-pills">
+            <button type="button" class="pill" data-group="water" data-value="stop" aria-pressed="false">冬季彻底断水 (<span class="pill-count">0</span>)</button>
+            <button type="button" class="pill" data-group="water" data-value="keep" aria-pressed="false">冬季可少水 (<span class="pill-count">0</span>)</button>
+          </div>
+        </div>
+        <div class="filter-group">
+          <span class="filter-group-label">生长季</span>
+          <div class="filter-pills">
+            <button type="button" class="pill" data-group="season" data-value="winter" aria-pressed="false">冬型种 (<span class="pill-count">0</span>)</button>
+            <button type="button" class="pill" data-group="season" data-value="summer" aria-pressed="false">夏型种 (<span class="pill-count">0</span>)</button>
+            <button type="button" class="pill" data-group="season" data-value="spring-autumn" aria-pressed="false">春秋型 (<span class="pill-count">0</span>)</button>
+          </div>
+        </div>
+        <div class="filter-group">
+          <span class="filter-group-label">光照需求</span>
+          <div class="filter-pills">
+            <button type="button" class="pill" data-group="light" data-value="full-sun" aria-pressed="false">☀ 全日照 (<span class="pill-count">0</span>)</button>
+            <button type="button" class="pill" data-group="light" data-value="bright-direct" aria-pressed="false">🌤 柔和直射 (<span class="pill-count">0</span>)</button>
+            <button type="button" class="pill" data-group="light" data-value="bright-indirect" aria-pressed="false">⛅ 散射光 (<span class="pill-count">0</span>)</button>
+          </div>
+        </div>
+        <div class="filter-group">
+          <span class="filter-group-label">鉴定状态</span>
+          <div class="filter-pills">
+            <button type="button" class="pill" data-group="status" data-value="Confirmed" aria-pressed="false">Confirmed (<span class="pill-count">0</span>)</button>
+            <button type="button" class="pill" data-group="status" data-value="Guessed" aria-pressed="false">Guessed (<span class="pill-count">0</span>)</button>
+            <button type="button" class="pill" data-group="status" data-value="Unknown" aria-pressed="false">Unknown (<span class="pill-count">0</span>)</button>
+          </div>
+        </div>
+        <div class="filter-group">
+          <span class="filter-group-label">其他特征</span>
+          <div class="filter-pills">
+            <button type="button" class="pill" data-group="flags" data-value="rare" aria-pressed="false">高稀有 ★4–5 (<span class="pill-count">0</span>)</button>
+            <button type="button" class="pill" data-group="flags" data-value="hardy" aria-pressed="false">耐严寒 ≤-8°C (<span class="pill-count">0</span>)</button>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <main id="content"><div class="empty">正在加载植物数据...</div></main>
   </div>
 
-  <div id="lightbox" class="lightbox" onclick="closeLb()">
-    <div class="lb-inner" onclick="event.stopPropagation()">
-      <img id="lbImg" src="" alt="" />
+  <button type="button" id="backToTop" class="back-to-top" aria-label="回到顶部" title="回到顶部" hidden>↑</button>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" aria-hidden="true">
+    <div class="lb-inner">
+      <button type="button" id="lbCloseBtn" class="lb-close-top" aria-label="关闭大图">✕</button>
+      <div class="lb-stage">
+        <button type="button" id="lbPrev" class="lb-nav lb-prev" aria-label="上一张" hidden>‹</button>
+        <img id="lbImg" src="" alt="" />
+        <button type="button" id="lbNext" class="lb-nav lb-next" aria-label="下一张" hidden>›</button>
+      </div>
       <div class="lb-bar">
+        <span id="lbCounter" class="lb-counter" hidden>1 / 1</span>
         <span id="lbTitle"></span>
-        <a id="lbLink" href="#" target="_blank" rel="noopener">Open original</a>
-        <button onclick="closeLb()">Close (Esc)</button>
+        <a id="lbLink" href="#" target="_blank" rel="noopener">查看原图</a>
+        <button type="button" id="lbCloseBarBtn">关闭 (Esc)</button>
       </div>
     </div>
   </div>
 
   <script src="paris-classification.js"></script>
-  <script>
-    let PLANTS = [];
-
-
-    let activeFilter = 'all';
-    let searchQuery = '';
-    let sortMode = 'id';
-    let familyFilter = '';
-    let genusFilter = '';
-
-    const FAMILY_ZH = {
-      Crassulaceae: '景天科',
-      Asphodelaceae: '阿福花科',
-      Asparagaceae: '天门冬科',
-      Asteraceae: '菊科',
-      Euphorbiaceae: '大戟科',
-      Aizoaceae: '番杏科',
-      Cactaceae: '仙人掌科',
-      Piperaceae: '胡椒科',
-      Didiereaceae: '刺戟木科',
-      Anacampserotaceae: '回欢草科'
-    };
-
-    const GENUS_ZH = {
-      Crassula: '青锁龙属',
-      Echeveria: '拟石莲花属',
-      Sedum: '景天属',
-      Aeonium: '莲花掌属',
-      Agave: '龙舌兰属',
-      Cotyledon: '银波锦属',
-      Haworthia: '十二卷属',
-      Euphorbia: '大戟属',
-      Haworthiopsis: '条纹十二卷属',
-      Curio: '千里光/仙人笔属',
-      Graptoveria: '风车石莲属',
-      Pachyphytum: '厚叶草属',
-      Sedeveria: '景天石莲属',
-      Aloe: '芦荟属',
-      Kalanchoe: '伽蓝菜属',
-      Portulacaria: '马齿苋树属',
-      Petrosedum: '岩景天属',
-      Peperomia: '草胡椒属',
-      Kleinia: '仙人笔属'
-    };
-
-    function populateTaxonFilters() {
-      const famSelect = document.getElementById('familySelect');
-      const genSelect = document.getElementById('genusSelect');
-
-      const famCounts = new Map();
-      PLANTS.forEach(p => {
-        if (p.family) famCounts.set(p.family, (famCounts.get(p.family) || 0) + 1);
-      });
-      const famOptions = [...famCounts.entries()]
-        .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
-        .map(([fam, cnt]) => {
-          const zh = FAMILY_ZH[fam] ? `${FAMILY_ZH[fam]} ` : '';
-          return `<option value="${escapeHtml(fam)}">${zh}${escapeHtml(fam)} (${cnt})</option>`;
-        });
-      famSelect.innerHTML = `<option value="">全部科 (${famCounts.size})</option>` + famOptions.join('');
-      famSelect.value = familyFilter;
-
-      const genCounts = new Map();
-      PLANTS.forEach(p => {
-        if (p.genus && (!familyFilter || p.family === familyFilter)) {
-          genCounts.set(p.genus, (genCounts.get(p.genus) || 0) + 1);
-        }
-      });
-      if (genusFilter && !genCounts.has(genusFilter)) {
-        genusFilter = '';
-      }
-      const genOptions = [...genCounts.entries()]
-        .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
-        .map(([gen, cnt]) => {
-          const zh = GENUS_ZH[gen] ? `${GENUS_ZH[gen]} ` : '';
-          return `<option value="${escapeHtml(gen)}">${zh}${escapeHtml(gen)} (${cnt})</option>`;
-        });
-      genSelect.innerHTML = `<option value="">全部属 (${genCounts.size})</option>` + genOptions.join('');
-      genSelect.value = genusFilter;
-    }
-
-    function tempBadge(min, max) {
-      const hasMin = Number.isFinite(min);
-      const hasMax = Number.isFinite(max);
-      if (!hasMin && !hasMax) return '<span class="badge t-mild" title="尚无可靠耐温数据">耐温数据待核实</span>';
-      const cls = hasMin ? min <= -5 ? 't-hardy' : min <= -2 ? 't-cool' : min <= 3 ? 't-mild' : 't-warm' : 't-mild';
-      const format = temp => `${temp > 0 ? '+' : ''}${temp}°C`;
-      const fmin = hasMin ? format(min) : '待核实';
-      const fmax = hasMax ? format(max) : '待核实';
-      return `<span class="badge ${cls}" title="最低耐温 ${fmin} / 最高耐温 ${fmax}">最低 ${fmin} · 最高 ${fmax}</span>`;
-    }
-
-    function winterWaterBadge(value) {
-      const state = value === true ? 'yes' : value === false ? 'no' : 'unknown';
-      const labels = { yes: '是', no: '否', unknown: '未核实' };
-      const descriptions = {
-        yes: '冬季休眠期间需要彻底停止浇水',
-        no: '不要求彻底断水；仍需按植物状态和土壤干湿调整',
-        unknown: '尚无可靠依据确认冬季是否需要彻底断水'
-      };
-      return `<span class="badge winter-water ${state}" title="${descriptions[state]}">冬季彻底断水：${labels[state]}</span>`;
-    }
-
-    function rarityBadge(r) {
-      if (!Number.isFinite(r) || r < 1 || r > 5) {
-        return '<span class="badge r-unknown" title="稀有度待定">★?</span>';
-      }
-      const labels = {
-        1: '常见',
-        2: '较常见',
-        3: '中等',
-        4: '较稀有',
-        5: '极稀有'
-      };
-      const label = labels[r] || '';
-      return `<span class="badge r-${r}" title="稀有度 ${r}/5（${label}）">★${r}</span>`;
-    }
-
-    function parisFor(plant) {
-      return classifyParis(plant.minTemp);
-    }
-
-    function parisBadge(plant) {
-      if (plant.rainHardy === true) {
-        return '<span class="badge p-outdoor" title="极耐寒且耐冬雨，巴黎阳台可全年露养（需高颗粒排水）">🌧 可露养耐雨</span>';
-      }
-      const paris = parisFor(plant);
-      if (paris === 'shelter') return '<span class="badge p-shelter" title="估算：最低耐温 ≤ -5°C；阳台过冬需防雨/遮蔽">☂ 需防雨/遮蔽</span>';
-      if (paris === 'indoor') return '<span class="badge p-indoor" title="估算：最低耐温高于 -5°C，建议冬季入室">🏠 冬季需入室</span>';
-      return '<span class="badge t-mild" title="缺少最低耐温数据，无法估算">待评估</span>';
-    }
-
-    function seasonBadge(season) {
-      const labels = { winter: '冬型种', summer: '夏型种', 'spring-autumn': '春秋型' };
-      const tips = {
-        winter: '冬型种：秋冬春生长、盛夏休眠控水',
-        summer: '夏型种：春夏生长、冬季休眠控水',
-        'spring-autumn': '春秋型：春秋生长、冬夏极端温度减水'
-      };
-      if (!labels[season]) return '';
-      return `<span class="badge season ${season}" title="${tips[season]}">${labels[season]}</span>`;
-    }
-
-    function lightBadge(light) {
-      const labels = {
-        'full-sun': '☀ 全日照',
-        'bright-direct': '🌤 柔和直射',
-        'bright-indirect': '⛅ 散射光'
-      };
-      const tips = {
-        'full-sun': '全日照：需充足直射光（每日 5–6+ 小时）',
-        'bright-direct': '柔和直射：明亮光带柔和日照，盛夏避正午暴晒',
-        'bright-indirect': '散射光：明亮散射光/东窗，忌强光直晒'
-      };
-      if (!labels[light]) return '';
-      return `<span class="badge light ${light}" title="${tips[light]}">${labels[light]}</span>`;
-    }
-
-    function openLb(url, title) {
-      const img = document.getElementById('lbImg');
-      img.src = url;
-      img.alt = title;
-      document.getElementById('lbTitle').textContent = title;
-      document.getElementById('lbLink').href = url;
-      document.getElementById('lightbox').classList.add('open');
-      document.body.style.overflow = 'hidden';
-    }
-    function closeLb() {
-      document.getElementById('lightbox').classList.remove('open');
-      document.body.style.overflow = '';
-    }
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
-
-    function escapeHtml(s) {
-      return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    }
-
-    function render() {
-      const q = searchQuery.trim().toLowerCase();
-      let filtered = PLANTS.filter(p => {
-        if (activeFilter === 'hardy' && !(Number.isFinite(p.minTemp) && p.minTemp <= -8)) return false;
-        if (activeFilter === 'rain-hardy' && p.rainHardy !== true) return false;
-        if (activeFilter === 'paris-shelter' && (p.rainHardy === true || parisFor(p) !== 'shelter')) return false;
-        if (activeFilter === 'paris-indoor' && parisFor(p) !== 'indoor') return false;
-        if (activeFilter === 'winter-stop' && p.winterWaterStop !== true) return false;
-        if (activeFilter === 'winter-keep' && p.winterWaterStop !== false) return false;
-        if (activeFilter === 'winter-type' && p.season !== 'winter') return false;
-        if (activeFilter === 'summer-type' && p.season !== 'summer') return false;
-        if (activeFilter === 'spring-autumn-type' && p.season !== 'spring-autumn') return false;
-        if (activeFilter === 'full-sun' && p.light !== 'full-sun') return false;
-        if (activeFilter === 'bright-direct' && p.light !== 'bright-direct') return false;
-        if (activeFilter === 'bright-indirect' && p.light !== 'bright-indirect') return false;
-        if (activeFilter === 'alive' && p.dead) return false;
-        if (activeFilter === 'dead' && !p.dead) return false;
-        if (activeFilter === 'rare' && !(Number.isFinite(p.rarity) && p.rarity >= 4)) return false;
-        if (['Confirmed','Guessed','Unknown'].includes(activeFilter) && p.status !== activeFilter) return false;
-        if (familyFilter && p.family !== familyFilter) return false;
-        if (genusFilter && p.genus !== genusFilter) return false;
-        if (q) {
-          const dates = (p.myPhotos || []).map(x => x.date).join(' ');
-          const deadTxt = p.dead ? '已故 已死 死了 dead rip' : '';
-          const waterTxt = p.winterWaterStop === true ? '冬季彻底断水 断水' : p.winterWaterStop === false ? '冬季可少水 不要求断水' : '';
-          const rainTxt = p.rainHardy ? '可露养耐雨 耐淋雨' : '需防雨';
-          const seasonTxt = p.season === 'winter' ? '冬型种' : p.season === 'summer' ? '夏型种' : p.season === 'spring-autumn' ? '春秋型' : '';
-          const lightTxt = p.light === 'full-sun' ? '全日照' : p.light === 'bright-direct' ? '柔和直射' : p.light === 'bright-indirect' ? '散射光' : '';
-          const rarityTxt = Number.isFinite(p.rarity) ? `稀有度 ★${p.rarity}` : '';
-          const famZh = p.family && FAMILY_ZH[p.family] ? FAMILY_ZH[p.family] : '';
-          const genZh = p.genus && GENUS_ZH[p.genus] ? GENUS_ZH[p.genus] : '';
-          const hay = `#${p.id} ${p.name} ${p.zh || ''} ${p.family || ''} ${famZh} ${p.genus || ''} ${genZh} ${p.nativeRange || ''} ${p.careTip || ''} ${p.status} ${dates} ${deadTxt} ${waterTxt} ${rainTxt} ${seasonTxt} ${lightTxt} ${rarityTxt} ${p.minTemp}°c ${p.maxTemp}°c`.toLowerCase();
-          if (!hay.includes(q)) return false;
-        }
-        return true;
-      });
-
-      if (sortMode === 'temp-desc') {
-        filtered = [...filtered].sort((a, b) => (b.minTemp ?? 0) - (a.minTemp ?? 0) || a.id - b.id);
-      } else if (sortMode === 'temp-asc') {
-        filtered = [...filtered].sort((a, b) => (a.minTemp ?? 0) - (b.minTemp ?? 0) || a.id - b.id);
-      } else if (sortMode === 'rarity-desc') {
-        filtered = [...filtered].sort((a, b) => (b.rarity ?? -1) - (a.rarity ?? -1) || a.id - b.id);
-      } else if (sortMode === 'rarity-asc') {
-        filtered = [...filtered].sort((a, b) => (a.rarity ?? 99) - (b.rarity ?? 99) || a.id - b.id);
-      }
-
-      const root = document.getElementById('content');
-      if (!filtered.length) {
-        root.innerHTML = '<div class="empty">No matching plants.</div>';
-        return;
-      }
-
-      function getAllPhotos(p) {
-        const list = [];
-        const mineUrls = new Set();
-        (p.myPhotos || []).forEach(mp => {
-          mineUrls.add(mp.url);
-          list.push({ url: mp.url, date: mp.date || '', mine: true });
-        });
-        (p.images || []).forEach(u => {
-          if (!mineUrls.has(u)) list.push({ url: u, date: '', mine: false });
-        });
-        return list;
-      }
-
-      root.innerHTML = '<div class="grid">' + filtered.map(p => {
-          const photos = getAllPhotos(p);
-          const cls = photos.length >= 4 ? 'quad' : photos.length === 3 ? 'multi' : photos.length === 2 ? 'duo' : 'single';
-          const imgsHtml = photos.map(ph => {
-            const tagText = ph.date ? `实拍 ${ph.date}` : '实拍';
-            const lbLabel = ph.mine ? (ph.date ? ` (实拍 ${ph.date}${p.dead ? ' · 已故' : ''})` : ` (实拍${p.dead ? ' · 已故' : ''})`) : ' (参考图)';
-            const boxCls = ph.mine ? (p.dead ? 'mine dead' : 'mine') : '';
-            const lbTitle = `#${p.id} ${p.zh || ''} · ${p.name}${lbLabel}`;
-            return `
-              <div class="photo-box ${boxCls}" data-lb-url="${escapeHtml(ph.url)}" data-lb-title="${escapeHtml(lbTitle)}">
-                <img src="${escapeHtml(ph.url)}" alt="${escapeHtml(p.name)}" loading="lazy" />
-                ${ph.mine ? `<span class="my-tag">${tagText}</span>` : ''}
-              </div>
-            `;
-          }).join('');
-          return `
-            <article class="card${p.dead ? ' dead' : ''}">
-              <div class="card-head">
-                <div class="card-title-wrap">
-                  <span class="plant-id">#${p.id}</span>
-                  <div>
-                    <div class="plant-name">${escapeHtml(p.name)}</div>
-                    <div class="plant-zh">${escapeHtml(p.zh || '')}</div>
-                    <div class="taxon-info">科：${escapeHtml(p.family || '待核实')} · 属：${escapeHtml(p.genus || '待核实')}</div>
-                    <div class="taxon-info">原生分布区：${escapeHtml(p.nativeRange || '待核实')}</div>
-                  </div>
-                </div>
-                <div class="badges">
-                  ${p.dead ? '<span class="badge dead">已故</span>' : ''}
-                  ${rarityBadge(p.rarity)}
-                  ${parisBadge(p)}
-                  ${seasonBadge(p.season)}
-                  ${lightBadge(p.light)}
-                  ${tempBadge(p.minTemp, p.maxTemp)}
-                  ${winterWaterBadge(p.winterWaterStop)}
-                  <span class="badge ${p.status}">${p.status}</span>
-                </div>
-              </div>
-              <div class="photos ${cls}">${imgsHtml}</div>
-              <p class="care-tip"><strong>养护建议：</strong>${escapeHtml(p.careTip || '待补充/核实')}</p>
-            </article>
-          `;
-        }).join('') + '</div>';
-    }
-
-    function updateCounts() {
-      const count = selector => PLANTS.filter(selector).length;
-      const counts = {
-        cAll: PLANTS.length,
-        cConfirmed: count(p => p.status === 'Confirmed'),
-        cGuessed: count(p => p.status === 'Guessed'),
-        cUnknown: count(p => p.status === 'Unknown'),
-        cRare: count(p => Number.isFinite(p.rarity) && p.rarity >= 4),
-        cHardy: count(p => Number.isFinite(p.minTemp) && p.minTemp <= -8),
-        cRainHardy: count(p => p.rainHardy === true),
-        cShelter: count(p => p.rainHardy !== true && parisFor(p) === 'shelter'),
-        cIndoor: count(p => parisFor(p) === 'indoor'),
-        cWinterStop: count(p => p.winterWaterStop === true),
-        cWinterKeep: count(p => p.winterWaterStop === false),
-        cWinterType: count(p => p.season === 'winter'),
-        cSummerType: count(p => p.season === 'summer'),
-        cSpringAutumnType: count(p => p.season === 'spring-autumn'),
-        cFullSun: count(p => p.light === 'full-sun'),
-        cBrightDirect: count(p => p.light === 'bright-direct'),
-        cBrightIndirect: count(p => p.light === 'bright-indirect'),
-        cAlive: count(p => !p.dead),
-        cDead: count(p => p.dead)
-      };
-      Object.entries(counts).forEach(([id, value]) => {
-        document.getElementById(id).textContent = value;
-      });
-    }
-
-    async function loadPlants() {
-      try {
-        const response = await fetch('plants.json');
-        if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        const data = await response.json();
-        if (!Array.isArray(data)) throw new Error('plants.json must contain an array');
-        PLANTS = data;
-        updateCounts();
-        populateTaxonFilters();
-        render();
-      } catch (error) {
-        console.error('Unable to load plants.json:', error);
-        document.getElementById('content').innerHTML =
-          '<div class="empty">无法加载 plants.json。请通过本地服务器或网站地址打开页面，并确认数据文件可访问。</div>';
-      }
-    }
-
-    document.getElementById('filterBar').addEventListener('click', e => {
-      const btn = e.target.closest('button[data-filter]');
-      if (!btn) return;
-      activeFilter = btn.dataset.filter;
-      document.querySelectorAll('#filterBar button').forEach(b => b.classList.toggle('active', b === btn));
-      render();
-    });
-
-    document.getElementById('searchInput').addEventListener('input', e => {
-      searchQuery = e.target.value;
-      render();
-    });
-
-    document.getElementById('familySelect').addEventListener('change', e => {
-      familyFilter = e.target.value;
-      populateTaxonFilters();
-      render();
-    });
-
-    document.getElementById('genusSelect').addEventListener('change', e => {
-      genusFilter = e.target.value;
-      render();
-    });
-
-    document.getElementById('sortSelect').addEventListener('change', e => {
-      sortMode = e.target.value;
-      render();
-    });
-
-    document.getElementById('content').addEventListener('click', e => {
-      const box = e.target.closest('.photo-box[data-lb-url]');
-      if (!box) return;
-      openLb(box.dataset.lbUrl, box.dataset.lbTitle || '');
-    });
-
-    loadPlants();
-  </script>
+  <script src="app.js"></script>
 </body>
 </html>
