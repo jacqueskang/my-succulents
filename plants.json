@@ -69,15 +69,6 @@
     "season": "spring-autumn",
     "light": "full-sun",
     "careTip": "全日照至明亮半阴（每日约6小时光照保持紧凑并出粉红叶缘），夏季避正午暴晒；用疏松颗粒土，生长期干透浇透，冬季半休眠大幅减水、停肥防烂根。",
-    "temperatureSources": {
-      "minTemp": [
-        {
-          "title": "NC State Extension - Crassula perforata",
-          "url": "https://plants.ces.ncsu.edu/plants/crassula-perforata/",
-          "claim": "Not frost-tolerant; bring indoors before temperatures drop to 32°F (0°C)."
-        }
-      ]
-    },
     "myPhotos": [
       {
         "url": "photos/3.jpg",
@@ -2760,7 +2751,7 @@
     "name": "Sansevieria ehrenbergii 'Samurai' (syn. Dracaena hanningtonii)",
     "zh": "武士虎尾兰（小武士）",
     "family": "Asparagaceae",
-    "genus": "Sansevieria",
+    "genus": "Dracaena",
     "nativeRange": null,
     "status": "Confirmed",
     "rarity": 3,

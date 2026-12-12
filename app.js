@@ -35,7 +35,33 @@ const GENUS_ZH = {
   Portulacaria: '马齿苋树属',
   Petrosedum: '岩景天属',
   Peperomia: '草胡椒属',
-  Kleinia: '仙人笔属'
+  Kleinia: '仙人笔属',
+  Anacampseros: '回欢草属',
+  Aristaloe: '绫锦芦荟属',
+  Astrophytum: '星球属',
+  Cleistocactus: '管花柱属',
+  Conophytum: '肉锥花属',
+  Delosperma: '露子花属',
+  Dracaena: '龙血树/虎尾兰属',
+  Espostoa: '老乐柱属',
+  Fenestraria: '棒叶花属',
+  Gasteraloe: '鲨鱼掌芦荟属',
+  Gasteria: '鲨鱼掌属',
+  Glottiphyllum: '舌叶花属',
+  Graptopetalum: '风车草属',
+  Graptosedum: '风车景天属',
+  Gymnocalycium: '裸萼球属',
+  Lithops: '生石花属',
+  Mammillaria: '乳突球属',
+  Opuntia: '仙人掌属',
+  Pachyveria: '厚叶石莲属',
+  Phedimus: '费菜属',
+  Pilosocereus: '毛柱属',
+  Sansevieria: '虎尾兰属',
+  Schlumbergera: '蟹爪兰属',
+  Sempervivum: '长生草属',
+  Sinocrassula: '石莲属',
+  Titanopsis: '天女属'
 };
 
 const ALLOWED_LIFE = new Set(['alive', 'all', 'dead']);
@@ -67,9 +93,9 @@ const CHIP_LABELS = {
     'bright-indirect': '散射光'
   },
   status: {
-    Confirmed: 'Confirmed',
-    Guessed: 'Guessed (待确认)',
-    Unknown: 'Unknown (未知)'
+    Confirmed: '已确认',
+    Guessed: '待确认',
+    Unknown: '未知'
   },
   flags: {
     rare: '高稀有 ★4–5',
