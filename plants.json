@@ -3249,6 +3249,33 @@
     "images": []
   },
   {
+    "id": 123,
+    "name": "Pilosocereus chrysostele",
+    "zh": "金煌柱 / 金丝毛柱（待确认）",
+    "family": "Cactaceae",
+    "genus": "Pilosocereus",
+    "nativeRange": "巴西东北部",
+    "status": "Guessed",
+    "rarity": 3,
+    "minTemp": 5,
+    "maxTemp": 38,
+    "winterWaterStop": true,
+    "rainHardy": false,
+    "season": "summer",
+    "light": "full-sun",
+    "careTip": "全日照或南窗强光（充足直射光使金黄色细刺更密集亮丽），50%+ 高颗粒矿物土；原产巴西东北部怕冷湿（5°C 前入室、宜 ≥10°C），冬季冷凉休眠期彻底断水防烂根。",
+    "myPhotos": [
+      {
+        "url": "photos/123.jpg",
+        "date": "2026-12"
+      }
+    ],
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/462228931/large.jpeg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/172428355/large.jpeg"
+    ]
+  },
+  {
     "id": 124,
     "name": "Graptoveria 'Arje'",
     "zh": "Arje 拟石莲杂交种",
