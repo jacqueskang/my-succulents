@@ -21,11 +21,8 @@ const lightLabels = { 'full-sun': '全日照', 'bright-direct': '柔和直射', 
 const statusLabels = { Confirmed: '已确认', Guessed: '待确认', Unknown: '未知' };
 
 function parisSummary(plant) {
-  if (plant.rainHardy === true) return '可露养耐雨';
-  const paris = classifyParis(plant.minTemp);
-  if (paris === 'shelter') return '阳台需防雨遮蔽';
-  if (paris === 'indoor') return '冬季需入室';
-  return '过冬待评估';
+  const tier = classifyParis(plant);
+  return classifyParis.getMeta(tier, plant)?.mdLabel || '过冬待评估';
 }
 
 function formatTempRange(min, max) {
@@ -43,7 +40,7 @@ const lines = [
   '## 概览',
   '',
   `- 共 **${plants.length}** 株（在养 ${count(p => !p.dead)} / 已故 ${count(p => p.dead)}）｜状态：已确认 ${count(p => p.status === 'Confirmed')} / 待确认 ${count(p => p.status === 'Guessed')} / 未知 ${count(p => p.status === 'Unknown')}`,
-  `- 巴黎过冬（` + '`minTemp ≤ -5°C`' + `）：可露养耐雨 ${count(p => p.rainHardy === true)} / 需防雨遮蔽 ${count(p => p.rainHardy !== true && classifyParis(p.minTemp) === 'shelter')} / 冬季入室 ${count(p => classifyParis(p.minTemp) === 'indoor')}`,
+  `- 巴黎过冬（5 档）：全年露养耐雨 ${count(p => classifyParis(p) === 'outdoor')} / 防雨阳台过冬 ${count(p => classifyParis(p) === 'shelter')} / 轻霜缓冲 ${count(p => classifyParis(p) === 'frost-buffer')} / 霜前入室 ${count(p => classifyParis(p) === 'cool-indoor')} / 早入室 ${count(p => classifyParis(p) === 'warm-indoor')}`,
   `- 季型：冬型 ${count(p => p.season === 'winter')} / 夏型 ${count(p => p.season === 'summer')} / 春秋 ${count(p => p.season === 'spring-autumn')}｜光照：全日照 ${count(p => p.light === 'full-sun')} / 柔和直射 ${count(p => p.light === 'bright-direct')} / 散射光 ${count(p => p.light === 'bright-indirect')}`,
   '',
   '## 植物清单',

@@ -666,15 +666,34 @@ button.pill.dim {
 }
 
 .spec-item.spec-paris.p-shelter {
+  background: var(--blue-soft);
+  color: var(--blue);
+  font-weight: 600;
+}
+
+.spec-item.spec-paris.p-frost-buffer {
   background: var(--warn-soft);
   color: var(--warn);
   font-weight: 600;
 }
 
-.spec-item.spec-paris.p-indoor {
+.spec-item.spec-paris.p-cool-indoor {
+  background: #ffedd5;
+  color: #c2410c;
+  font-weight: 600;
+}
+
+.spec-item.spec-paris.p-warm-indoor {
   background: var(--err-soft);
   color: var(--err);
   font-weight: 600;
+}
+
+@media (prefers-color-scheme: dark) {
+  .spec-item.spec-paris.p-cool-indoor {
+    background: rgba(251, 146, 60, 0.16);
+    color: #fdba74;
+  }
 }
 
 .spec-item.spec-warn {

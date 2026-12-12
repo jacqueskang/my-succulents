@@ -66,18 +66,16 @@ const GENUS_ZH = {
 
 const ALLOWED_LIFE = new Set(['alive', 'all', 'dead']);
 const ALLOWED_SORT = new Set(['id', 'rarity-desc', 'rarity-asc', 'temp-desc', 'temp-asc']);
-const ALLOWED_PARIS = new Set(['rain-hardy', 'paris-shelter', 'paris-indoor']);
+const ALLOWED_PARIS = new Set(Object.keys(classifyParis.TIERS));
 const ALLOWED_WATER = new Set(['stop', 'keep']);
 const ALLOWED_SEASON = new Set(['winter', 'summer', 'spring-autumn']);
 const ALLOWED_LIGHT = new Set(['full-sun', 'bright-direct', 'bright-indirect']);
 const ALLOWED_STATUS = new Set(['Confirmed', 'Guessed', 'Unknown']);
 
 const CHIP_LABELS = {
-  paris: {
-    'rain-hardy': '可露养耐雨',
-    'paris-shelter': '需防雨/遮蔽',
-    'paris-indoor': '冬季需入室'
-  },
+  paris: Object.fromEntries(
+    Object.entries(classifyParis.TIERS).map(([k, v]) => [k, v.chipLabel])
+  ),
   water: {
     stop: '冬季彻底断水',
     keep: '冬季可少水'
@@ -152,16 +150,8 @@ function escapeHtml(s) {
   }[c]));
 }
 
-function parisFor(plant) {
-  return classifyParis(plant.minTemp);
-}
-
 function computeParisBucket(plant) {
-  if (plant.rainHardy === true) return 'rain-hardy';
-  const paris = parisFor(plant);
-  if (paris === 'shelter') return 'paris-shelter';
-  if (paris === 'indoor') return 'paris-indoor';
-  return 'unknown';
+  return classifyParis(plant) || 'unknown';
 }
 
 function buildHaystack(p) {
@@ -172,13 +162,8 @@ function buildHaystack(p) {
     : p.winterWaterStop === false
       ? '冬季可少水 不要求断水'
       : '';
-  const rainTxt = p.rainHardy
-    ? '可露养耐雨 耐淋雨'
-    : p._parisBucket === 'paris-indoor'
-      ? '冬季需入室 需防雨'
-      : p._parisBucket === 'paris-shelter'
-        ? '需防雨 遮蔽'
-        : '';
+  const parisMeta = classifyParis.getMeta(p._parisBucket, p);
+  const rainTxt = parisMeta ? parisMeta.searchTerms : '';
   const seasonTxt = p.season === 'winter'
     ? '冬型种'
     : p.season === 'summer'
@@ -258,7 +243,19 @@ function readStateFromUrl() {
   const sortParam = params.get('sort');
   state.sort = sortParam && ALLOWED_SORT.has(sortParam) ? sortParam : 'id';
 
-  parseSetParam(params, 'paris', ALLOWED_PARIS, state.paris);
+  state.paris.clear();
+  const rawParis = params.get('paris');
+  if (rawParis) {
+    rawParis.split(',').map(v => v.trim()).filter(Boolean).forEach(v => {
+      if (ALLOWED_PARIS.has(v)) state.paris.add(v);
+      else if (v === 'rain-hardy') state.paris.add('outdoor');
+      else if (v === 'paris-shelter') state.paris.add('shelter');
+      else if (v === 'paris-indoor') {
+        state.paris.add('cool-indoor');
+        state.paris.add('warm-indoor');
+      }
+    });
+  }
   parseSetParam(params, 'water', ALLOWED_WATER, state.water);
   parseSetParam(params, 'season', ALLOWED_SEASON, state.season);
   parseSetParam(params, 'light', ALLOWED_LIGHT, state.light);
@@ -492,17 +489,11 @@ function renderSpecs(p) {
   const items = [];
 
   // 1. Overwintering / Paris
-  if (p.rainHardy === true) {
-    items.push('<span class="spec-item spec-paris p-outdoor" title="极耐寒且耐冬雨，巴黎阳台可全年露养（需高颗粒排水）">🌧 可露养耐雨</span>');
+  const parisMeta = classifyParis.getMeta(p._parisBucket, p);
+  if (parisMeta) {
+    items.push(`<span class="spec-item spec-paris ${parisMeta.cssClass}" title="${escapeHtml(parisMeta.tip)}">${parisMeta.label}</span>`);
   } else {
-    const paris = parisFor(p);
-    if (paris === 'shelter') {
-      items.push('<span class="spec-item spec-paris p-shelter" title="估算：最低耐温 ≤ -5°C；阳台过冬需防雨/遮蔽">☂ 需防雨遮蔽</span>');
-    } else if (paris === 'indoor') {
-      items.push('<span class="spec-item spec-paris p-indoor" title="估算：最低耐温高于 -5°C，建议冬季入室">🏠 冬季需入室</span>');
-    } else {
-      items.push('<span class="spec-item" title="缺少最低耐温数据，无法估算">待评估越冬</span>');
-    }
+    items.push('<span class="spec-item" title="缺少最低耐温数据，无法估算">待评估越冬</span>');
   }
 
   // 2. Temperature range
@@ -583,7 +574,7 @@ function updateFacetCounts() {
 
   // Faceted pill counts inside #filterPanel
   const groupCounts = {
-    paris: { 'rain-hardy': 0, 'paris-shelter': 0, 'paris-indoor': 0 },
+    paris: { outdoor: 0, shelter: 0, 'frost-buffer': 0, 'cool-indoor': 0, 'warm-indoor': 0 },
     water: { stop: 0, keep: 0 },
     season: { winter: 0, summer: 0, 'spring-autumn': 0 },
     light: { 'full-sun': 0, 'bright-direct': 0, 'bright-indirect': 0 },
