@@ -3744,5 +3744,32 @@
       "https://inaturalist-open-data.s3.amazonaws.com/photos/5114482/large.jpeg",
       "https://inaturalist-open-data.s3.amazonaws.com/photos/12669902/large.jpeg"
     ]
+  },
+  {
+    "id": 142,
+    "name": "Mammillaria spinosissima",
+    "zh": "猩猩丸 / 红刺多刺丸（待确认）",
+    "family": "Cactaceae",
+    "genus": "Mammillaria",
+    "nativeRange": "墨西哥中部",
+    "status": "Guessed",
+    "rarity": 1,
+    "minTemp": 0,
+    "maxTemp": 38,
+    "winterWaterStop": true,
+    "rainHardy": false,
+    "season": "summer",
+    "light": "full-sun",
+    "careTip": "全日照或南窗强直射光（定期转盆防柱体向光倾斜，长高后自然微倾属正常习性），50%+ 高颗粒矿物土；0°C 前入室放 5–10°C 冷凉明亮处并彻底断水休眠，有助于春季在顶端开出一圈紫粉色花环。",
+    "myPhotos": [
+      {
+        "url": "photos/142.jpg",
+        "date": "2026-12"
+      }
+    ],
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/26814881/large.jpeg",
+      "https://static.inaturalist.org/photos/5521768/large.jpg"
+    ]
   }
 ]
