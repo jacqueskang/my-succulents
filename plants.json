@@ -3663,5 +3663,32 @@
       "https://inaturalist-open-data.s3.amazonaws.com/photos/486705068/large.jpeg",
       "https://inaturalist-open-data.s3.amazonaws.com/photos/185541233/large.jpg"
     ]
+  },
+  {
+    "id": 140,
+    "name": "Pilosocereus pachycladus (syn. Pilosocereus azureus)",
+    "zh": "蓝衣柱 / 巴西蓝柱",
+    "family": "Cactaceae",
+    "genus": "Pilosocereus",
+    "nativeRange": "巴西东北部",
+    "status": "Confirmed",
+    "rarity": 1,
+    "minTemp": 5,
+    "maxTemp": 38,
+    "winterWaterStop": true,
+    "rainHardy": false,
+    "season": "summer",
+    "light": "full-sun",
+    "careTip": "全日照或南窗强光（充足直射光可促出标志性蓝白粉霜，室内弱光下茎体偏绿），50%+ 高颗粒矿物土；原产巴西热带极怕霜冻（5°C 前入室、宜 ≥10°C），冬季冷凉休眠期彻底断水防烂根。",
+    "myPhotos": [
+      {
+        "url": "photos/140.jpg",
+        "date": "2026-12"
+      }
+    ],
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/303271093/large.jpg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/604881488/large.jpg"
+    ]
   }
 ]
