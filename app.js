@@ -685,6 +685,10 @@ function render() {
   if (resultCount) {
     resultCount.textContent = `显示 ${filtered.length} / ${PLANTS.length} 株`;
   }
+  const applyBtn = document.getElementById('filterApplyBtn');
+  if (applyBtn) {
+    applyBtn.textContent = `查看 ${filtered.length} 株结果`;
+  }
 
   const root = document.getElementById('content');
   if (!filtered.length) {
@@ -916,15 +920,48 @@ async function loadPlants() {
   }
 }
 
+function isFilterPanelOpen() {
+  const panel = document.getElementById('filterPanel');
+  return Boolean(panel && !panel.hidden);
+}
+
+function openFilterPanel() {
+  const filterToggleBtn = document.getElementById('filterToggleBtn');
+  const filterPanel = document.getElementById('filterPanel');
+  const filterBackdrop = document.getElementById('filterBackdrop');
+  filterPanel.hidden = false;
+  filterBackdrop.hidden = false;
+  filterPanel.setAttribute('aria-hidden', 'false');
+  filterToggleBtn.setAttribute('aria-expanded', 'true');
+  filterToggleBtn.classList.add('open');
+  document.body.classList.add('filter-open');
+}
+
+function closeFilterPanel() {
+  if (!isFilterPanelOpen()) return;
+  const filterToggleBtn = document.getElementById('filterToggleBtn');
+  const filterPanel = document.getElementById('filterPanel');
+  const filterBackdrop = document.getElementById('filterBackdrop');
+  filterPanel.hidden = true;
+  filterBackdrop.hidden = true;
+  filterPanel.setAttribute('aria-hidden', 'true');
+  filterToggleBtn.setAttribute('aria-expanded', 'false');
+  filterToggleBtn.classList.remove('open');
+  document.body.classList.remove('filter-open');
+}
+
 function setupEventListeners() {
   const filterToggleBtn = document.getElementById('filterToggleBtn');
   const filterPanel = document.getElementById('filterPanel');
+  const filterBackdrop = document.getElementById('filterBackdrop');
   filterToggleBtn.addEventListener('click', () => {
-    const willOpen = filterPanel.hidden;
-    filterPanel.hidden = !willOpen;
-    filterToggleBtn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
-    filterToggleBtn.classList.toggle('open', willOpen);
+    if (isFilterPanelOpen()) closeFilterPanel();
+    else openFilterPanel();
   });
+  document.getElementById('filterCloseBtn').addEventListener('click', closeFilterPanel);
+  document.getElementById('filterApplyBtn').addEventListener('click', closeFilterPanel);
+  filterBackdrop.addEventListener('click', closeFilterPanel);
+  document.getElementById('filterPanelResetBtn').addEventListener('click', resetFilters);
 
   document.querySelector('.life-switch').addEventListener('click', e => {
     const btn = e.target.closest('.life-btn[data-life]');
@@ -1121,7 +1158,13 @@ function setupEventListeners() {
   }, { passive: true });
 
   document.addEventListener('keydown', e => {
-    if (!lb.classList.contains('open')) return;
+    if (!lb.classList.contains('open')) {
+      if (e.key === 'Escape' && isFilterPanelOpen()) {
+        e.preventDefault();
+        closeFilterPanel();
+      }
+      return;
+    }
     if (e.key === 'Escape') {
       e.preventDefault();
       closeLb();

@@ -55,60 +55,71 @@
         <div id="activeChips" class="active-chips" hidden></div>
         <button type="button" id="resetFiltersBtn" class="reset-btn" hidden>重置筛选</button>
       </div>
-
-      <div id="filterPanel" class="filter-panel" hidden>
-        <div class="filter-group">
-          <span class="filter-group-label">巴黎越冬</span>
-          <div class="filter-pills">
-            <button type="button" class="pill" data-group="paris" data-value="outdoor" aria-pressed="false">🌧 全年露养耐雨 (<span class="pill-count">0</span>)</button>
-            <button type="button" class="pill" data-group="paris" data-value="shelter" aria-pressed="false">☂ 防雨阳台过冬 (<span class="pill-count">0</span>)</button>
-            <button type="button" class="pill" data-group="paris" data-value="frost-buffer" aria-pressed="false">🌤 轻霜缓冲 (<span class="pill-count">0</span>)</button>
-            <button type="button" class="pill" data-group="paris" data-value="cool-indoor" aria-pressed="false">🏠 霜前入室 (<span class="pill-count">0</span>)</button>
-            <button type="button" class="pill" data-group="paris" data-value="warm-indoor" aria-pressed="false">🔥 早入室（暖室） (<span class="pill-count">0</span>)</button>
-          </div>
-        </div>
-        <div class="filter-group">
-          <span class="filter-group-label">冬季浇水</span>
-          <div class="filter-pills">
-            <button type="button" class="pill" data-group="water" data-value="stop" aria-pressed="false">冬季彻底断水 (<span class="pill-count">0</span>)</button>
-            <button type="button" class="pill" data-group="water" data-value="keep" aria-pressed="false">冬季可少水 (<span class="pill-count">0</span>)</button>
-          </div>
-        </div>
-        <div class="filter-group">
-          <span class="filter-group-label">生长季</span>
-          <div class="filter-pills">
-            <button type="button" class="pill" data-group="season" data-value="winter" aria-pressed="false">冬型种 (<span class="pill-count">0</span>)</button>
-            <button type="button" class="pill" data-group="season" data-value="summer" aria-pressed="false">夏型种 (<span class="pill-count">0</span>)</button>
-            <button type="button" class="pill" data-group="season" data-value="spring-autumn" aria-pressed="false">春秋型 (<span class="pill-count">0</span>)</button>
-          </div>
-        </div>
-        <div class="filter-group">
-          <span class="filter-group-label">光照需求</span>
-          <div class="filter-pills">
-            <button type="button" class="pill" data-group="light" data-value="full-sun" aria-pressed="false">☀ 全日照 (<span class="pill-count">0</span>)</button>
-            <button type="button" class="pill" data-group="light" data-value="bright-direct" aria-pressed="false">🌤 柔和直射 (<span class="pill-count">0</span>)</button>
-            <button type="button" class="pill" data-group="light" data-value="bright-indirect" aria-pressed="false">⛅ 散射光 (<span class="pill-count">0</span>)</button>
-          </div>
-        </div>
-        <div class="filter-group">
-          <span class="filter-group-label">鉴定状态</span>
-          <div class="filter-pills">
-            <button type="button" class="pill" data-group="status" data-value="Confirmed" aria-pressed="false">已确认 (<span class="pill-count">0</span>)</button>
-            <button type="button" class="pill" data-group="status" data-value="Guessed" aria-pressed="false">待确认 (<span class="pill-count">0</span>)</button>
-            <button type="button" class="pill" data-group="status" data-value="Unknown" aria-pressed="false">未知 (<span class="pill-count">0</span>)</button>
-          </div>
-        </div>
-        <div class="filter-group">
-          <span class="filter-group-label">其他特征</span>
-          <div class="filter-pills">
-            <button type="button" class="pill" data-group="flags" data-value="rare" aria-pressed="false">高稀有 ★4–5 (<span class="pill-count">0</span>)</button>
-            <button type="button" class="pill" data-group="flags" data-value="hardy" aria-pressed="false">耐严寒 ≤-8°C (<span class="pill-count">0</span>)</button>
-          </div>
-        </div>
-      </div>
     </section>
 
     <main id="content"><div class="empty">正在加载植物数据...</div></main>
+  </div>
+
+  <div id="filterBackdrop" class="filter-backdrop" hidden></div>
+  <div id="filterPanel" class="filter-panel" role="dialog" aria-label="筛选条件" aria-hidden="true" hidden>
+    <div class="filter-panel-head">
+      <span class="filter-panel-title">筛选条件</span>
+      <button type="button" id="filterCloseBtn" class="filter-close-btn" aria-label="关闭筛选">✕</button>
+    </div>
+    <div class="filter-panel-body">
+      <div class="filter-group">
+        <span class="filter-group-label">巴黎越冬</span>
+        <div class="filter-pills">
+          <button type="button" class="pill" data-group="paris" data-value="outdoor" aria-pressed="false">🌧 全年露养耐雨 (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill" data-group="paris" data-value="shelter" aria-pressed="false">☂ 防雨阳台过冬 (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill" data-group="paris" data-value="frost-buffer" aria-pressed="false">🌤 轻霜缓冲 (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill" data-group="paris" data-value="cool-indoor" aria-pressed="false">🏠 霜前入室 (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill" data-group="paris" data-value="warm-indoor" aria-pressed="false">🔥 早入室（暖室） (<span class="pill-count">0</span>)</button>
+        </div>
+      </div>
+      <div class="filter-group">
+        <span class="filter-group-label">冬季浇水</span>
+        <div class="filter-pills">
+          <button type="button" class="pill" data-group="water" data-value="stop" aria-pressed="false">冬季彻底断水 (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill" data-group="water" data-value="keep" aria-pressed="false">冬季可少水 (<span class="pill-count">0</span>)</button>
+        </div>
+      </div>
+      <div class="filter-group">
+        <span class="filter-group-label">生长季</span>
+        <div class="filter-pills">
+          <button type="button" class="pill" data-group="season" data-value="winter" aria-pressed="false">冬型种 (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill" data-group="season" data-value="summer" aria-pressed="false">夏型种 (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill" data-group="season" data-value="spring-autumn" aria-pressed="false">春秋型 (<span class="pill-count">0</span>)</button>
+        </div>
+      </div>
+      <div class="filter-group">
+        <span class="filter-group-label">光照需求</span>
+        <div class="filter-pills">
+          <button type="button" class="pill" data-group="light" data-value="full-sun" aria-pressed="false">☀ 全日照 (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill" data-group="light" data-value="bright-direct" aria-pressed="false">🌤 柔和直射 (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill" data-group="light" data-value="bright-indirect" aria-pressed="false">⛅ 散射光 (<span class="pill-count">0</span>)</button>
+        </div>
+      </div>
+      <div class="filter-group">
+        <span class="filter-group-label">鉴定状态</span>
+        <div class="filter-pills">
+          <button type="button" class="pill" data-group="status" data-value="Confirmed" aria-pressed="false">已确认 (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill" data-group="status" data-value="Guessed" aria-pressed="false">待确认 (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill" data-group="status" data-value="Unknown" aria-pressed="false">未知 (<span class="pill-count">0</span>)</button>
+        </div>
+      </div>
+      <div class="filter-group">
+        <span class="filter-group-label">其他特征</span>
+        <div class="filter-pills">
+          <button type="button" class="pill" data-group="flags" data-value="rare" aria-pressed="false">高稀有 ★4–5 (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill" data-group="flags" data-value="hardy" aria-pressed="false">耐严寒 ≤-8°C (<span class="pill-count">0</span>)</button>
+        </div>
+      </div>
+    </div>
+    <div class="filter-panel-foot">
+      <button type="button" id="filterPanelResetBtn" class="filter-panel-reset">重置条件</button>
+      <button type="button" id="filterApplyBtn" class="filter-panel-apply">查看 0 株结果</button>
+    </div>
   </div>
 
   <button type="button" id="backToTop" class="back-to-top" aria-label="回到顶部" title="回到顶部" hidden>↑</button>
