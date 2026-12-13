@@ -3938,5 +3938,30 @@
       }
     ],
     "images": []
+  },
+  {
+    "id": 151,
+    "name": "Echeveria 'Nacre'",
+    "zh": "珠母贝拟石莲（Nacre）",
+    "family": "Crassulaceae",
+    "genus": "Echeveria",
+    "nativeRange": "园艺杂交种",
+    "status": "Confirmed",
+    "rarity": 3,
+    "dead": true,
+    "minTemp": -2,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "rainHardy": false,
+    "season": "spring-autumn",
+    "light": "full-sun",
+    "careTip": "全日照或南/西窗强光（强光与温差可促出浓烈酒红血斑与紧凑莲座，盛夏高温略遮阴通风），60%+ 高颗粒排水土；干土可耐短时轻霜，强寒潮（≤-2°C）前入室，冬季 3–4 周干透少水、严禁叶心积水。",
+    "myPhotos": [
+      {
+        "url": "photos/151.jpg",
+        "date": "2025-03"
+      }
+    ],
+    "images": []
   }
 ]
