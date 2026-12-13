@@ -3861,5 +3861,30 @@
       }
     ],
     "images": []
+  },
+  {
+    "id": 148,
+    "name": "Echeveria 'Green Emerald' Variegata",
+    "zh": "绿翡翠锦",
+    "family": "Crassulaceae",
+    "genus": "Echeveria",
+    "nativeRange": "园艺栽培品种",
+    "status": "Confirmed",
+    "rarity": 4,
+    "dead": true,
+    "minTemp": 2,
+    "maxTemp": 30,
+    "winterWaterStop": false,
+    "rainHardy": false,
+    "season": "spring-autumn",
+    "light": "bright-direct",
+    "careTip": "明亮散射光至柔和直射光（极高锦斑缺乏叶绿素，盛夏严禁正午暴晒且忌闷热潮湿），70%+ 高颗粒透水土；不耐霜冻，2°C 前入室，冬季 3–4 周干透少水、严禁叶心积水。",
+    "myPhotos": [
+      {
+        "url": "photos/148.jpg",
+        "date": "2026-05"
+      }
+    ],
+    "images": []
   }
 ]
