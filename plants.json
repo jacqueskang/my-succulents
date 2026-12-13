@@ -129,7 +129,9 @@
         "date": "2022-09"
       }
     ],
-    "images": []
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Crassula_ovata_%27Obliqua%27_-_Huntington_Botanical_Gardens_-_San_Marino%2C_CA_-_DSC01093.jpg/960px-Crassula_ovata_%27Obliqua%27_-_Huntington_Botanical_Gardens_-_San_Marino%2C_CA_-_DSC01093.jpg"
+    ]
   },
   {
     "id": 6,
@@ -1339,7 +1341,10 @@
         "date": "2022-09"
       }
     ],
-    "images": []
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Crassula_ovata_%27Gollum%27_Grubosz_jajowaty_2023-10-31_01.jpg/960px-Crassula_ovata_%27Gollum%27_Grubosz_jajowaty_2023-10-31_01.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Small_Crassula_ovata_Gollum.jpg/960px-Small_Crassula_ovata_Gollum.jpg"
+    ]
   },
   {
     "id": 51,
@@ -1785,7 +1790,10 @@
         "date": "2026-11"
       }
     ],
-    "images": []
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Agave_titanota_-_Food_and_Agriculture_Museum_-_Setagaya%2C_Tokyo%2C_Japan_-_DSC09882.jpg/960px-Agave_titanota_-_Food_and_Agriculture_Museum_-_Setagaya%2C_Tokyo%2C_Japan_-_DSC09882.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/%E4%BD%8D%E6%96%BC%E5%8F%B0%E7%81%A3%E6%96%B0%E7%AB%B9%E6%BA%AB%E5%AE%A4%E5%85%A7%E6%A0%BD%E5%9F%B9%E7%9A%84%E5%9A%B4%E9%BE%8D%E9%BE%8D%E8%88%8C%E8%98%AD%EF%BC%88Agave_titanota%EF%BC%89.jpg/960px-%E4%BD%8D%E6%96%BC%E5%8F%B0%E7%81%A3%E6%96%B0%E7%AB%B9%E6%BA%AB%E5%AE%A4%E5%85%A7%E6%A0%BD%E5%9F%B9%E7%9A%84%E5%9A%B4%E9%BE%8D%E9%BE%8D%E8%88%8C%E8%98%AD%EF%BC%88Agave_titanota%EF%BC%89.jpg"
+    ]
   },
   {
     "id": 68,
@@ -2295,7 +2303,10 @@
         "date": "2026-05"
       }
     ],
-    "images": []
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Haworthia_limifolia_variegata_-1-_R.M.Nagar-bengaluru-India.jpg/960px-Haworthia_limifolia_variegata_-1-_R.M.Nagar-bengaluru-India.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/b/bb/Haworthiopsis_limifolia_variegata_%28with_inflorescence%29.jpg"
+    ]
   },
   {
     "id": 87,
@@ -3368,7 +3379,8 @@
       }
     ],
     "images": [
-      "https://inaturalist-open-data.s3.amazonaws.com/photos/4138747/large.JPG"
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/4138747/large.JPG",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Sedum_clavatum_2019-12-13_6570.jpg/960px-Sedum_clavatum_2019-12-13_6570.jpg"
     ]
   },
   {
@@ -3576,7 +3588,9 @@
         "date": "2026-06"
       }
     ],
-    "images": []
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Crassulaceae_x_Pachyveria_Glauca_%28hybrid%29.JPG/960px-Crassulaceae_x_Pachyveria_Glauca_%28hybrid%29.JPG"
+    ]
   },
   {
     "id": 136,
