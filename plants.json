@@ -3913,5 +3913,30 @@
       "https://inaturalist-open-data.s3.amazonaws.com/photos/90683444/large.jpeg",
       "https://inaturalist-open-data.s3.amazonaws.com/photos/3958318/large.JPG"
     ]
+  },
+  {
+    "id": 150,
+    "name": "Curio rowleyanus 'Variegata' (syn. Senecio rowleyanus 'Variegata')",
+    "zh": "佛珠锦 / 绿之铃锦",
+    "family": "Asteraceae",
+    "genus": "Curio",
+    "nativeRange": "南非（园艺栽培品种）",
+    "status": "Confirmed",
+    "rarity": 3,
+    "dead": true,
+    "minTemp": 5,
+    "maxTemp": 30,
+    "winterWaterStop": false,
+    "rainHardy": false,
+    "season": "spring-autumn",
+    "light": "bright-indirect",
+    "careTip": "明亮散射光或柔和晨光（南/东/西窗，维持奶白与紫粉锦斑，严忌烈日暴晒和冷风直吹），高颗粒透气土；不耐寒湿，深秋 8–10°C 前入室，等珠体微瘪再少量给水、严忌积水烂根。",
+    "myPhotos": [
+      {
+        "url": "photos/150.jpg",
+        "date": "2026-12"
+      }
+    ],
+    "images": []
   }
 ]
