@@ -3815,6 +3815,30 @@
     "images": []
   },
   {
+    "id": 145,
+    "name": "Sedum 'Gospo'",
+    "zh": "Gospo 景天",
+    "family": "Crassulaceae",
+    "genus": "Sedum",
+    "nativeRange": "园艺栽培品种",
+    "status": "Confirmed",
+    "rarity": 3,
+    "minTemp": 0,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "rainHardy": false,
+    "season": "spring-autumn",
+    "light": "full-sun",
+    "careTip": "全日照或南/西窗强光（充足光照与温差促出果冻黄绿与红尖状态），50%+ 高颗粒排水土；不耐严霜，0°C 前入室，冬季 3–4 周干透少水、忌冷湿积水。",
+    "myPhotos": [
+      {
+        "url": "photos/145.jpg",
+        "date": "2025-03"
+      }
+    ],
+    "images": []
+  },
+  {
     "id": 146,
     "name": "x Pachyveria 'Yvonne'",
     "zh": "伊冯厚叶石莲（待确认）",
@@ -3959,6 +3983,103 @@
     "myPhotos": [
       {
         "url": "photos/151.jpg",
+        "date": "2025-03"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": 152,
+    "name": "Echeveria 'Tynie Burger'",
+    "zh": "小汉堡 / Tynie Burger 拟石莲",
+    "family": "Crassulaceae",
+    "genus": "Echeveria",
+    "nativeRange": "园艺杂交种",
+    "status": "Confirmed",
+    "rarity": 3,
+    "minTemp": -2,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "rainHardy": false,
+    "season": "spring-autumn",
+    "light": "full-sun",
+    "careTip": "全日照或南/西窗强光（维持厚实粉紫瓷白莲座与白粉，勿擦拭叶粉，盛夏略遮阴通风），60%+ 高颗粒排水土；干土耐短时轻霜，强寒潮（≤-2°C）前入室，冬季 3–4 周干透少水、严禁叶心积水。",
+    "myPhotos": [
+      {
+        "url": "photos/152.jpg",
+        "date": "2025-03"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": 153,
+    "name": "x Sedeveria 'Pudgy'",
+    "zh": "胖丁景天石莲（Pudgy）",
+    "family": "Crassulaceae",
+    "genus": "Sedeveria",
+    "nativeRange": "园艺杂交种",
+    "status": "Confirmed",
+    "rarity": 3,
+    "minTemp": -2,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "rainHardy": false,
+    "season": "spring-autumn",
+    "light": "full-sun",
+    "careTip": "全日照或南/西窗强光（保持圆胖紧凑莲座与红褐叶尖/血斑，缺光易徒长），60%+ 高颗粒透水土；干土可耐短时轻霜，强寒潮（≤-2°C）前入室，冬季 3–4 周干透少水、忌叶心积水。",
+    "myPhotos": [
+      {
+        "url": "photos/153.jpg",
+        "date": "2025-03"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": 154,
+    "name": "Echeveria 'Tamina'",
+    "zh": "塔米娜拟石莲（Tamina）",
+    "family": "Crassulaceae",
+    "genus": "Echeveria",
+    "nativeRange": "园艺栽培品种",
+    "status": "Confirmed",
+    "rarity": 3,
+    "dead": true,
+    "minTemp": -2,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "rainHardy": false,
+    "season": "spring-autumn",
+    "light": "full-sun",
+    "careTip": "全日照或南/西窗强光（强光与低温温差可促出浓郁暗紫红与霜粉质感，盛夏适当遮阴通风），60%+ 高颗粒排水土；干土耐短时轻霜，强寒潮（≤-2°C）前入室，冬季 3–4 周干透少水、忌叶心积水。",
+    "myPhotos": [
+      {
+        "url": "photos/154.jpg",
+        "date": "2025-03"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": 155,
+    "name": "Echeveria elegans x laui",
+    "zh": "月影×雪莲（雪莲月影杂交）",
+    "family": "Crassulaceae",
+    "genus": "Echeveria",
+    "nativeRange": "园艺杂交种",
+    "status": "Confirmed",
+    "rarity": 3,
+    "minTemp": 0,
+    "maxTemp": 30,
+    "winterWaterStop": false,
+    "rainHardy": false,
+    "season": "spring-autumn",
+    "light": "full-sun",
+    "careTip": "全日照或南/西窗强光（维持厚白粉与粉紫果冻边，严禁擦碰叶粉，盛夏避高温闷热），70%+ 高颗粒排水土；受雪莲亲本影响极忌冷湿，0°C 前入室，冬季 3–4 周干透少水、严禁叶心积水。",
+    "myPhotos": [
+      {
+        "url": "photos/155.jpg",
         "date": "2025-03"
       }
     ],
