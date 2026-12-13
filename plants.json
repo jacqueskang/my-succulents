@@ -3886,5 +3886,32 @@
       }
     ],
     "images": []
+  },
+  {
+    "id": 149,
+    "name": "Aeonium haworthii",
+    "zh": "豪氏莲花掌 / 绿夕映（待确认）",
+    "family": "Crassulaceae",
+    "genus": "Aeonium",
+    "nativeRange": "西班牙（加那利群岛）",
+    "status": "Guessed",
+    "rarity": 1,
+    "minTemp": 0,
+    "maxTemp": 30,
+    "winterWaterStop": false,
+    "rainHardy": false,
+    "season": "winter",
+    "light": "full-sun",
+    "careTip": "冬型种（秋冬春生长、盛夏休眠控水），全日照至柔和直射光（盛夏遮阴通风），高颗粒排水土；不耐霜冻，0°C 前入室放明亮冷窗台，冬季生长期干透少水、盛夏控水。",
+    "myPhotos": [
+      {
+        "url": "photos/149.jpg",
+        "date": "2026-12"
+      }
+    ],
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/90683444/large.jpeg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/3958318/large.JPG"
+    ]
   }
 ]
