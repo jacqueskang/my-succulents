@@ -127,6 +127,10 @@
       {
         "url": "photos/5.jpg",
         "date": "2022-09"
+      },
+      {
+        "url": "photos/5_2026-12.jpg",
+        "date": "2026-12"
       }
     ],
     "images": [
@@ -3042,6 +3046,10 @@
       {
         "url": "photos/114.jpg",
         "date": "2025-03"
+      },
+      {
+        "url": "photos/114_2026-12.jpg",
+        "date": "2026-12"
       }
     ],
     "images": []
@@ -3196,6 +3204,10 @@
       {
         "url": "photos/120.jpg",
         "date": "2025-03"
+      },
+      {
+        "url": "photos/120_2026-12.jpg",
+        "date": "2026-12"
       }
     ],
     "images": []
@@ -3403,6 +3415,10 @@
       {
         "url": "photos/128.jpg",
         "date": "2025-03"
+      },
+      {
+        "url": "photos/128_2026-12.jpg",
+        "date": "2026-12"
       }
     ],
     "images": []
@@ -3849,6 +3865,10 @@
       {
         "url": "photos/145.jpg",
         "date": "2025-03"
+      },
+      {
+        "url": "photos/145_2026-12.jpg",
+        "date": "2026-12"
       }
     ],
     "images": []
@@ -4023,6 +4043,10 @@
       {
         "url": "photos/152.jpg",
         "date": "2025-03"
+      },
+      {
+        "url": "photos/152_2026-12.jpg",
+        "date": "2026-12"
       }
     ],
     "images": []
@@ -4036,6 +4060,7 @@
     "nativeRange": "园艺杂交种",
     "status": "Confirmed",
     "rarity": 3,
+    "dead": true,
     "minTemp": -2,
     "maxTemp": 32,
     "winterWaterStop": false,
@@ -4096,6 +4121,10 @@
       {
         "url": "photos/155.jpg",
         "date": "2025-03"
+      },
+      {
+        "url": "photos/155_2026-12.jpg",
+        "date": "2026-12"
       }
     ],
     "images": []
