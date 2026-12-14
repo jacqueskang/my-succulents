@@ -4128,5 +4128,32 @@
       }
     ],
     "images": []
+  },
+  {
+    "id": 156,
+    "name": "Haworthia marumiana var. batesiana",
+    "zh": "贝氏网纹十二卷 / 贝氏宝草",
+    "family": "Asphodelaceae",
+    "genus": "Haworthia",
+    "nativeRange": "南非（东开普省格拉夫-里内特一带）",
+    "status": "Confirmed",
+    "rarity": 3,
+    "minTemp": 0,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "rainHardy": false,
+    "season": "spring-autumn",
+    "light": "bright-indirect",
+    "careTip": "明亮散射光或柔和东/西窗光（避免夏季暴晒发暗干尖，易群生爆崽），50%–60% 颗粒排水土；0°C 前入室，冬季 3–4 周干透少水、忌盆土长期冷湿烂根。",
+    "myPhotos": [
+      {
+        "url": "photos/156.jpg",
+        "date": "2026-12"
+      }
+    ],
+    "images": [
+      "https://static.inaturalist.org/photos/237104118/large.jpeg",
+      "https://static.inaturalist.org/photos/241428784/large.jpeg"
+    ]
   }
 ]
