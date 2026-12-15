@@ -4155,5 +4155,60 @@
       "https://static.inaturalist.org/photos/237104118/large.jpeg",
       "https://static.inaturalist.org/photos/241428784/large.jpeg"
     ]
+  },
+  {
+    "id": 157,
+    "name": "Echeveria purpusorum",
+    "zh": "大和锦",
+    "family": "Crassulaceae",
+    "genus": "Echeveria",
+    "nativeRange": "墨西哥（普埃布拉州、瓦哈卡州）",
+    "status": "Confirmed",
+    "rarity": 2,
+    "dead": true,
+    "minTemp": -2,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "rainHardy": false,
+    "season": "spring-autumn",
+    "light": "full-sun",
+    "careTip": "全日照或南窗强光（强光促出深红褐叶背与密布血斑，生长较慢忌闷热），60%+ 高颗粒排水土；干土可耐短时轻霜，强寒潮（≤-2°C）前入室，冬季 3–4 周干透少水、严禁叶心积水。",
+    "myPhotos": [
+      {
+        "url": "photos/157.jpg",
+        "date": "2022-11"
+      }
+    ],
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/173098786/large.jpeg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/173099521/large.jpg"
+    ]
+  },
+  {
+    "id": 158,
+    "name": "Mammillaria polythele (f. inermis)",
+    "zh": "无刺香花球 / 托卢卡无刺丸（多疣乳突球无刺型）",
+    "family": "Cactaceae",
+    "genus": "Mammillaria",
+    "nativeRange": "墨西哥（伊达尔戈州、瓜纳华托州、克雷塔罗州）",
+    "status": "Confirmed",
+    "rarity": 2,
+    "minTemp": 0,
+    "maxTemp": 38,
+    "winterWaterStop": true,
+    "rainHardy": false,
+    "season": "summer",
+    "light": "full-sun",
+    "careTip": "全日照或南窗强光（充足光照防止柱体徒长并促春季顶冠开紫红花环，偶有侧芽返祖长刺属正常现象），70%+ 矿物颗粒排水土；0°C 前入室放明亮凉爽处，冬季彻底断水休眠以防冷湿烂根。",
+    "myPhotos": [
+      {
+        "url": "photos/158.jpg",
+        "date": "2026-12"
+      }
+    ],
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/602787428/large.jpg",
+      "https://static.inaturalist.org/photos/54278581/large.jpeg"
+    ]
   }
 ]
