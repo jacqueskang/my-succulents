@@ -752,6 +752,10 @@
       {
         "url": "photos/28.jpg",
         "date": "2022-09"
+      },
+      {
+        "url": "photos/28_2026-12.jpg",
+        "date": "2026-12"
       }
     ],
     "images": []
@@ -921,24 +925,28 @@
   },
   {
     "id": 35,
-    "name": "Crassula ovata 'Hummel's Sunset'",
-    "zh": "黄金花月 / 落日之雁",
+    "name": "Crassula ovata 'Hummel's Sunset' Variegata",
+    "zh": "落日之雁锦（黄金花月锦）",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非、莫桑比克",
+    "nativeRange": "南非、莫桑比克（园艺栽培品种）",
     "status": "Confirmed",
-    "rarity": 2,
-    "minTemp": 0,
+    "rarity": 4,
+    "minTemp": 2,
     "maxTemp": 32,
     "winterWaterStop": false,
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "强直射光维持金黄与红边（弱光易返绿），高颗粒透水土；0°C前入室放南窗，冬季 4–6 周干透少水、停肥防烂根。",
+    "careTip": "强直射光维持金黄与红边锦斑（盛夏适当遮阴），高颗粒透水土；入室防冻，冬季 4–6 周干透少水、停肥。",
     "myPhotos": [
       {
         "url": "photos/35.jpg",
         "date": "2026-05"
+      },
+      {
+        "url": "photos/35_2026-12.jpg",
+        "date": "2026-12"
       }
     ],
     "images": []
@@ -1562,6 +1570,10 @@
       {
         "url": "photos/58.jpg",
         "date": "2026-06"
+      },
+      {
+        "url": "photos/58_2026-12.jpg",
+        "date": "2026-12"
       }
     ],
     "images": []
@@ -2557,8 +2569,7 @@
       }
     ],
     "images": [
-      "https://inaturalist-open-data.s3.amazonaws.com/photos/168049701/large.jpg",
-      "https://inaturalist-open-data.s3.amazonaws.com/photos/691864989/large.jpg"
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/168049701/large.jpg"
     ]
   },
   {
@@ -2587,34 +2598,6 @@
       "https://inaturalist-open-data.s3.amazonaws.com/photos/15117550/large.jpg",
       "https://inaturalist-open-data.s3.amazonaws.com/photos/166417824/large.jpg"
     ]
-  },
-  {
-    "id": 97,
-    "name": "Crassula ovata 'Hummel's Sunset' Variegata",
-    "zh": "落日之雁锦（黄金花月锦）",
-    "family": "Crassulaceae",
-    "genus": "Crassula",
-    "nativeRange": "南非、莫桑比克（园艺栽培品种）",
-    "status": "Confirmed",
-    "rarity": 4,
-    "minTemp": 2,
-    "maxTemp": 32,
-    "winterWaterStop": false,
-    "rainHardy": false,
-    "season": "spring-autumn",
-    "light": "full-sun",
-    "careTip": "强直射光维持金黄与红边锦斑（盛夏适当遮阴），高颗粒透水土；入室防冻，冬季 4–6 周干透少水、停肥。",
-    "myPhotos": [
-      {
-        "url": "photos/97.jpg",
-        "date": "2026-05"
-      },
-      {
-        "url": "photos/97_2026-12.jpg",
-        "date": "2026-12"
-      }
-    ],
-    "images": []
   },
   {
     "id": 98,
@@ -3176,6 +3159,10 @@
       {
         "url": "photos/118.jpg",
         "date": "2025-03"
+      },
+      {
+        "url": "photos/118_2026-12.jpg",
+        "date": "2026-12"
       }
     ],
     "images": [
