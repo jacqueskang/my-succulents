@@ -1462,24 +1462,28 @@
   },
   {
     "id": 55,
-    "name": "Pachyphytum / x Pachyveria sp.",
-    "zh": "厚叶草属 / 厚叶莲属（待确认）",
+    "name": "x Pachyveria 'Clavifolia'",
+    "zh": "棒叶厚叶石莲 / 宝冠（待确认）",
     "family": "Crassulaceae",
-    "genus": null,
-    "nativeRange": null,
+    "genus": "Pachyveria",
+    "nativeRange": "园艺杂交种",
     "status": "Guessed",
     "rarity": 2,
-    "minTemp": 0,
-    "maxTemp": 35,
+    "minTemp": -2,
+    "maxTemp": 34,
     "winterWaterStop": false,
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照至明亮光（南/西窗防徒长），高颗粒透水土；0°C 前入室，冬季 3–4 周干透少水、切勿擦碰或淋湿叶面粉霜。",
+    "careTip": "全日照或南/西窗强光（强光与低温温差可促出标志性的粉橙红晕与厚白粉，勿擦拭叶粉），50%+ 高颗粒排水土；干土可耐短时轻霜，强寒潮（≤-2°C）前入室，冬季 3–4 周干透少水、忌叶心积水。",
     "myPhotos": [
       {
         "url": "photos/55.jpg",
         "date": "2022-09"
+      },
+      {
+        "url": "photos/55_2026-12.jpg",
+        "date": "2026-12"
       }
     ],
     "images": []
@@ -1582,6 +1586,10 @@
       {
         "url": "photos/59.jpg",
         "date": "2022-09"
+      },
+      {
+        "url": "photos/59_2026-12.jpg",
+        "date": "2026-12"
       }
     ],
     "images": []
@@ -2464,6 +2472,10 @@
       {
         "url": "photos/92.jpg",
         "date": "2025-03"
+      },
+      {
+        "url": "photos/92_2026-12.jpg",
+        "date": "2026-12"
       }
     ],
     "images": []
@@ -2596,6 +2608,10 @@
       {
         "url": "photos/97.jpg",
         "date": "2026-05"
+      },
+      {
+        "url": "photos/97_2026-12.jpg",
+        "date": "2026-12"
       }
     ],
     "images": []
@@ -2887,6 +2903,10 @@
       {
         "url": "photos/108.jpg",
         "date": "2026-04"
+      },
+      {
+        "url": "photos/108_2026-12.jpg",
+        "date": "2026-12"
       }
     ],
     "images": []
@@ -3074,6 +3094,10 @@
       {
         "url": "photos/115.jpg",
         "date": "2025-03"
+      },
+      {
+        "url": "photos/115_2026-12.jpg",
+        "date": "2026-12"
       }
     ],
     "images": []
@@ -3259,6 +3283,10 @@
       {
         "url": "photos/122.jpg",
         "date": "2025-03"
+      },
+      {
+        "url": "photos/122_2026-12.jpg",
+        "date": "2026-12"
       }
     ],
     "images": []
@@ -3310,6 +3338,10 @@
       {
         "url": "photos/124.jpg",
         "date": "2025-03"
+      },
+      {
+        "url": "photos/124_2026-12.jpg",
+        "date": "2026-12"
       }
     ],
     "images": []
@@ -3893,30 +3925,6 @@
       {
         "url": "photos/146.jpg",
         "date": "2026-05"
-      }
-    ],
-    "images": []
-  },
-  {
-    "id": 147,
-    "name": "x Pachyveria 'Clavifolia'",
-    "zh": "棒叶厚叶石莲 / 宝冠（待确认）",
-    "family": "Crassulaceae",
-    "genus": "Pachyveria",
-    "nativeRange": "园艺杂交种",
-    "status": "Guessed",
-    "rarity": 2,
-    "minTemp": -2,
-    "maxTemp": 34,
-    "winterWaterStop": false,
-    "rainHardy": false,
-    "season": "spring-autumn",
-    "light": "full-sun",
-    "careTip": "全日照或南/西窗强光（强光与低温温差可促出标志性的粉橙红晕与厚白粉，勿擦拭叶粉），50%+ 高颗粒排水土；干土可耐短时轻霜，强寒潮（≤-2°C）前入室，冬季 3–4 周干透少水、忌叶心积水。",
-    "myPhotos": [
-      {
-        "url": "photos/147.jpg",
-        "date": "2026-12"
       }
     ],
     "images": []
