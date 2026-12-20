@@ -2862,6 +2862,37 @@
     ]
   },
   {
+    "id": 97,
+    "name": "Monilaria moniliformis",
+    "family": "Aizoaceae",
+    "genus": "Monilaria",
+    "origins": [
+      "ZA"
+    ],
+    "status": "Confirmed",
+    "rarity": 3,
+    "dead": true,
+    "minTemp": 2,
+    "maxTemp": 30,
+    "winterWaterStop": false,
+    "rainHardy": false,
+    "season": "winter",
+    "light": "full-sun",
+    "traits": [
+      "conophytum-sheath"
+    ],
+    "myPhotos": [
+      {
+        "url": "photos/97.jpg",
+        "date": "2023-11"
+      }
+    ],
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/333402506/large.jpg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/166784390/large.jpeg"
+    ]
+  },
+  {
     "id": 98,
     "name": "Astrophytum myriostigma",
     "family": "Cactaceae",
@@ -4322,6 +4353,37 @@
       }
     ],
     "images": []
+  },
+  {
+    "id": 147,
+    "name": "Braunsia maximiliani (syn. Echinus maximiliani)",
+    "family": "Aizoaceae",
+    "genus": "Braunsia",
+    "origins": [
+      "ZA"
+    ],
+    "status": "Confirmed",
+    "rarity": 2,
+    "dead": true,
+    "minTemp": 0,
+    "maxTemp": 34,
+    "winterWaterStop": false,
+    "rainHardy": false,
+    "season": "spring-autumn",
+    "light": "full-sun",
+    "traits": [
+      "hanging-fragile"
+    ],
+    "myPhotos": [
+      {
+        "url": "photos/147.jpg",
+        "date": "2023-11"
+      }
+    ],
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/151771783/large.jpeg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/157417814/large.jpeg"
+    ]
   },
   {
     "id": 148,

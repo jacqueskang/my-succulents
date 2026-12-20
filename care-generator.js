@@ -88,7 +88,7 @@
 
   function getSubstrateKey(plant) {
     if (plant?.genus === 'Schlumbergera') return 'epiphyte';
-    if (['Lithops', 'Conophytum', 'Titanopsis', 'Fenestraria'].includes(plant?.genus)) {
+    if (['Lithops', 'Conophytum', 'Titanopsis', 'Fenestraria', 'Monilaria'].includes(plant?.genus)) {
       return 'mineral-80';
     }
     if (plant?.family === 'Cactaceae' || ['Agave', 'Euphorbia', 'Astrophytum'].includes(plant?.genus)) {
