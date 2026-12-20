@@ -4710,5 +4710,96 @@
       "https://inaturalist-open-data.s3.amazonaws.com/photos/602787428/large.jpg",
       "https://static.inaturalist.org/photos/54278581/large.jpeg"
     ]
+  },
+  {
+    "id": 159,
+    "name": "Echeveria agavoides 'Casio'",
+    "family": "Crassulaceae",
+    "genus": "Echeveria",
+    "origins": [
+      "MX",
+      "cultivar"
+    ],
+    "status": "Confirmed",
+    "rarity": 3,
+    "dead": true,
+    "minTemp": -2,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "rainHardy": false,
+    "season": "spring-autumn",
+    "light": "full-sun",
+    "traits": [
+      "no-rosette-water"
+    ],
+    "myPhotos": [
+      {
+        "url": "photos/159.jpg",
+        "date": "2023-11"
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": 160,
+    "name": "Pleiospilos nelii 'Royal Flush'",
+    "family": "Aizoaceae",
+    "genus": "Pleiospilos",
+    "origins": [
+      "ZA",
+      "cultivar"
+    ],
+    "status": "Confirmed",
+    "rarity": 3,
+    "dead": true,
+    "minTemp": 0,
+    "maxTemp": 35,
+    "winterWaterStop": true,
+    "rainHardy": false,
+    "season": "spring-autumn",
+    "light": "full-sun",
+    "traits": [
+      "lithops-split"
+    ],
+    "myPhotos": [
+      {
+        "url": "photos/160.jpg",
+        "date": "2023-11"
+      }
+    ],
+    "images": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Pleiospilos_nelii_%27Royal_Flush%27.jpg/960px-Pleiospilos_nelii_%27Royal_Flush%27.jpg"
+    ]
+  },
+  {
+    "id": 161,
+    "name": "Conophytum calculus",
+    "family": "Aizoaceae",
+    "genus": "Conophytum",
+    "origins": [
+      "ZA"
+    ],
+    "status": "Confirmed",
+    "rarity": 4,
+    "dead": true,
+    "minTemp": 2,
+    "maxTemp": 32,
+    "winterWaterStop": false,
+    "rainHardy": false,
+    "season": "winter",
+    "light": "full-sun",
+    "traits": [
+      "conophytum-sheath"
+    ],
+    "myPhotos": [
+      {
+        "url": "photos/161.jpg",
+        "date": "2023-11"
+      }
+    ],
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/152074298/large.jpg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/33479182/large.jpeg"
+    ]
   }
 ]
