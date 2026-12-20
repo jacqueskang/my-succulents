@@ -2,26 +2,42 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
-const vm = require('node:vm');
+const CareGenerator = require('../care-generator.js');
 
 const ROOT = path.resolve(__dirname, '..');
 const PLANTS_PATH = path.join(ROOT, 'plants.json');
-const APP_JS_PATH = path.join(ROOT, 'app.js');
+const LOCALES_DIR = path.join(ROOT, 'locales');
 const PHOTOS_DIR = path.join(ROOT, 'photos');
 const THUMBS_DIR = path.join(PHOTOS_DIR, 'thumbs');
 
 const VALID_STATUS = new Set(['Confirmed', 'Guessed', 'Unknown']);
 const VALID_SEASON = new Set(['winter', 'summer', 'spring-autumn']);
 const VALID_LIGHT = new Set(['full-sun', 'bright-direct', 'bright-indirect']);
+const DEPRECATED_PLANT_FIELDS = ['temperatureSources', 'zh', 'nativeRange', 'careTip'];
+const LOCALE_SKIP_TOP = new Set(['families', 'genera', 'names']);
 const PHOTO_URL_RE = /^photos\/([^/]+)\.(jpe?g|png)$/i;
 const DATE_RE = /^\d{4}-\d{2}$/;
 
-function extractObjectMap(source, constName) {
-  const match = source.match(new RegExp(`const ${constName} = (\\{[\\s\\S]*?\\});`));
-  if (!match) {
-    throw new Error(`Could not locate ${constName} in app.js`);
+function isPlainObject(v) {
+  return Boolean(v && typeof v === 'object' && !Array.isArray(v));
+}
+
+function collectSharedKeys(obj, prefix = '', out = new Set()) {
+  for (const [k, v] of Object.entries(obj)) {
+    if (!prefix && LOCALE_SKIP_TOP.has(k)) continue;
+    const full = prefix ? `${prefix}.${k}` : k;
+    if (isPlainObject(v)) {
+      collectSharedKeys(v, full, out);
+    } else {
+      out.add(full);
+    }
   }
-  return vm.runInNewContext(`(${match[1]})`);
+  return out;
+}
+
+function isPluralSibling(key, keySet) {
+  const m = /^(.*)_(one|other)$/.exec(key);
+  return Boolean(m && keySet.has(m[1]));
 }
 
 function main() {
@@ -35,9 +51,44 @@ function main() {
     throw new Error('plants.json must be a non-empty array');
   }
 
-  const appJs = fs.readFileSync(APP_JS_PATH, 'utf8');
-  const FAMILY_ZH = extractObjectMap(appJs, 'FAMILY_ZH');
-  const GENUS_ZH = extractObjectMap(appJs, 'GENUS_ZH');
+  const locales = {};
+  for (const lng of ['zh', 'fr', 'en']) {
+    const locPath = path.join(LOCALES_DIR, `${lng}.json`);
+    if (!fs.existsSync(locPath)) {
+      errors.push(`Missing locale file: locales/${lng}.json`);
+      continue;
+    }
+    locales[lng] = JSON.parse(fs.readFileSync(locPath, 'utf8'));
+  }
+
+  const zhLocale = locales.zh || {};
+  const FAMILY_ZH = zhLocale.families || {};
+  const GENUS_ZH = zhLocale.genera || {};
+  const ORIGINS_MAP = zhLocale.origins || {};
+  const ORIGIN_SUBS = zhLocale.originSubs || {};
+  const TRAITS_MAP = zhLocale.traits || {};
+
+  // Check recursive key parity across zh, fr, en for all shared sections
+  if (locales.zh && locales.fr && locales.en) {
+    const keySets = {
+      zh: collectSharedKeys(locales.zh),
+      fr: collectSharedKeys(locales.fr),
+      en: collectSharedKeys(locales.en)
+    };
+    const baseKeys = keySets.zh;
+    for (const lng of ['fr', 'en']) {
+      for (const k of baseKeys) {
+        if (!keySets[lng].has(k)) {
+          errors.push(`locales/${lng}.json missing key "${k}"`);
+        }
+      }
+      for (const k of keySets[lng]) {
+        if (!baseKeys.has(k) && !isPluralSibling(k, keySets[lng])) {
+          errors.push(`locales/${lng}.json has extra key "${k}" not in locales/zh.json`);
+        }
+      }
+    }
+  }
 
   const seenIds = new Set();
   const referencedPhotos = new Set();
@@ -83,16 +134,54 @@ function main() {
       errors.push(`${tag}: rarity must be integer 1..5 or null`);
     }
 
-    if ('temperatureSources' in p) {
-      errors.push(`${tag}: deprecated field temperatureSources must not be present`);
+    for (const field of DEPRECATED_PLANT_FIELDS) {
+      if (field in p) {
+        errors.push(`${tag}: deprecated/duplicated field "${field}" must not be present in plants.json`);
+      }
+    }
+
+    if (!Array.isArray(p.origins) || p.origins.length === 0) {
+      errors.push(`${tag}: origins must be a non-empty array`);
+    } else {
+      for (const code of p.origins) {
+        if (!CareGenerator.isValidIsoRegion(code) && !ORIGINS_MAP[code]) {
+          errors.push(`${tag}: unknown origin code "${code}"`);
+        }
+      }
+    }
+
+    if (p.originSub !== undefined && p.originSub !== null && !ORIGIN_SUBS[p.originSub]) {
+      errors.push(`${tag}: unknown originSub "${p.originSub}"`);
+    }
+
+    if (p.traits !== undefined) {
+      if (!Array.isArray(p.traits)) {
+        errors.push(`${tag}: traits must be an array`);
+      } else {
+        const seenTraits = new Set();
+        for (const tr of p.traits) {
+          if (!TRAITS_MAP[tr]) {
+            errors.push(`${tag}: unknown trait "${tr}"`);
+          }
+          if (seenTraits.has(tr)) {
+            errors.push(`${tag}: duplicate trait "${tr}"`);
+          }
+          seenTraits.add(tr);
+        }
+      }
     }
 
     if (p.family && !FAMILY_ZH[p.family]) {
-      errors.push(`${tag}: family "${p.family}" missing from FAMILY_ZH in app.js`);
+      errors.push(`${tag}: family "${p.family}" missing from locales/zh.json families`);
     }
 
     if (p.genus && !GENUS_ZH[p.genus]) {
-      errors.push(`${tag}: genus "${p.genus}" missing from GENUS_ZH in app.js`);
+      errors.push(`${tag}: genus "${p.genus}" missing from locales/zh.json genera`);
+    }
+
+    const zhName = zhLocale.names?.[String(p.id)];
+    if (typeof zhName !== 'string' || !zhName.trim()) {
+      errors.push(`${tag}: missing Chinese common name in locales/zh.json names["${p.id}"]`);
     }
 
     if (!Array.isArray(p.myPhotos)) {
@@ -135,6 +224,17 @@ function main() {
     }
   }
 
+  // Validate every name entry in locales/{zh,fr,en}.json references an existing plant id
+  for (const [lng, loc] of Object.entries(locales)) {
+    const names = loc?.names || {};
+    for (const idStr of Object.keys(names)) {
+      const id = Number(idStr);
+      if (!seenIds.has(id)) {
+        errors.push(`locales/${lng}.json names["${idStr}"] does not match any plant id in plants.json`);
+      }
+    }
+  }
+
   // Check for orphaned source photos or orphaned thumbnails
   if (fs.existsSync(PHOTOS_DIR)) {
     const photoFiles = fs.readdirSync(PHOTOS_DIR, { withFileTypes: true })
@@ -169,7 +269,7 @@ function main() {
     process.exit(1);
   }
 
-  console.log(`Validation passed: ${plants.length} plants, ${referencedPhotos.size} local photos & thumbnails verified.`);
+  console.log(`Validation passed: ${plants.length} plants, ${referencedPhotos.size} local photos & thumbnails, 3 locale packs verified.`);
 }
 
 main();

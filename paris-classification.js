@@ -56,12 +56,24 @@ function classifyParis(input) {
   return 'warm-indoor';
 }
 
-function getMeta(tier, plant) {
+function getMeta(tier, plant, localeParis) {
   const base = TIERS[tier];
   if (!base) return null;
-  const meta = { ...base };
+  const localized = localeParis && localeParis[tier];
+  const meta = localized
+    ? {
+        ...base,
+        label: localized.label || base.label,
+        mdLabel: localized.mdLabel || base.mdLabel,
+        chipLabel: localized.chipLabel || base.chipLabel,
+        tip: localized.tip || base.tip,
+        searchTerms: localized.searchTerms || base.searchTerms,
+        cssClass: base.cssClass
+      }
+    : { ...base };
   if ((tier === 'shelter' || tier === 'frost-buffer') && plant?.season === 'winter') {
-    meta.tip += '；冬型种冬季浇水后 3 天内注意防冻';
+    const suffix = (localeParis && localeParis.winterFreezeSuffix) || '；冬型种冬季浇水后 3 天内注意防冻';
+    meta.tip += suffix;
   }
   return meta;
 }

@@ -2,10 +2,12 @@
   {
     "id": 1,
     "name": "Delosperma cooperi",
-    "zh": "露子花 / 紫花日中花",
     "family": "Aizoaceae",
     "genus": "Delosperma",
-    "nativeRange": "南非、莱索托",
+    "origins": [
+      "ZA",
+      "LS"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": -15,
@@ -14,7 +16,6 @@
     "rainHardy": true,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照（每日6–8小时直射光），使用疏松砂质或碎石高排水介质；耐旱耐热（38°C+），但极怕低温潮湿积水，冬季露养不需浇水且须防涝，盆栽防雨极少给水（仅叶片明显发皱时少量补水），生长期干透浇透、少施肥。",
     "myPhotos": [
       {
         "url": "photos/1.jpg",
@@ -29,10 +30,11 @@
   {
     "id": 2,
     "name": "Sedum palmeri",
-    "zh": "薄化妆",
     "family": "Crassulaceae",
     "genus": "Sedum",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": -15,
@@ -41,7 +43,6 @@
     "rainHardy": true,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照至半阴（每日至少6小时直射光可促成红粉冬色），高颗粒排水介质；耐寒耐热，冬季露养忌冻土积水，盆栽防雨极少给水，生长期干透浇透、少施肥。",
     "myPhotos": [
       {
         "url": "photos/2.jpg",
@@ -56,10 +57,11 @@
   {
     "id": 3,
     "name": "Crassula perforata",
-    "zh": "星乙女 / 钱串景天",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 0,
@@ -68,7 +70,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照至明亮半阴（每日约6小时光照保持紧凑并出粉红叶缘），夏季避正午暴晒；用疏松颗粒土，生长期干透浇透，冬季半休眠大幅减水、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/3.jpg",
@@ -83,10 +84,11 @@
   {
     "id": 4,
     "name": "Sedum stahlii",
-    "zh": "珊瑚珠",
     "family": "Crassulaceae",
     "genus": "Sedum",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 0,
@@ -95,7 +97,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照（室内放南窗防徒长），疏松贫瘠颗粒土；不耐霜冻，冬季入室并大幅减水（严禁冷湿积水），叶易脱落可叶插繁殖。",
+    "traits": [
+      "hanging-fragile"
+    ],
     "myPhotos": [
       {
         "url": "photos/4.jpg",
@@ -110,10 +114,12 @@
   {
     "id": 5,
     "name": "Crassula ovata 'Obliqua'",
-    "zh": "斜叶玉树 / 斜叶花月",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非、莫桑比克",
+    "origins": [
+      "ZA",
+      "MZ"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 0,
@@ -122,7 +128,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照至半阴（每日4–6小时直射光可出红边），疏松颗粒多肉土；0°C 前入室放明亮窗台，冬季大幅减水、停肥，忌低温潮湿烂根。",
     "myPhotos": [
       {
         "url": "photos/5.jpg",
@@ -140,10 +145,11 @@
   {
     "id": 6,
     "name": "Sedum commixtum",
-    "zh": "杂景天",
     "family": "Crassulaceae",
     "genus": "Sedum",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "dead": true,
@@ -153,7 +159,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照至半阴（强光下呈蓝粉并带粉紫红叶尖），夏季避正午烈日；高颗粒透水土（50%+颗粒），-2°C 前入室放明亮处，冬季每月仅少许给水、严禁冷湿积水。",
     "myPhotos": [
       {
         "url": "photos/6.jpg",
@@ -168,10 +173,11 @@
   {
     "id": 7,
     "name": "Sedum lucidum obesum",
-    "zh": "肥叶景天 / 胖叶景天",
     "family": "Crassulaceae",
     "genus": "Sedum",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 0,
@@ -180,7 +186,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照至半阴（强光可使油亮肥叶泛红褐），高颗粒排水介质；0°C 前入室放南窗防徒长，冬季大幅减水、忌向叶心及冷湿介质淋水。",
     "myPhotos": [
       {
         "url": "photos/7.jpg",
@@ -195,10 +200,11 @@
   {
     "id": 8,
     "name": "Haworthiopsis attenuata",
-    "zh": "条纹十二卷",
     "family": "Asphodelaceae",
     "genus": "Haworthiopsis",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 2,
@@ -207,7 +213,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光（耐半阴，忌夏季强光直晒），疏松高颗粒多肉土；冬季入室保暖（宜>5–10°C），生长期干透浇透，冬季 3–6 周少水一次、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/8.jpg",
@@ -222,10 +227,11 @@
   {
     "id": 9,
     "name": "Kalanchoe daigremontiana",
-    "zh": "落地生根 / 宽叶不死鸟",
     "family": "Crassulaceae",
     "genus": "Kalanchoe",
-    "nativeRange": "马达加斯加",
+    "origins": [
+      "MG"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 5,
@@ -234,7 +240,10 @@
     "rainHardy": false,
     "season": "summer",
     "light": "bright-direct",
-    "careTip": "明亮光照带直射光（南/东/西窗），疏松排水土；不耐寒（宜≥10°C，最低 5°C），冬季 3–5 周干透再少水、停肥防黑腐；全株含强心苷对猫狗及人有毒。",
+    "traits": [
+      "toxic-pet",
+      "plantlets-self-sow"
+    ],
     "myPhotos": [
       {
         "url": "photos/9.jpg",
@@ -249,10 +258,11 @@
   {
     "id": 10,
     "name": "Echeveria albicans",
-    "zh": "白月影",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "dead": true,
@@ -262,7 +272,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照（室内放南窗防徒长），夏季高温遮阴通风；用高颗粒土，冬季 3–6 周待底叶微皱再浇并及时排空积水、严禁叶心积水、停肥。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/10.jpg",
@@ -277,10 +289,12 @@
   {
     "id": 11,
     "name": "Pachyphytum ‘Chiseled Stone’",
-    "zh": "千代田之松",
     "family": "Crassulaceae",
     "genus": "Pachyphytum",
-    "nativeRange": "墨西哥（园艺栽培品种）",
+    "origins": [
+      "MX",
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -2,
@@ -289,7 +303,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照至明亮光照（室内放南/西窗防徒长），高颗粒排水土；干透再浇且勿淋叶心（易伤白粉），冬季入室约 3–4 周待底叶微皱少许给水。",
+    "traits": [
+      "farina"
+    ],
     "myPhotos": [
       {
         "url": "photos/11.jpg",
@@ -304,10 +320,11 @@
   {
     "id": 12,
     "name": "Echeveria multicaulis",
-    "zh": "多茎莲 / 铜壶",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "dead": true,
@@ -317,7 +334,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "明亮光照（室内放南窗防徒长），疏松多肉颗粒土；0°C 前入室，冬季每 4–6 周少水一次、排空积水并停肥，忌冷湿烂根。",
     "myPhotos": [
       {
         "url": "photos/12.jpg",
@@ -332,10 +348,11 @@
   {
     "id": 13,
     "name": "Echeveria runyonii 'Topsy Turvy'",
-    "zh": "特玉莲",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -2,
@@ -344,7 +361,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照（室内放南窗防徒长），高颗粒透水土；冬季入室每月最多少水一次（低温环境保持干土），严禁水留在匙状叶心引发黑腐。",
     "myPhotos": [
       {
         "url": "photos/13.jpg",
@@ -359,10 +375,11 @@
   {
     "id": 14,
     "name": "Schlumbergera truncata",
-    "zh": "蟹爪兰",
     "family": "Cactaceae",
     "genus": "Schlumbergera",
-    "nativeRange": "巴西",
+    "origins": [
+      "BR"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 10,
@@ -371,7 +388,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光（忌夏季强光暴晒），疏松透气腐殖颗粒土；秋冬孕蕾开花期保持介质微润防掉蕾（不可断水），花后短暂控水休整，忌低温冷风。",
+    "traits": [
+      "epiphyte-budding"
+    ],
     "myPhotos": [
       {
         "url": "photos/14.jpg",
@@ -386,10 +405,11 @@
   {
     "id": 15,
     "name": "Cotyledon tomentosa",
-    "zh": "熊童子",
     "family": "Crassulaceae",
     "genus": "Cotyledon",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 2,
@@ -398,7 +418,9 @@
     "rainHardy": false,
     "season": "winter",
     "light": "bright-direct",
-    "careTip": "冬型种（秋冬春生长、盛夏休眠期严格控水通风防闷烂），明亮光照带柔和直射光，高颗粒透水土；冬季入室放南/东窗，3–4 周待叶片微皱再少水，切忌水滴留叶面防黑斑。",
+    "traits": [
+      "furry"
+    ],
     "myPhotos": [
       {
         "url": "photos/15.jpg",
@@ -413,10 +435,11 @@
   {
     "id": 16,
     "name": "Curio rowleyanus",
-    "zh": "佛珠 / 情人泪",
     "family": "Asteraceae",
     "genus": "Curio",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 5,
@@ -425,7 +448,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光或柔和日照（南/东/西窗，忌强光直晒和冷风直吹），疏松透气土；生长期干透浇透，冬季 3–4 周待土全干后少水、停肥防烂根。",
+    "traits": [
+      "hanging-fragile"
+    ],
     "myPhotos": [
       {
         "url": "photos/16.jpg",
@@ -440,10 +465,11 @@
   {
     "id": 17,
     "name": "Curio repens",
-    "zh": "蓝松 / 蓝粉笔",
     "family": "Asteraceae",
     "genus": "Curio",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 0,
@@ -452,7 +478,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或强明亮光（保持标志性蓝白粉霜），高颗粒透水土；0°C 前入室，冬季每月少水一次、干透再浇且停肥，忌冷湿积水。",
+    "traits": [
+      "farina"
+    ],
     "myPhotos": [
       {
         "url": "photos/17.jpg",
@@ -467,10 +495,11 @@
   {
     "id": 18,
     "name": "Aeonium haworthii 'Kiwi'",
-    "zh": "夕映（法师）",
     "family": "Crassulaceae",
     "genus": "Aeonium",
-    "nativeRange": "西班牙",
+    "origins": [
+      "ES"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 0,
@@ -479,7 +508,6 @@
     "rainHardy": false,
     "season": "winter",
     "light": "full-sun",
-    "careTip": "冬型种（秋冬春生长、盛夏半休眠），全日照至半阴（夏季避高温暴晒）；冬季放明亮窗台，表土干约 3cm 即浇透（若环境阴冷再控水）。",
     "myPhotos": [
       {
         "url": "photos/18.jpg",
@@ -494,10 +522,13 @@
   {
     "id": 19,
     "name": "Crassula schimperi ssp. phyturus",
-    "zh": "鱼尾青锁龙",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "非洲、阿拉伯半岛、南亚",
+    "origins": [
+      "region:africa",
+      "region:arabian-peninsula",
+      "region:south-asia"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 0,
@@ -506,7 +537,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-direct",
-    "careTip": "明亮散射光或柔和晨光（避夏季午后烈日），高颗粒多肉土；冬季入室保暖，待介质完全干透后再极少给水、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/19.jpg",
@@ -521,10 +551,11 @@
   {
     "id": 20,
     "name": "Sedum treleasei",
-    "zh": "天使之泪",
     "family": "Crassulaceae",
     "genus": "Sedum",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -2,
@@ -533,7 +564,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照（室内放南窗防徒长），高颗粒排水土；-2°C 前入室，冬季每 4–6 周或待底叶微皱再少水，严禁冷湿积水。",
     "myPhotos": [
       {
         "url": "photos/20.jpg",
@@ -548,10 +578,12 @@
   {
     "id": 21,
     "name": "Crassula brevifolia",
-    "zh": "短叶青锁龙",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非、纳米比亚",
+    "origins": [
+      "ZA",
+      "NA"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 0,
@@ -560,7 +592,6 @@
     "rainHardy": false,
     "season": "winter",
     "light": "bright-direct",
-    "careTip": "冬型种（秋冬春生长、盛夏休眠期控水防闷烂），明亮光照（防徒长），高颗粒多肉土；冬季入室保暖（宜 ≥4–7°C），3–4 周待土完全干透再少水、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/21.jpg",
@@ -575,10 +606,11 @@
   {
     "id": 22,
     "name": "Sedeveria 'Letizia'",
-    "zh": "蒂亚",
     "family": "Crassulaceae",
     "genus": "Sedeveria",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "dead": true,
@@ -588,7 +620,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照（凉爽强光下叶缘至全株变火红），高颗粒透水土；-2°C 前入室放南/西窗，冬季 3–4 周少水一次、忌冷湿积水。",
     "myPhotos": [
       {
         "url": "photos/22.jpg",
@@ -603,10 +634,11 @@
   {
     "id": 23,
     "name": "Crassula perforata 'Conjuncta'",
-    "zh": "南十字星 / 博星",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 0,
@@ -615,7 +647,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "明亮至全日照（4–6 小时光照维持紧凑叠叶和红边），高颗粒排水土；5°C 前入室，冬季 3–4 周干透再少水、忌冷湿积水。",
     "myPhotos": [
       {
         "url": "photos/23.jpg",
@@ -627,10 +658,11 @@
   {
     "id": 24,
     "name": "Cotyledon pendens",
-    "zh": "悬垂银波锦 / 吊钟银波锦",
     "family": "Crassulaceae",
     "genus": "Cotyledon",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 2,
@@ -639,7 +671,10 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-direct",
-    "careTip": "吊盆垂挂养护，明亮直射光（4–6 小时保留白粉和红边），高颗粒排水土；冬季入室减水，待厚叶微皱再浇、忌托盘积水。",
+    "traits": [
+      "hanging-fragile",
+      "farina"
+    ],
     "myPhotos": [
       {
         "url": "photos/24.jpg",
@@ -654,10 +689,11 @@
   {
     "id": 25,
     "name": "Pachyphytum oviferum",
-    "zh": "星美人 / 桃美人",
     "family": "Crassulaceae",
     "genus": "Pachyphytum",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 0,
@@ -666,7 +702,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南/西窗强光（50%+颗粒土），浇水只浇土面切勿淋叶面或擦碰白粉；冬季入室极少给水（低温处保持近乎干燥）。",
+    "traits": [
+      "farina"
+    ],
     "myPhotos": [
       {
         "url": "photos/25.jpg",
@@ -681,10 +719,11 @@
   {
     "id": 26,
     "name": "Haworthia cymbiformis",
-    "zh": "宝草",
     "family": "Asphodelaceae",
     "genus": "Haworthia",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": -2,
@@ -693,7 +732,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光（东/西窗，忌强光直晒），高颗粒排水土；巴黎阳台避雨处实测可耐短时 -2°C，仍建议防雨/入室过冬，约每月少水一次（低温处近断水）、忌叶心及托盘积水。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/26.jpg",
@@ -708,10 +749,15 @@
   {
     "id": 27,
     "name": "Euphorbia trigona",
-    "zh": "彩云阁",
     "family": "Euphorbiaceae",
     "genus": "Euphorbia",
-    "nativeRange": "安哥拉、刚果（布）、刚果（金）、加蓬、马拉维",
+    "origins": [
+      "AO",
+      "CG",
+      "CD",
+      "GA",
+      "MW"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 10,
@@ -720,7 +766,9 @@
     "rainHardy": false,
     "season": "summer",
     "light": "bright-direct",
-    "careTip": "明亮直射光（南/西窗每日约 6 小时），疏松仙人掌颗粒土；10°C 前入室，冷凉房冬季休眠彻底断水防烂根、停肥；白色乳汁有毒刺激皮肤眼睛，修剪需戴手套。",
+    "traits": [
+      "toxic-sap"
+    ],
     "myPhotos": [
       {
         "url": "photos/27.jpg",
@@ -735,10 +783,11 @@
   {
     "id": 28,
     "name": "Crassula arborescens ssp. 'Blue Bird'",
-    "zh": "蓝鸟玉树 / 波叶银杏木",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 0,
@@ -747,7 +796,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-direct",
-    "careTip": "明亮直射光维持蓝灰白粉和紧凑株型，高颗粒透水土；冬季入室大幅减水（低温下约每月一次），冷凉冬季条件成熟时冬末春初可开星形白粉小花。",
     "myPhotos": [
       {
         "url": "photos/28.jpg",
@@ -763,10 +811,11 @@
   {
     "id": 29,
     "name": "Crassula tetragona",
-    "zh": "方茎青锁龙 / 迷你松",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 0,
@@ -775,7 +824,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照至明亮光，高颗粒排水土；0°C 前入室，暖气房 3–4 周少水一次，冷凉室可近乎断水，忌托盘积水烂根。",
     "myPhotos": [
       {
         "url": "photos/29.jpg",
@@ -790,10 +838,12 @@
   {
     "id": 30,
     "name": "Crassula muscosa 'Polpodacea'",
-    "zh": "若绿",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非、纳米比亚",
+    "origins": [
+      "ZA",
+      "NA"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 0,
@@ -802,7 +852,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-direct",
-    "careTip": "明亮直射光（南/西窗防徒长），高颗粒排水土；冬季入室（理想 10–15°C），约每月干透后少水一次、停肥，严禁冷湿积水。",
     "myPhotos": [
       {
         "url": "photos/30.jpg",
@@ -817,10 +866,12 @@
   {
     "id": 31,
     "name": "Sedum rubrotinctum",
-    "zh": "虹之玉",
     "family": "Crassulaceae",
     "genus": "Sedum",
-    "nativeRange": "园艺杂交种（亲本原产墨西哥）",
+    "origins": [
+      "hybrid"
+    ],
+    "originSub": "mx-parents",
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": -2,
@@ -829,7 +880,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照（每日4–6小时直射光与凉爽温差可使叶尖变红），50%+颗粒透水土；冬季入室每月最多一次（或待果冻叶微皱再少水）、停肥。",
     "myPhotos": [
       {
         "url": "photos/31.jpg",
@@ -844,10 +894,12 @@
   {
     "id": 32,
     "name": "Crassula rupestris",
-    "zh": "爱星 / 岩青锁龙",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非、纳米比亚",
+    "origins": [
+      "ZA",
+      "NA"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -2,
@@ -856,7 +908,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南/西窗强光（4–6小时保持紧凑叶缘染色），高颗粒透水土；-2°C前入室，冬季 3–4 周干透少水、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/32.jpg",
@@ -871,10 +922,11 @@
   {
     "id": 33,
     "name": "Crassula socialis",
-    "zh": "群生青锁龙 / 姬星青锁龙",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "dead": true,
@@ -884,7 +936,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光或半阴（避夏季午后烈日），高颗粒多肉土；冬季入室，3–4 周干透再少水、忌托盘积水与施肥。",
     "myPhotos": [
       {
         "url": "photos/33.jpg",
@@ -899,10 +950,11 @@
   {
     "id": 34,
     "name": "Echeveria prolifica",
-    "zh": "子持白莲",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -2,
@@ -911,7 +963,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照（室内放南窗防徒长），高颗粒排水土；-2°C前入室，冬季 2–3 周干透再浇且切勿淋入紧密莲座叶心、停肥。",
     "myPhotos": [
       {
         "url": "photos/34.jpg",
@@ -926,10 +977,13 @@
   {
     "id": 35,
     "name": "Crassula ovata 'Hummel's Sunset' Variegata",
-    "zh": "落日之雁锦（黄金花月锦）",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非、莫桑比克（园艺栽培品种）",
+    "origins": [
+      "ZA",
+      "MZ",
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 2,
@@ -938,7 +992,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "强直射光维持金黄与红边锦斑（盛夏适当遮阴），高颗粒透水土；入室防冻，冬季 4–6 周干透少水、停肥。",
+    "traits": [
+      "variegated"
+    ],
     "myPhotos": [
       {
         "url": "photos/35.jpg",
@@ -954,10 +1010,11 @@
   {
     "id": 36,
     "name": "Peperomia ferreyrae",
-    "zh": "开心豆椒草 / 塔椒草",
     "family": "Piperaceae",
     "genus": "Peperomia",
-    "nativeRange": "秘鲁",
+    "origins": [
+      "PE"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "dead": true,
@@ -967,7 +1024,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光（东/西窗，忌强光直晒与冷风直吹），疏松排水土；不耐寒（≥10°C），冬季 3–4 周待土全干再少水、停肥。",
     "myPhotos": [
       {
         "url": "photos/36.jpg",
@@ -982,10 +1038,11 @@
   {
     "id": 37,
     "name": "Haworthiopsis attenuata",
-    "zh": "条纹十二卷",
     "family": "Asphodelaceae",
     "genus": "Haworthiopsis",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 2,
@@ -994,7 +1051,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光（东/西窗，忌烈日直晒），高颗粒多肉土；冬季入室（宜≥5–10°C），3–5 周待土全干再少水、忌叶心积水。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/37.jpg",
@@ -1009,10 +1068,12 @@
   {
     "id": 38,
     "name": "Gasteria 'Little Warty' (or Gasteria bicolor)",
-    "zh": "卧牛（小疣卧牛 / 恐龙掌）",
     "family": "Asphodelaceae",
     "genus": "Gasteria",
-    "nativeRange": "南非（园艺栽培品种）",
+    "origins": [
+      "ZA",
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 2,
@@ -1021,7 +1082,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光或柔和晨光（忌强光灼伤），高颗粒多肉土；冬季入室（宜 10–15°C），约每月干透少水一次、忌叶心积水。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/38.jpg",
@@ -1036,10 +1099,14 @@
   {
     "id": 39,
     "name": "Portulacaria afra",
-    "zh": "金枝玉叶",
     "family": "Didiereaceae",
     "genus": "Portulacaria",
-    "nativeRange": "南非、斯威士兰、莫桑比克、肯尼亚",
+    "origins": [
+      "ZA",
+      "SZ",
+      "MZ",
+      "KE"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 2,
@@ -1048,7 +1115,6 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照至明亮光（室内放南/西窗），高颗粒排水土；4°C前入室，冬季约每月少水一次防干瘪、停肥，耐修剪造型。",
     "myPhotos": [
       {
         "url": "photos/39.jpg",
@@ -1063,10 +1129,11 @@
   {
     "id": 40,
     "name": "Crassula 'Springtime'",
-    "zh": "春之梦 / 春之奇迹",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 0,
@@ -1075,7 +1142,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-direct",
-    "careTip": "明亮光照（南/东窗助冬末春初开粉花），高颗粒排水土；入室保暖（宜 ≥5–10°C），冬季 3–4 周待厚叶微皱再少水、停肥。",
     "myPhotos": [
       {
         "url": "photos/40.jpg",
@@ -1090,10 +1156,11 @@
   {
     "id": 41,
     "name": "x Gasteraloe 'Flow'",
-    "zh": "鲨鱼掌芦荟（流光）",
     "family": "Asphodelaceae",
     "genus": "Gasteraloe",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 0,
@@ -1102,7 +1169,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光或柔和晨光（较耐半阴，忌烈日晒伤），高颗粒土；冬季入室（宜 ≥10°C），约每月待土全干少水一次、忌高湿闷热。",
     "myPhotos": [
       {
         "url": "photos/41.jpg",
@@ -1117,10 +1183,11 @@
   {
     "id": 42,
     "name": "Echeveria 'Perle von Nürnberg'",
-    "zh": "紫珍珠（纽伦堡珍珠）",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 0,
@@ -1129,7 +1196,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "强直射光（南/西窗防徒长褪色），高颗粒透水土；0°C前入室，冬季 4–6 周干透再浇且严禁水留叶心。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/42.jpg",
@@ -1144,10 +1213,14 @@
   {
     "id": 43,
     "name": "Portulacaria afra 'Variegata'",
-    "zh": "雅乐之舞",
     "family": "Didiereaceae",
     "genus": "Portulacaria",
-    "nativeRange": "南非、斯威士兰、莫桑比克、肯尼亚",
+    "origins": [
+      "ZA",
+      "SZ",
+      "MZ",
+      "KE"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 5,
@@ -1156,7 +1229,9 @@
     "rainHardy": false,
     "season": "summer",
     "light": "bright-direct",
-    "careTip": "比普通金枝玉叶更需强明亮光维持奶白斑锦（但避盛夏烈日灼伤锦斑），高颗粒土；5°C前入室，冬季数周少许给水、避暖气直吹。",
+    "traits": [
+      "variegated"
+    ],
     "myPhotos": [
       {
         "url": "photos/43.jpg",
@@ -1171,10 +1246,11 @@
   {
     "id": 44,
     "name": "Peperomia axillaris (or Peperomia dolabriformis)",
-    "zh": "斧叶椒草",
     "family": "Piperaceae",
     "genus": "Peperomia",
-    "nativeRange": "秘鲁",
+    "origins": [
+      "PE"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 10,
@@ -1183,7 +1259,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光（透光窗叶喜光但忌正午烈日灼伤），高颗粒排水土；10°C以上室内养护，冬季约每月干透少水一次、停肥防烂根。",
+    "traits": [
+      "window-leaf"
+    ],
     "myPhotos": [
       {
         "url": "photos/44.jpg",
@@ -1198,10 +1276,13 @@
   {
     "id": 45,
     "name": "Haworthiopsis limifolia",
-    "zh": "琉璃殿",
     "family": "Asphodelaceae",
     "genus": "Haworthiopsis",
-    "nativeRange": "南非、斯威士兰、莫桑比克",
+    "origins": [
+      "ZA",
+      "SZ",
+      "MZ"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 2,
@@ -1210,7 +1291,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光或晨光（东/西窗），高颗粒多肉土；冬季入室（宜 ≥5–10°C），约每月少水一次、忌叶心及盆底积水。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/45.jpg",
@@ -1225,10 +1308,11 @@
   {
     "id": 46,
     "name": "Echeveria pulidonis",
-    "zh": "花月夜",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -4,
@@ -1237,7 +1321,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照至明亮光（夏季热浪适当遮阴通风），高颗粒排水土；虽短时耐微霜但宜入室过冬，冬季 3–4 周少水一次、停肥。",
     "myPhotos": [
       {
         "url": "photos/46.jpg",
@@ -1252,10 +1335,14 @@
   {
     "id": 47,
     "name": "Dracaena angolensis (syn. Sansevieria cylindrica)",
-    "zh": "棒叶虎尾兰",
     "family": "Asparagaceae",
     "genus": "Dracaena",
-    "nativeRange": "安哥拉、刚果（金）、赞比亚、津巴布韦",
+    "origins": [
+      "AO",
+      "CD",
+      "ZM",
+      "ZW"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 10,
@@ -1264,7 +1351,6 @@
     "rainHardy": false,
     "season": "summer",
     "light": "bright-indirect",
-    "careTip": "耐阴也喜明亮散射光，高颗粒透气土；极怕冷湿（宜 ≥13–15°C，最低 10°C），冬季 4–8 周待盆土全干后极少给水。",
     "myPhotos": [
       {
         "url": "photos/47.jpg",
@@ -1279,10 +1365,11 @@
   {
     "id": 48,
     "name": "Sinocrassula yunnanensis",
-    "zh": "四马路 / 云南石莲",
     "family": "Crassulaceae",
     "genus": "Sinocrassula",
-    "nativeRange": "中国",
+    "origins": [
+      "CN"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "dead": true,
@@ -1292,7 +1379,10 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照至半阴（夏季 >30°C 遮阴防晒），高颗粒排水土；冬季入室防冻雨，严控浇水或低温休眠近断水、忌簇心积水；单芽开花后母芽会枯萎但侧芽延续。",
+    "traits": [
+      "monocarpic-offsets",
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/48.jpg",
@@ -1307,10 +1397,13 @@
   {
     "id": 49,
     "name": "Kalanchoe humilis",
-    "zh": "虎纹伽蓝菜 / 沙漠惊奇",
     "family": "Crassulaceae",
     "genus": "Kalanchoe",
-    "nativeRange": "马拉维、莫桑比克、坦桑尼亚",
+    "origins": [
+      "MW",
+      "MZ",
+      "TZ"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 5,
@@ -1319,7 +1412,6 @@
     "rainHardy": false,
     "season": "summer",
     "light": "bright-direct",
-    "careTip": "明亮直射光（南窗维持紫红虎纹斑），高颗粒透水土；10°C前入室，冬季半休眠约每月干透少水一次、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/49.jpg",
@@ -1334,10 +1426,12 @@
   {
     "id": 50,
     "name": "Crassula ovata 'Gollum'",
-    "zh": "吸财树 / 筒叶花月",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非、莫桑比克",
+    "origins": [
+      "ZA",
+      "MZ"
+    ],
     "status": "Guessed",
     "rarity": 1,
     "minTemp": 0,
@@ -1346,7 +1440,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照至明亮光（南/东窗维持吸盘红尖），高颗粒排水土；入室保暖（宜 ≥10°C，最低 0°C），冬季 4–6 周待土全干且叶微皱再少水、停肥。",
     "myPhotos": [
       {
         "url": "photos/50.jpg",
@@ -1361,10 +1454,11 @@
   {
     "id": 51,
     "name": "Graptopetalum paraguayense",
-    "zh": "胧月",
     "family": "Crassulaceae",
     "genus": "Graptopetalum",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": -8,
@@ -1373,7 +1467,9 @@
     "rainHardy": true,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照至明亮光（勿擦拭叶面粉霜），高颗粒排水土；耐寒且巴黎阳台可全年露养耐雨（忌盆土积水），冬季露养不需额外浇水、停肥。",
+    "traits": [
+      "farina"
+    ],
     "myPhotos": [
       {
         "url": "photos/51.jpg",
@@ -1388,10 +1484,11 @@
   {
     "id": 52,
     "name": "Crassula arborescens subsp. undulatifolia",
-    "zh": "波叶玉树 / 蓝鸟玉树",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Guessed",
     "rarity": 2,
     "dead": true,
@@ -1401,7 +1498,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "明亮直射光维持蓝灰白粉与波浪叶型，高颗粒透水土；0°C 前入室，冬季约每月干透少水一次，冷凉冬春可开星形白粉小花。",
     "myPhotos": [
       {
         "url": "photos/52.jpg",
@@ -1416,10 +1512,11 @@
   {
     "id": 53,
     "name": "x Graptoveria 'Pink Ruby'",
-    "zh": "红宝石 / 粉红宝石",
     "family": "Crassulaceae",
     "genus": "Graptoveria",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -2,
@@ -1428,7 +1525,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南/西窗强光（维持粉红紧凑莲座，盛夏适当遮阴），高颗粒土；-2°C 前入室，冬季 3–4 周待底叶微皱再少水、忌叶心积水。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/53.jpg",
@@ -1443,10 +1542,11 @@
   {
     "id": 54,
     "name": "Haworthia arachnoidea",
-    "zh": "曲水之宴 / 蛛丝十二卷",
     "family": "Asphodelaceae",
     "genus": "Haworthia",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "dead": true,
@@ -1456,7 +1556,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光（东/西窗，忌强光烈日直晒），高颗粒多肉土；冬季入室（宜≥5–10°C），3–4 周干透少水一次、忌托盘积水。",
     "myPhotos": [
       {
         "url": "photos/54.jpg",
@@ -1471,10 +1570,11 @@
   {
     "id": 55,
     "name": "x Pachyveria 'Clavifolia'",
-    "zh": "棒叶厚叶石莲 / 宝冠（待确认）",
     "family": "Crassulaceae",
     "genus": "Pachyveria",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Guessed",
     "rarity": 2,
     "minTemp": -2,
@@ -1483,7 +1583,10 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南/西窗强光（强光与低温温差可促出标志性的粉橙红晕与厚白粉，勿擦拭叶粉），50%+ 高颗粒排水土；干土可耐短时轻霜，强寒潮（≤-2°C）前入室，冬季 3–4 周干透少水、忌叶心积水。",
+    "traits": [
+      "farina",
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/55.jpg",
@@ -1499,10 +1602,13 @@
   {
     "id": 56,
     "name": "Aloe melanacantha 'Ovaljaws'",
-    "zh": "黑刺芦荟 'Ovaljaws'",
     "family": "Asphodelaceae",
     "genus": "Aloe",
-    "nativeRange": "南非、纳米比亚（园艺选育品种）",
+    "origins": [
+      "ZA",
+      "NA",
+      "selection"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 0,
@@ -1511,7 +1617,6 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照或强明亮光（充足光照使黑刺粗壮浓黑），高颗粒排水土；不耐霜冻（0°C 前入室），冬季 3–4 周干透少水、严防冷湿烂根。",
     "myPhotos": [
       {
         "url": "photos/56.jpg",
@@ -1526,10 +1631,12 @@
   {
     "id": 57,
     "name": "Crassula ovata",
-    "zh": "玉树 / 花月",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非、莫桑比克",
+    "origins": [
+      "ZA",
+      "MZ"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 0,
@@ -1538,7 +1645,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照至半阴（每日 4–6 小时直射光），疏松颗粒多肉土；0°C 前入室放明亮窗台，冬季 3–4 周干透少水、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/57.jpg",
@@ -1553,10 +1659,11 @@
   {
     "id": 58,
     "name": "x Graptoveria sp.",
-    "zh": "风车石莲属杂交种（待确认）",
     "family": "Crassulaceae",
     "genus": "Graptoveria",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Guessed",
     "rarity": 2,
     "minTemp": -2,
@@ -1565,7 +1672,10 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南/西窗强光（维持古铜粉与白粉状态），高颗粒排水土；巴黎阳台靠墙防雨可扛轻霜，强寒潮（≤-2°C）前入室，冬季 3–4 周干透少水、忌叶心积水。",
+    "traits": [
+      "farina",
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/58.jpg",
@@ -1581,10 +1691,11 @@
   {
     "id": 59,
     "name": "Sedeveria 'Blue Mist'",
-    "zh": "蓝雾景天石莲",
     "family": "Crassulaceae",
     "genus": "Sedeveria",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": -2,
@@ -1593,7 +1704,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照至明亮光（保持蓝粉与红尖），高颗粒排水土；-2°C 前入室，冬季 3–4 周干透少水、忌冷湿积水。",
     "myPhotos": [
       {
         "url": "photos/59.jpg",
@@ -1609,10 +1719,11 @@
   {
     "id": 60,
     "name": "Euphorbia cv. 'Cocklebur'",
-    "zh": "铁甲丸（苏珊娜×铁甲杂交）",
     "family": "Euphorbiaceae",
     "genus": "Euphorbia",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 5,
@@ -1621,7 +1732,10 @@
     "rainHardy": false,
     "season": "summer",
     "light": "bright-direct",
-    "careTip": "明亮直射光，50%+ 高颗粒矿物土；冬季休眠常落叶，宜 ≥10°C 入室，冷凉房彻底断水防烂根；白色乳汁有毒，操作戴手套。",
+    "traits": [
+      "winter-deciduous",
+      "toxic-sap"
+    ],
     "myPhotos": [
       {
         "url": "photos/60.jpg",
@@ -1636,10 +1750,15 @@
   {
     "id": 61,
     "name": "Aloe marlothii",
-    "zh": "鬼切芦荟（马氏芦荟 / 山地芦荟）",
     "family": "Asphodelaceae",
     "genus": "Aloe",
-    "nativeRange": "博茨瓦纳、莫桑比克、南非、斯威士兰、津巴布韦",
+    "origins": [
+      "BW",
+      "MZ",
+      "ZA",
+      "SZ",
+      "ZW"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -4,
@@ -1648,7 +1767,6 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照（促成强壮棘刺与紧凑莲座），高颗粒排水土；干土短时可耐微霜但极忌冷湿烂根，冬季入室或防雨控水（约每月极少补水防皱）。",
     "myPhotos": [
       {
         "url": "photos/61.jpg",
@@ -1663,10 +1781,11 @@
   {
     "id": 62,
     "name": "Echeveria 'Fabiola'",
-    "zh": "法比奥拉拟石莲（待确认）",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Guessed",
     "rarity": 2,
     "minTemp": -2,
@@ -1675,7 +1794,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南/西窗强光（强光与温差可促出紧凑株型与红褐色叶尖，盛夏高温略遮阴通风），高颗粒排水土；干土可耐短时轻霜，强寒潮（≤-2°C）前入室，冬季 3–4 周干透少水、严禁叶心积水。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/62.jpg",
@@ -1687,10 +1808,11 @@
   {
     "id": 63,
     "name": "Agave dragonis",
-    "zh": "龙舌兰·龙趾（龙之龙舌兰）",
     "family": "Asparagaceae",
     "genus": "Agave",
-    "nativeRange": "园艺栽培品种",
+    "origins": [
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 5,
     "minTemp": 0,
@@ -1699,7 +1821,9 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照且通风良好，高颗粒矿物土；冬季入室（5–10°C 冷凉处几乎不需浇水，15°C 以上暖气房每月最多极少补水），严禁叶心积水。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/63.jpg",
@@ -1714,10 +1838,11 @@
   {
     "id": 64,
     "name": "Agave victoriae-reginae 'Superba'",
-    "zh": "超级笹之雪（女王龙舌兰）",
     "family": "Asparagaceae",
     "genus": "Agave",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": -10,
@@ -1726,7 +1851,9 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照（室内放南/西窗），高颗粒排水土；极耐干冷但极怕冬雨湿冷，阳台需防雨遮蔽或入室，冬季每月最多一次或低温下彻底控水、忌叶心积水。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/64.jpg",
@@ -1741,10 +1868,12 @@
   {
     "id": 65,
     "name": "Cleistocactus winteri subsp. colademononis (syn. Hildewintera colademononis)",
-    "zh": "猴尾柱",
     "family": "Cactaceae",
     "genus": "Cleistocactus",
-    "nativeRange": "玻利维亚（圣克鲁斯省）",
+    "origins": [
+      "BO"
+    ],
+    "originSub": "bo-santa-cruz",
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 2,
@@ -1753,7 +1882,9 @@
     "rainHardy": false,
     "season": "summer",
     "light": "bright-direct",
-    "careTip": "吊盆垂挂、明亮直射光（盛夏适当遮阴），高颗粒仙人掌土；2°C 前入室，冬季保持 10–13°C 冷凉休眠并彻底断水，以促春夏季开花、防烂根。",
+    "traits": [
+      "hanging-fragile"
+    ],
     "myPhotos": [
       {
         "url": "photos/65.jpg",
@@ -1768,10 +1899,11 @@
   {
     "id": 66,
     "name": "Kleinia stapeliiformis (syn. Senecio stapeliiformis)",
-    "zh": "铁锡杖",
     "family": "Asteraceae",
     "genus": "Kleinia",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 2,
@@ -1780,7 +1912,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-direct",
-    "careTip": "明亮直射光（南/西窗防徒长），高颗粒透水土；不耐霜冻（宜 ≥10°C），冬季半休眠约每月少水一次防干瘪、停肥。",
     "myPhotos": [
       {
         "url": "photos/66.jpg",
@@ -1795,10 +1926,11 @@
   {
     "id": 67,
     "name": "Agave titanota 'Mini'",
-    "zh": "迷你严龙",
     "family": "Asparagaceae",
     "genus": "Agave",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 5,
     "minTemp": 0,
@@ -1807,7 +1939,6 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照且通风良好，高颗粒矿物土；0°C 前入室，冬季冷凉处几乎断水、暖气房每月最多极少补水防干根。",
     "myPhotos": [
       {
         "url": "photos/67.jpg",
@@ -1822,10 +1953,11 @@
   {
     "id": 68,
     "name": "Agave titanota 'Black & Blue' Variegata Marginata Aurea",
-    "zh": "严龙·黑蓝黄覆轮锦（BB锦）",
     "family": "Asparagaceae",
     "genus": "Agave",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 5,
     "minTemp": 2,
@@ -1834,7 +1966,9 @@
     "rainHardy": false,
     "season": "summer",
     "light": "bright-direct",
-    "careTip": "明亮直射光（锦斑品种盛夏避正午暴晒防晒伤），高颗粒矿物土；锦株比原种更怕冷湿，入室宜 ≥5–10°C，冬季几乎断水或每月极少补水。",
+    "traits": [
+      "variegated"
+    ],
     "myPhotos": [
       {
         "url": "photos/68.jpg",
@@ -1849,10 +1983,11 @@
   {
     "id": 69,
     "name": "Agave titanota 'Juggernaut'",
-    "zh": "严龙·破坏神（巨兽）",
     "family": "Asparagaceae",
     "genus": "Agave",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 0,
@@ -1861,7 +1996,9 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照且通风良好，高颗粒矿物土；0°C 前入室，冬季冷凉处几乎断水、暖气房每月最多极少补水，忌冷湿烂心。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/69.jpg",
@@ -1876,10 +2013,11 @@
   {
     "id": 70,
     "name": "Agave titanota 'Red Catweazle'",
-    "zh": "严龙·红猫",
     "family": "Asparagaceae",
     "genus": "Agave",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 0,
@@ -1888,7 +2026,9 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照且通风良好，高颗粒矿物土；0°C 前入室，冬季冷凉处几乎断水、暖气房每月最多极少补水，忌冷湿烂心。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/70.jpg",
@@ -1903,10 +2043,11 @@
   {
     "id": 71,
     "name": "Haworthia heidelbergensis 'Variegata'",
-    "zh": "海德堡寿锦",
     "family": "Asphodelaceae",
     "genus": "Haworthia",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 5,
     "minTemp": 5,
@@ -1915,7 +2056,10 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光（锦斑较娇嫩，忌强光直晒烤伤窗面），高颗粒透水土；5°C 前入室（宜 ≥10°C），冬季严寒期近断水或 3–4 周极少补水。",
+    "traits": [
+      "window-leaf",
+      "variegated"
+    ],
     "myPhotos": [
       {
         "url": "photos/71.jpg",
@@ -1930,10 +2074,11 @@
   {
     "id": 72,
     "name": "Haworthia cooperi var. venusta",
-    "zh": "冰灯玉露 / 毛玉露",
     "family": "Asphodelaceae",
     "genus": "Haworthia",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 5,
@@ -1942,7 +2087,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光（柔和晨光可使玉露窗面晶莹，忌烈日），高颗粒排水土；入室宜 ≥10°C，冬季 3–4 周干透后少量沿盆边给水、停肥。",
+    "traits": [
+      "window-leaf"
+    ],
     "myPhotos": [
       {
         "url": "photos/72.jpg",
@@ -1957,10 +2104,12 @@
   {
     "id": 73,
     "name": "Crassula ovata 'Variegata'",
-    "zh": "花月锦 / 三色花月",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非、莫桑比克",
+    "origins": [
+      "ZA",
+      "MZ"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 2,
@@ -1969,7 +2118,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-direct",
-    "careTip": "明亮直射光（维持三色锦斑，但盛夏烈日需适当遮阴防焦边），高颗粒排水土；入室宜 ≥5°C，冬季 4–6 周干透少水、停肥。",
+    "traits": [
+      "variegated"
+    ],
     "myPhotos": [
       {
         "url": "photos/73.jpg",
@@ -1984,10 +2135,11 @@
   {
     "id": 74,
     "name": "Agave isthmensis 'Ohi Raijin Shiro Nakafu'",
-    "zh": "王妃雷神白中斑",
     "family": "Asparagaceae",
     "genus": "Agave",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 2,
@@ -1996,7 +2148,9 @@
     "rainHardy": false,
     "season": "summer",
     "light": "bright-direct",
-    "careTip": "明亮直射光（中斑锦叶盛夏适当遮阴），50%+ 高颗粒排水土；不耐冷湿，入室宜 ≥5°C，冬季几乎断水或每月极少补水。",
+    "traits": [
+      "variegated"
+    ],
     "myPhotos": [
       {
         "url": "photos/74.jpg",
@@ -2011,10 +2165,16 @@
   {
     "id": 75,
     "name": "Euphorbia neriifolia f. cristata 'Variegata'",
-    "zh": "麒麟掌锦（金刚纂缀化锦）",
     "family": "Euphorbiaceae",
     "genus": "Euphorbia",
-    "nativeRange": "印度、孟加拉国、伊朗、缅甸、巴基斯坦、越南",
+    "origins": [
+      "IN",
+      "BD",
+      "IR",
+      "MM",
+      "PK",
+      "VN"
+    ],
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 10,
@@ -2023,7 +2183,10 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照或南/西窗强光（锦斑避盛夏正午暴晒），高颗粒仙人掌土；极其怕冷（≥10°C 入室过冬），冷凉房冬季休眠彻底断水防烂根；白色乳汁有毒刺激皮肤眼睛。",
+    "traits": [
+      "toxic-sap",
+      "variegated"
+    ],
     "myPhotos": [
       {
         "url": "photos/75.jpg",
@@ -2038,10 +2201,11 @@
   {
     "id": 76,
     "name": "Euphorbia meloformis 'Variegata'",
-    "zh": "贵青玉锦",
     "family": "Euphorbiaceae",
     "genus": "Euphorbia",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 5,
     "minTemp": 5,
@@ -2050,7 +2214,10 @@
     "rainHardy": false,
     "season": "summer",
     "light": "bright-direct",
-    "careTip": "明亮直射光（锦株避盛夏强光暴晒），50%+ 高颗粒矿物土；冬季休眠入室（宜 ≥10°C）需彻底断水防烂根；白色乳汁有毒，操作戴手套。",
+    "traits": [
+      "toxic-sap",
+      "variegated"
+    ],
     "myPhotos": [
       {
         "url": "photos/76.jpg",
@@ -2065,10 +2232,13 @@
   {
     "id": 77,
     "name": "Crassula capitella 'Campfire'",
-    "zh": "火祭",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非、莱索托、纳米比亚",
+    "origins": [
+      "ZA",
+      "LS",
+      "NA"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 0,
@@ -2077,7 +2247,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照（强光与凉爽温差使叶片呈火红色），高颗粒排水土；0°C 前入室放南/西窗，冬季约每月干透少水一次、停肥。",
     "myPhotos": [
       {
         "url": "photos/77.jpg",
@@ -2092,10 +2261,16 @@
   {
     "id": 78,
     "name": "Cotyledon orbiculata var. orbiculata 'Engleri'",
-    "zh": "银波锦（恩格勒福娘）",
     "family": "Crassulaceae",
     "genus": "Cotyledon",
-    "nativeRange": "安哥拉、南非、斯威士兰、莱索托、莫桑比克、纳米比亚",
+    "origins": [
+      "AO",
+      "ZA",
+      "SZ",
+      "LS",
+      "MZ",
+      "NA"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": -4,
@@ -2104,7 +2279,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照至明亮光（勿擦碰银白粉霜），高颗粒排水土；短时耐微霜但忌冬雨湿冷，宜防雨或入室，冬季极少给水（冷凉处可近断水）。",
+    "traits": [
+      "farina"
+    ],
     "myPhotos": [
       {
         "url": "photos/78.jpg",
@@ -2119,10 +2296,11 @@
   {
     "id": 79,
     "name": "Curio articulatus (syn. Senecio articulatus)",
-    "zh": "七宝树（烛台植物）",
     "family": "Asteraceae",
     "genus": "Curio",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 2,
@@ -2131,7 +2309,9 @@
     "rainHardy": false,
     "season": "winter",
     "light": "full-sun",
-    "careTip": "冬型种（秋冬春生长、盛夏休眠落叶），1:1 高颗粒土；秋冬春生长期干透浇透（低于 10°C 控水），夏季休眠保持干燥、偶防干瘪极少给水。",
+    "traits": [
+      "summer-deciduous"
+    ],
     "myPhotos": [
       {
         "url": "photos/79.jpg",
@@ -2146,10 +2326,11 @@
   {
     "id": 80,
     "name": "Sedum kimnachii",
-    "zh": "金氏景天（韩国景天）",
     "family": "Crassulaceae",
     "genus": "Sedum",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": -10,
@@ -2158,7 +2339,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照（强光下叶缘呈杏红黄色），高颗粒排水土；耐寒但极忌冬季冻雨湿涝，露养需排水极佳或防雨，盆栽冬季极少给水。",
     "myPhotos": [
       {
         "url": "photos/80.jpg",
@@ -2173,10 +2353,31 @@
   {
     "id": 81,
     "name": "Petrosedum rupestre (syn. Sedum reflexum) 'Cushion Yellow'",
-    "zh": "黄金反曲景天（黄金松叶景天）",
     "family": "Crassulaceae",
     "genus": "Petrosedum",
-    "nativeRange": "阿尔巴尼亚、奥地利、比利时、保加利亚、法国、捷克、斯洛伐克、丹麦、希腊、德国、匈牙利、意大利、巴尔干半岛、荷兰、挪威、波兰、罗马尼亚、西班牙、瑞典、瑞士、土耳其",
+    "origins": [
+      "AL",
+      "AT",
+      "BE",
+      "BG",
+      "FR",
+      "CZ",
+      "SK",
+      "DK",
+      "GR",
+      "DE",
+      "HU",
+      "IT",
+      "region:balkans",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "ES",
+      "SE",
+      "CH",
+      "TR"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": -20,
@@ -2185,7 +2386,6 @@
     "rainHardy": true,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照（维持金黄叶色），高颗粒砂砾透水土；极耐寒可露养，冬季露养不需浇水（依赖自然降水且忌积水），盆栽遮雨少水。",
     "myPhotos": [
       {
         "url": "photos/81.jpg",
@@ -2200,10 +2400,31 @@
   {
     "id": 82,
     "name": "Petrosedum rupestre (syn. Sedum reflexum) 'Angelina'",
-    "zh": "安吉丽娜松叶景天（黄金松叶景天）",
     "family": "Crassulaceae",
     "genus": "Petrosedum",
-    "nativeRange": "阿尔巴尼亚、奥地利、比利时、保加利亚、法国、捷克、斯洛伐克、丹麦、希腊、德国、匈牙利、意大利、巴尔干半岛、荷兰、挪威、波兰、罗马尼亚、西班牙、瑞典、瑞士、土耳其",
+    "origins": [
+      "AL",
+      "AT",
+      "BE",
+      "BG",
+      "FR",
+      "CZ",
+      "SK",
+      "DK",
+      "GR",
+      "DE",
+      "HU",
+      "IT",
+      "region:balkans",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "ES",
+      "SE",
+      "CH",
+      "TR"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": -20,
@@ -2212,7 +2433,6 @@
     "rainHardy": true,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照（秋冬低温出橘红金黄冬色），高颗粒砂砾透水土；极耐寒可露养，冬季不需人工浇水且忌盆土积水。",
     "myPhotos": [
       {
         "url": "photos/82.jpg",
@@ -2227,10 +2447,13 @@
   {
     "id": 83,
     "name": "Phedimus spurius (syn. Sedum spurium) 'Red Carpet'",
-    "zh": "红毯高加索景天（龙血景天）",
     "family": "Crassulaceae",
     "genus": "Phedimus",
-    "nativeRange": "伊朗、高加索地区、土耳其",
+    "origins": [
+      "IR",
+      "region:caucasus",
+      "TR"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": -20,
@@ -2239,7 +2462,6 @@
     "rainHardy": true,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照（强光与低温呈深酒红色），高颗粒排水土；极耐寒可露养，冬季露养不需浇水且防积水，盆栽防冻融胀裂。",
     "myPhotos": [
       {
         "url": "photos/83.jpg",
@@ -2254,10 +2476,13 @@
   {
     "id": 84,
     "name": "Curio radicans (syn. Senecio radicans)",
-    "zh": "弦月 / 香蕉串",
     "family": "Asteraceae",
     "genus": "Curio",
-    "nativeRange": "南非、莱索托、纳米比亚",
+    "origins": [
+      "ZA",
+      "LS",
+      "NA"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 2,
@@ -2266,7 +2491,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光或柔和日照（南/东/西窗防徒长），疏松排水土；不耐霜冻（宜 ≥7–10°C 入室），冬季 3–4 周干透少水、停肥。",
+    "traits": [
+      "hanging-fragile"
+    ],
     "myPhotos": [
       {
         "url": "photos/84.jpg",
@@ -2281,10 +2508,11 @@
   {
     "id": 85,
     "name": "Glottiphyllum nelii",
-    "zh": "宝绿（尼氏舌叶花）",
     "family": "Aizoaceae",
     "genus": "Glottiphyllum",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": -2,
@@ -2293,7 +2521,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-direct",
-    "careTip": "明亮直射光（盛夏避正午暴晒），高颗粒透水土；冬季入室（宜 ≥7–10°C），冬季严控或近断水防冷湿烂根。",
     "myPhotos": [
       {
         "url": "photos/85.jpg",
@@ -2308,10 +2535,13 @@
   {
     "id": 86,
     "name": "Haworthiopsis limifolia 'Variegata'",
-    "zh": "琉璃殿锦",
     "family": "Asphodelaceae",
     "genus": "Haworthiopsis",
-    "nativeRange": "斯威士兰、南非、莫桑比克",
+    "origins": [
+      "SZ",
+      "ZA",
+      "MZ"
+    ],
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 5,
@@ -2320,7 +2550,10 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光或晨光（锦斑怕强光暴晒），高颗粒多肉土；5°C 前入室，约每月干透少水一次、忌叶心及盆底积水。",
+    "traits": [
+      "variegated",
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/86.jpg",
@@ -2335,10 +2568,11 @@
   {
     "id": 87,
     "name": "Euphorbia obesa",
-    "zh": "布纹球 / 晃玉",
     "family": "Euphorbiaceae",
     "genus": "Euphorbia",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 2,
@@ -2347,7 +2581,9 @@
     "rainHardy": false,
     "season": "summer",
     "light": "bright-direct",
-    "careTip": "明亮直射光（每日约 6 小时防徒长），50%+ 高颗粒矿物土；冬季休眠入室（宜 ≥5°C）需彻底断水防烂根；白色乳汁有毒。",
+    "traits": [
+      "toxic-sap"
+    ],
     "myPhotos": [
       {
         "url": "photos/87.jpg",
@@ -2362,10 +2598,12 @@
   {
     "id": 88,
     "name": "Crassula deceptor",
-    "zh": "白妙（巴氏青锁龙）",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非、纳米比亚",
+    "origins": [
+      "ZA",
+      "NA"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 2,
@@ -2374,7 +2612,6 @@
     "rainHardy": false,
     "season": "winter",
     "light": "full-sun",
-    "careTip": "冬型种（秋冬春生长、盛夏休眠期控水防闷烂），全日照或南/西窗强光（维持灰白紧致叶型），高颗粒透水土；入室宜 ≥5°C，冬季 2–3 周干透极少给水、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/88.jpg",
@@ -2389,10 +2626,11 @@
   {
     "id": 89,
     "name": "Haworthia retusa",
-    "zh": "寿（星之寿 / 窗寿）",
     "family": "Asphodelaceae",
     "genus": "Haworthia",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 2,
@@ -2401,7 +2639,10 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光（东/西窗，忌强光烤伤窗面），高颗粒多肉土；冬季入室，约每月干透少水一次、忌叶心及盆底积水。",
+    "traits": [
+      "window-leaf",
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/89.jpg",
@@ -2416,10 +2657,11 @@
   {
     "id": 90,
     "name": "Echeveria 'Pig Nose'",
-    "zh": "猪鼻拟石莲（喇叭粉红）",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "园艺栽培品种",
+    "origins": [
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 2,
@@ -2428,7 +2670,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南/西窗强光（盛夏适当遮阴通风），高颗粒排水土；入室防冻，冬季 3–4 周干透少水、严禁叶心积水。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/90.jpg",
@@ -2440,10 +2684,11 @@
   {
     "id": 91,
     "name": "Euphorbia mammillaris 'Variegata'",
-    "zh": "白桦麒麟",
     "family": "Euphorbiaceae",
     "genus": "Euphorbia",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 7,
@@ -2452,7 +2697,10 @@
     "rainHardy": false,
     "season": "summer",
     "light": "bright-direct",
-    "careTip": "明亮直射光（锦斑避盛夏烈日灼伤），50%+ 高颗粒矿物土；怕冷（宜 ≥10°C 入室），冷凉房冬季休眠彻底断水防烂根；乳汁有毒。",
+    "traits": [
+      "toxic-sap",
+      "variegated"
+    ],
     "myPhotos": [
       {
         "url": "photos/91.jpg",
@@ -2467,10 +2715,11 @@
   {
     "id": 92,
     "name": "Echeveria 'Cubic Frost'",
-    "zh": "立方冻 / 立体霜",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "园艺栽培品种",
+    "origins": [
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 0,
@@ -2479,7 +2728,10 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照（南/西窗保粉紫霜色，勿擦白粉），高颗粒透水土；0°C 前入室，冬季 3–4 周干透少水、忌叶心积水。",
+    "traits": [
+      "farina",
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/92.jpg",
@@ -2495,10 +2747,12 @@
   {
     "id": 93,
     "name": "Kleinia petraea (syn. Senecio jacobsenii) 'Variegata'",
-    "zh": "雅乐之华 / 垂盆千里光锦",
     "family": "Asteraceae",
     "genus": "Kleinia",
-    "nativeRange": "肯尼亚、坦桑尼亚",
+    "origins": [
+      "KE",
+      "TZ"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 5,
@@ -2507,7 +2761,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-direct",
-    "careTip": "明亮直射光（维持紫红锦斑，避盛夏烈日），高颗粒排水土；5°C 前入室，冬季半休眠约每月干透少水一次、停肥。",
+    "traits": [
+      "variegated"
+    ],
     "myPhotos": [
       {
         "url": "photos/93.jpg",
@@ -2522,10 +2778,11 @@
   {
     "id": 94,
     "name": "Aeonium 'Medusa' (Pink)",
-    "zh": "美杜莎法师（粉美杜莎）",
     "family": "Crassulaceae",
     "genus": "Aeonium",
-    "nativeRange": "园艺栽培品种",
+    "origins": [
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 2,
@@ -2534,7 +2791,6 @@
     "rainHardy": false,
     "season": "winter",
     "light": "bright-direct",
-    "careTip": "冬型种（秋冬春生长、盛夏半休眠），柔和直射光，高颗粒透水土；冬季放南/西明亮窗台，表土干约 3cm 即浇透（阴冷则控水），盛夏休眠期严格遮阴控水防焦边。",
     "myPhotos": [
       {
         "url": "photos/94.jpg",
@@ -2549,10 +2805,11 @@
   {
     "id": 95,
     "name": "Aeonium 'Black Poison' Variegata",
-    "zh": "黑毒法师锦 / 巫毒法师锦",
     "family": "Crassulaceae",
     "genus": "Aeonium",
-    "nativeRange": "园艺栽培品种",
+    "origins": [
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 5,
     "minTemp": 2,
@@ -2561,7 +2818,9 @@
     "rainHardy": false,
     "season": "winter",
     "light": "bright-direct",
-    "careTip": "冬型种（秋冬春生长、盛夏半休眠），柔和直射光，高颗粒透水土；冬季入室放明亮窗台，表土干透即浇（阴冷控水），盛夏休眠期严格遮阴断水或极少水防焦边。",
+    "traits": [
+      "variegated"
+    ],
     "myPhotos": [
       {
         "url": "photos/95.jpg",
@@ -2575,10 +2834,11 @@
   {
     "id": 96,
     "name": "Cotyledon flanaganii 'Variegata' (Long Leaf)",
-    "zh": "长叶弗拉纳根福娘锦（长叶银波锦）",
     "family": "Crassulaceae",
     "genus": "Cotyledon",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 2,
@@ -2587,7 +2847,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-direct",
-    "careTip": "明亮直射光（锦株盛夏避强光暴晒），高颗粒排水土；入室防冻，冬季约 3–4 周待叶微皱再少水、忌冷湿积水。",
+    "traits": [
+      "variegated"
+    ],
     "myPhotos": [
       {
         "url": "photos/96.jpg",
@@ -2602,10 +2864,11 @@
   {
     "id": 98,
     "name": "Astrophytum myriostigma",
-    "zh": "鸾凤玉",
     "family": "Cactaceae",
     "genus": "Astrophytum",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 2,
@@ -2614,7 +2877,6 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照（每日 ≥6 小时），50–80% 高颗粒矿物土；2°C 前入室放冷凉处（宜 ≥5–10°C），冬季休眠期彻底断水（微皱属正常），春暖再恢复浇水。",
     "myPhotos": [
       {
         "url": "photos/98.jpg",
@@ -2629,10 +2891,11 @@
   {
     "id": 99,
     "name": "x Graptoveria 'Titubans' Variegata",
-    "zh": "白牡丹锦",
     "family": "Crassulaceae",
     "genus": "Graptoveria",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 2,
@@ -2641,7 +2904,10 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-direct",
-    "careTip": "明亮直射光（南/西窗，锦株盛夏避烈日），高颗粒排水土；入室宜 ≥5°C，冬季约每月少水一次防干瘪、忌叶心积水。",
+    "traits": [
+      "variegated",
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/99.jpg",
@@ -2656,10 +2922,11 @@
   {
     "id": 100,
     "name": "Haworthia truncata",
-    "zh": "玉扇",
     "family": "Asphodelaceae",
     "genus": "Haworthia",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 5,
@@ -2668,7 +2935,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光（忌强光直晒烤伤平截窗面），深盆配高颗粒矿物土；入室宜 ≥10°C，冬季冷凉处近断水或仅偶防皱极少补水。",
+    "traits": [
+      "window-leaf"
+    ],
     "myPhotos": [
       {
         "url": "photos/100.jpg",
@@ -2683,10 +2952,11 @@
   {
     "id": 101,
     "name": "Aeonium 'Sunburst'",
-    "zh": "灿烂法师（日光法师锦）",
     "family": "Crassulaceae",
     "genus": "Aeonium",
-    "nativeRange": "园艺栽培品种",
+    "origins": [
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 2,
@@ -2695,7 +2965,9 @@
     "rainHardy": false,
     "season": "winter",
     "light": "bright-direct",
-    "careTip": "冬型种（秋冬春生长、盛夏休眠），柔和直射光，高颗粒透水土；冬季放明亮窗台表土干透即浇（锦斑较娇嫩忌冷湿），盛夏休眠期严格遮阴控水防焦边。",
+    "traits": [
+      "variegated"
+    ],
     "myPhotos": [
       {
         "url": "photos/101.jpg",
@@ -2710,10 +2982,11 @@
   {
     "id": 102,
     "name": "Crassula columella",
-    "zh": "小柱青锁龙（柱状青锁龙）",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 2,
@@ -2722,7 +2995,6 @@
     "rainHardy": false,
     "season": "winter",
     "light": "full-sun",
-    "careTip": "冬型种（秋冬春生长、盛夏休眠期控水防闷烂），全日照或南/西窗强光（维持紧凑柱状与红褐色叶尖），高颗粒矿物土；入室宜 10–15°C（最低 2°C），冬季 3–4 周干透少水、停肥。",
     "myPhotos": [
       {
         "url": "photos/102.jpg",
@@ -2737,10 +3009,11 @@
   {
     "id": 103,
     "name": "Echeveria 'Trumpet Pinky'",
-    "zh": "粉红喇叭（喇叭粉红）",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "园艺栽培品种",
+    "origins": [
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 2,
@@ -2749,7 +3022,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南/西窗强光（盛夏适当遮阴通风），高颗粒排水土；入室防冻，冬季 3–4 周干透少水、严禁叶心积水。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/103.jpg",
@@ -2761,10 +3036,13 @@
   {
     "id": 104,
     "name": "Sansevieria ehrenbergii 'Samurai' (syn. Dracaena hanningtonii)",
-    "zh": "武士虎尾兰（小武士）",
     "family": "Asparagaceae",
     "genus": "Dracaena",
-    "nativeRange": "东非、阿拉伯半岛（园艺栽培品种）",
+    "origins": [
+      "region:east-africa",
+      "region:arabian-peninsula",
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 10,
@@ -2773,7 +3051,6 @@
     "rainHardy": false,
     "season": "summer",
     "light": "bright-indirect",
-    "careTip": "明亮散射光或柔和日照，高颗粒透气土；极怕冷湿（≥10–12°C 入室过冬），冬季 4–8 周待盆土彻底干透后极少给水、停肥。",
     "myPhotos": [
       {
         "url": "photos/104.jpg",
@@ -2788,10 +3065,11 @@
   {
     "id": 105,
     "name": "Anacampseros telephiastrum f. variegata 'Sunrise'",
-    "zh": "樱吹雪 / 吹雪之松锦",
     "family": "Anacampserotaceae",
     "genus": "Anacampseros",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 2,
@@ -2800,7 +3078,9 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照或强明亮光维持粉紫锦色，高颗粒矿物土；入室宜 ≥3–5°C，冬季休眠几乎断水或每 3–4 周极少补水防干根。",
+    "traits": [
+      "variegated"
+    ],
     "myPhotos": [
       {
         "url": "photos/105.jpg",
@@ -2815,10 +3095,16 @@
   {
     "id": 106,
     "name": "Sempervivum arachnoideum",
-    "zh": "卷绢 / 蛛丝长生草",
     "family": "Crassulaceae",
     "genus": "Sempervivum",
-    "nativeRange": "奥地利、法国、德国、意大利、西班牙、瑞士",
+    "origins": [
+      "AT",
+      "FR",
+      "DE",
+      "IT",
+      "ES",
+      "CH"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": -25,
@@ -2827,7 +3113,9 @@
     "rainHardy": true,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照（至少 6 小时），极高颗粒砂石土（忌粘重积水）；极耐寒可巴黎露养过冬，冬季露养不需浇水且注意蛛丝绒毛处勿长期积涝；单芽开花后枯萎由侧芽延续。",
+    "traits": [
+      "monocarpic-offsets"
+    ],
     "myPhotos": [
       {
         "url": "photos/106.jpg",
@@ -2842,10 +3130,12 @@
   {
     "id": 107,
     "name": "Fenestraria rhopalophylla",
-    "zh": "五十铃玉 / 群玉",
     "family": "Aizoaceae",
     "genus": "Fenestraria",
-    "nativeRange": "南非、纳米比亚",
+    "origins": [
+      "ZA",
+      "NA"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 2,
@@ -2854,7 +3144,9 @@
     "rainHardy": false,
     "season": "winter",
     "light": "full-sun",
-    "careTip": "冬型种（秋冬春生长、盛夏休眠），南/东窗强光配极高颗粒土（红陶盆佳）；秋冬春生长期等盆土全干且窗面微皱再浇透，阴冷环境需减水防烂。",
+    "traits": [
+      "window-leaf"
+    ],
     "myPhotos": [
       {
         "url": "photos/107.jpg",
@@ -2869,10 +3161,11 @@
   {
     "id": 108,
     "name": "Aeonium 'Green Tea'",
-    "zh": "绿茶法师",
     "family": "Crassulaceae",
     "genus": "Aeonium",
-    "nativeRange": "园艺栽培品种",
+    "origins": [
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 2,
@@ -2881,7 +3174,9 @@
     "rainHardy": false,
     "season": "winter",
     "light": "bright-direct",
-    "careTip": "冬型种（秋冬春生长、盛夏半休眠），高颗粒透水土；明亮散射光或柔和直射光（盛夏忌暴晒防锦斑晒伤），冬季入室放明亮窗台、表土干约 3cm 即浇透（阴冷则控水），盛夏遮阴控水。",
+    "traits": [
+      "variegated"
+    ],
     "myPhotos": [
       {
         "url": "photos/108.jpg",
@@ -2897,10 +3192,11 @@
   {
     "id": 109,
     "name": "Cotyledon tomentosa 'Variegata'",
-    "zh": "熊童子锦",
     "family": "Crassulaceae",
     "genus": "Cotyledon",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 2,
@@ -2909,7 +3205,10 @@
     "rainHardy": false,
     "season": "winter",
     "light": "bright-direct",
-    "careTip": "冬型种（秋冬春生长、盛夏休眠期严格控水遮阴防闷烂），明亮散射光或柔和直射光（锦斑比绿熊更怕暴晒和冷湿），高颗粒土；入室放南/东窗，冬季 3–4 周待叶微皱沿盆边少水，切忌沾湿绒毛叶。",
+    "traits": [
+      "furry",
+      "variegated"
+    ],
     "myPhotos": [
       {
         "url": "photos/109.jpg",
@@ -2924,10 +3223,11 @@
   {
     "id": 110,
     "name": "Crassula rupestris subsp. marnieriana (Baby's Necklace)",
-    "zh": "钱串 / 串钱景天",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 0,
@@ -2936,7 +3236,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-direct",
-    "careTip": "明亮直射光（4–6 小时维持紧凑红边），高颗粒排水土；0°C 前入室，冬季 3–4 周干透少水、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/110.jpg",
@@ -2951,10 +3250,11 @@
   {
     "id": 111,
     "name": "Conophytum bilobum subsp. altum (L.Bolus) S.A.Hammer",
-    "zh": "口笛",
     "family": "Aizoaceae",
     "genus": "Conophytum",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 2,
@@ -2963,7 +3263,9 @@
     "rainHardy": false,
     "season": "winter",
     "light": "full-sun",
-    "careTip": "冬型种（秋冬生长、盛夏休眠退皮），极高颗粒矿物土；秋冬保持明亮，约 2–3 周晴朗上午干透微皱再浇；盛夏休眠几乎断水且勿剥未干枯旧皮。",
+    "traits": [
+      "conophytum-sheath"
+    ],
     "myPhotos": [
       {
         "url": "photos/111.jpg",
@@ -2978,10 +3280,11 @@
   {
     "id": 112,
     "name": "Titanopsis calcarea",
-    "zh": "天女",
     "family": "Aizoaceae",
     "genus": "Titanopsis",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -10,
@@ -2990,7 +3293,6 @@
     "rainHardy": false,
     "season": "winter",
     "light": "full-sun",
-    "careTip": "冬型种（晚秋至冬生长开花、盛夏休眠），纯颗粒/极低有机质土；虽耐干冷但极忌冬季冷湿（入室/防雨更稳妥，冷湿下少水或近断水），夏季控水。",
     "myPhotos": [
       {
         "url": "photos/112.jpg",
@@ -3005,10 +3307,11 @@
   {
     "id": 113,
     "name": "Aeonium saundersii",
-    "zh": "桑德斯莲",
     "family": "Crassulaceae",
     "genus": "Aeonium",
-    "nativeRange": "西班牙",
+    "origins": [
+      "ES"
+    ],
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 2,
@@ -3017,7 +3320,9 @@
     "rainHardy": false,
     "season": "winter",
     "light": "full-sun",
-    "careTip": "冬型种（秋冬春生长、盛夏休眠包裹成“玫瑰球”属正常休眠），高颗粒透水土；秋冬春干透浇透，盛夏遮阴大幅控水。",
+    "traits": [
+      "rose-dormancy"
+    ],
     "myPhotos": [
       {
         "url": "photos/113.jpg",
@@ -3032,10 +3337,11 @@
   {
     "id": 114,
     "name": "Graptosedum 'Paseo'",
-    "zh": "Paseo 景天杂交种",
     "family": "Crassulaceae",
     "genus": "Graptosedum",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": -2,
@@ -3044,7 +3350,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照（维持粉橙/金属质感），高颗粒排水土；-2°C 前入室放南窗，冬季 3–4 周干透少水、停肥防徒长烂根。",
     "myPhotos": [
       {
         "url": "photos/114.jpg",
@@ -3060,10 +3365,11 @@
   {
     "id": 115,
     "name": "Echeveria pulvinata 'Devotion'",
-    "zh": "锦司晃（Devotion）",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -2,
@@ -3072,7 +3378,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-direct",
-    "careTip": "明亮直射光（南/东窗维持红绒叶缘），高颗粒透水土；宜 ≥5°C 入室，冬季 4–6 周干透后直接浇土面、严禁淋湿绒毛叶心。",
+    "traits": [
+      "furry"
+    ],
     "myPhotos": [
       {
         "url": "photos/115.jpg",
@@ -3088,10 +3396,16 @@
   {
     "id": 116,
     "name": "Cotyledon orbiculata var. oblonga",
-    "zh": "银波锦（长圆叶变种）",
     "family": "Crassulaceae",
     "genus": "Cotyledon",
-    "nativeRange": "安哥拉、南非、斯威士兰、莱索托、莫桑比克、纳米比亚",
+    "origins": [
+      "AO",
+      "ZA",
+      "SZ",
+      "LS",
+      "MZ",
+      "NA"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -4,
@@ -3100,7 +3414,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照至明亮光（护银白粉霜），高颗粒排水土；短时耐微霜但忌冬雨湿冷，宜防雨或入室，冬季极少给水。",
+    "traits": [
+      "farina"
+    ],
     "myPhotos": [
       {
         "url": "photos/116.jpg",
@@ -3115,10 +3431,15 @@
   {
     "id": 117,
     "name": "Sedum hirsutum subsp. baeticum",
-    "zh": "毛叶景天（贝蒂卡亚种）",
     "family": "Crassulaceae",
     "genus": "Sedum",
-    "nativeRange": "法国、意大利、摩洛哥、葡萄牙、西班牙",
+    "origins": [
+      "FR",
+      "IT",
+      "MA",
+      "PT",
+      "ES"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": -15,
@@ -3127,7 +3448,6 @@
     "rainHardy": true,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照（至少 6 小时），50%+ 高颗粒岩石排水土（忌盆土长期积涝）；极耐寒且巴黎阳台可全年露养耐雨，冬季露养不需人工浇水。",
     "myPhotos": [
       {
         "url": "photos/117.jpg",
@@ -3142,10 +3462,11 @@
   {
     "id": 118,
     "name": "Pachyveria scheideckeri 'Albocarinata'",
-    "zh": "Albocarinata 厚叶莲",
     "family": "Crassulaceae",
     "genus": "Pachyveria",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": -2,
@@ -3154,7 +3475,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南/西窗强光，高颗粒排水土；-2°C 前入室，冬季 3–4 周干透少水、切勿淋湿叶心及擦碰白粉。",
+    "traits": [
+      "farina"
+    ],
     "myPhotos": [
       {
         "url": "photos/118.jpg",
@@ -3172,10 +3495,11 @@
   {
     "id": 119,
     "name": "Echeveria subcorymbosa Lau 026",
-    "zh": "劳氏拟石莲（Lau 026）",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": -2,
@@ -3184,7 +3508,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照（夏季高温适当遮阴通风），高颗粒透水土；-2°C 前入室放南窗，冬季 3–4 周干透少水、严禁叶心积水。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/119.jpg",
@@ -3198,10 +3524,11 @@
   {
     "id": 120,
     "name": "Crassula orbiculata",
-    "zh": "圆叶青锁龙",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非",
+    "origins": [
+      "ZA"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -2,
@@ -3210,7 +3537,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-direct",
-    "careTip": "明亮直射光至半阴，高颗粒多肉土；-2°C 前入室，冬季 3–4 周干透少水、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/120.jpg",
@@ -3226,10 +3552,11 @@
   {
     "id": 121,
     "name": "Echeveria tolimanensis",
-    "zh": "托利曼拟石莲",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 0,
@@ -3238,7 +3565,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照至明亮光（夏季热浪适当遮阴），高颗粒透水土；0°C 前入室，冬季 3–4 周干透少水、忌叶心积水。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/121.jpg",
@@ -3253,10 +3582,11 @@
   {
     "id": 122,
     "name": "Crassula 'Benjamin'",
-    "zh": "Benjamin 青锁龙",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "园艺栽培品种",
+    "origins": [
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 0,
@@ -3265,7 +3595,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "明亮直射光（维持紧凑株型），高颗粒多肉土；0°C 前入室，冬季 3–4 周干透少水、停肥防烂根。",
     "myPhotos": [
       {
         "url": "photos/122.jpg",
@@ -3281,10 +3610,12 @@
   {
     "id": 123,
     "name": "Pilosocereus chrysostele",
-    "zh": "金煌柱 / 金丝毛柱（待确认）",
     "family": "Cactaceae",
     "genus": "Pilosocereus",
-    "nativeRange": "巴西东北部",
+    "origins": [
+      "BR"
+    ],
+    "originSub": "br-northeast",
     "status": "Guessed",
     "rarity": 3,
     "minTemp": 5,
@@ -3293,7 +3624,6 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照或南窗强光（充足直射光使金黄色细刺更密集亮丽），50%+ 高颗粒矿物土；原产巴西东北部怕冷湿（5°C 前入室、宜 ≥10°C），冬季冷凉休眠期彻底断水防烂根。",
     "myPhotos": [
       {
         "url": "photos/123.jpg",
@@ -3308,10 +3638,11 @@
   {
     "id": 124,
     "name": "Graptoveria 'Arje'",
-    "zh": "Arje 拟石莲杂交种",
     "family": "Crassulaceae",
     "genus": "Graptoveria",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": -2,
@@ -3320,7 +3651,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南/西窗强光，高颗粒排水土；-2°C 前入室，冬季 3–4 周干透少水、忌叶心积水。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/124.jpg",
@@ -3336,10 +3669,11 @@
   {
     "id": 125,
     "name": "Sedum burrito",
-    "zh": "丸叶新玉缀",
     "family": "Crassulaceae",
     "genus": "Sedum",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 5,
@@ -3348,7 +3682,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-direct",
-    "careTip": "吊盆养在少碰触处（圆胖叶片极易脱落），明亮柔和直射光（缺直射光易拉长掉叶）；5°C 前入室（宜 ≥10°C），冬季约每月干透后少水一次防烂根。",
+    "traits": [
+      "hanging-fragile"
+    ],
     "myPhotos": [
       {
         "url": "photos/125.jpg",
@@ -3363,10 +3699,12 @@
   {
     "id": 126,
     "name": "Aloe aristata",
-    "zh": "绫锦芦荟",
     "family": "Asphodelaceae",
     "genus": "Aristaloe",
-    "nativeRange": "南非、莱索托",
+    "origins": [
+      "ZA",
+      "LS"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": -4,
@@ -3375,7 +3713,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照至明亮散射光，高颗粒透水土；干土短时耐低温但忌冬雨积水，宜防雨或入室，冬季约每月少水一次且忌叶心积水。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/126.jpg",
@@ -3390,10 +3730,11 @@
   {
     "id": 127,
     "name": "Sedum clavatum",
-    "zh": "薄叶景天",
     "family": "Crassulaceae",
     "genus": "Sedum",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -2,
@@ -3402,7 +3743,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南窗强光（强光景天，散射光极易徒长；盛夏略遮阴通风），高颗粒红陶盆佳；入室过冬，冬季约每月待叶片微皱再少水、忌冷湿。",
     "myPhotos": [
       {
         "url": "photos/127.jpg",
@@ -3417,10 +3757,14 @@
   {
     "id": 128,
     "name": "Crassula swazensis 'Variegata'",
-    "zh": "斑锦斯瓦济青锁龙",
     "family": "Crassulaceae",
     "genus": "Crassula",
-    "nativeRange": "南非、斯威士兰、津巴布韦（园艺栽培品种）",
+    "origins": [
+      "ZA",
+      "SZ",
+      "ZW",
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 4,
     "minTemp": 2,
@@ -3429,7 +3773,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-direct",
-    "careTip": "明亮散射光或柔和直射光（锦斑避盛夏暴晒），高颗粒排水土；2°C 前入室，冬季 3–4 周干透少水、停肥。",
+    "traits": [
+      "variegated"
+    ],
     "myPhotos": [
       {
         "url": "photos/128.jpg",
@@ -3445,10 +3791,11 @@
   {
     "id": 129,
     "name": "Echeveria agavoides",
-    "zh": "东云 / 魅惑之宵（口红）",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "墨西哥",
+    "origins": [
+      "MX"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": -2,
@@ -3457,7 +3804,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照（南窗维持硬朗莲座与红尖），高颗粒透水土；-2°C 前入室，冬季 3–4 周干透少水、严禁水留叶心防黑腐。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/129.jpg",
@@ -3472,10 +3821,13 @@
   {
     "id": 130,
     "name": "Aeonium nigrum (syn. Aeonium arboreum 'Atropurpureum')",
-    "zh": "黑法师",
     "family": "Crassulaceae",
     "genus": "Aeonium",
-    "nativeRange": "摩洛哥、加那利群岛（园艺栽培品种）",
+    "origins": [
+      "MA",
+      "IC",
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 2,
@@ -3484,7 +3836,6 @@
     "rainHardy": false,
     "season": "winter",
     "light": "full-sun",
-    "careTip": "冬型种（秋冬春生长、盛夏半休眠），高颗粒透水土；强光维持黑紫色，冬季入室放明亮窗台、表土干透即浇（阴冷控水），盛夏遮阴控水。",
     "myPhotos": [
       {
         "url": "photos/130.jpg",
@@ -3499,10 +3850,12 @@
   {
     "id": 131,
     "name": "Gymnocalycium horstii",
-    "zh": "魔天龙（霍斯特裸萼球）",
     "family": "Cactaceae",
     "genus": "Gymnocalycium",
-    "nativeRange": "巴西（南里奥格兰德州）",
+    "origins": [
+      "BR"
+    ],
+    "originSub": "br-rio-grande-do-sul",
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 0,
@@ -3511,7 +3864,9 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "明亮光照或柔和直射光（盛夏忌暴晒），50%+ 高颗粒透水土（喜微酸性至中性、忌石灰质硬水）；0°C 前入室，冬季休眠期彻底断水防冷湿烂根。",
+    "traits": [
+      "acidic-soil"
+    ],
     "myPhotos": [
       {
         "url": "photos/131.jpg",
@@ -3526,10 +3881,12 @@
   {
     "id": 132,
     "name": "Sedum spathulifolium 'Cape Blanco'",
-    "zh": "白厚叶景天（匙叶景天 'Cape Blanco'）",
     "family": "Crassulaceae",
     "genus": "Sedum",
-    "nativeRange": "北美西部（俄勒冈州至加利福尼亚州沿海）",
+    "origins": [
+      "US"
+    ],
+    "originSub": "us-or-ca-coast",
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -20,
@@ -3538,7 +3895,6 @@
     "rainHardy": true,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "明亮光照或全日照（盛夏高温略遮阴并保持通风），高颗粒砂砾透水土；极耐寒可巴黎阳台露养，冬季不需人工浇水且忌盆土积水。",
     "myPhotos": [
       {
         "url": "photos/132.jpg",
@@ -3553,10 +3909,11 @@
   {
     "id": 133,
     "name": "Lithops karasmontana",
-    "zh": "花纹玉 / 生石花",
     "family": "Aizoaceae",
     "genus": "Lithops",
-    "nativeRange": "纳米比亚",
+    "origins": [
+      "NA"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 0,
@@ -3565,7 +3922,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "强直射光或南窗明亮光，80%+ 纯颗粒矿物土；冬季入室（宜 ≥5°C）并从入冬至春季蜕皮完成期间彻底断水，待旧叶完全干瘪吸收后再恢复少量给水。",
+    "traits": [
+      "lithops-split"
+    ],
     "myPhotos": [
       {
         "url": "photos/133.jpg",
@@ -3580,10 +3939,11 @@
   {
     "id": 134,
     "name": "Echeveria 'Raindrops'",
-    "zh": "雨滴拟石莲（待确认）",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "园艺栽培品种",
+    "origins": [
+      "cultivar"
+    ],
     "status": "Guessed",
     "rarity": 3,
     "minTemp": 0,
@@ -3592,7 +3952,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南窗强光（充足温差与强光促出叶面“雨滴”疣突与红边），高颗粒排水土；0°C 前入室，冬季 3–4 周干透少水、严禁水留叶心。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/134.jpg",
@@ -3604,10 +3966,11 @@
   {
     "id": 135,
     "name": "Pachyveria glauca",
-    "zh": "玉宝石 / 小宝石（厚叶石莲）",
     "family": "Crassulaceae",
     "genus": "Pachyveria",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -2,
@@ -3616,7 +3979,10 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南窗强光（维持蓝绿白粉与棱面光泽），高颗粒透水土；-2°C 前入室，冬季 3–4 周干透少水、忌叶心积水。",
+    "traits": [
+      "farina",
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/135.jpg",
@@ -3630,10 +3996,14 @@
   {
     "id": 136,
     "name": "Opuntia monacantha f. variegata",
-    "zh": "圣衣掌 / 金武扇锦（斑叶单刺仙人掌）",
     "family": "Cactaceae",
     "genus": "Opuntia",
-    "nativeRange": "巴西、阿根廷、乌拉圭、巴拉圭",
+    "origins": [
+      "BR",
+      "AR",
+      "UY",
+      "PY"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 2,
@@ -3642,7 +4012,9 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照或南窗强光（充足光照维持黄白锦斑与红嫩新芽），50%+ 高颗粒透水土；2°C 前入室，冬季休眠期彻底断水防冷湿烂根。",
+    "traits": [
+      "variegated"
+    ],
     "myPhotos": [
       {
         "url": "photos/136.jpg",
@@ -3657,10 +4029,11 @@
   {
     "id": 137,
     "name": "Echeveria 'Blue Bird'",
-    "zh": "蓝鸟拟石莲",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "园艺栽培品种",
+    "origins": [
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": -2,
@@ -3669,7 +4042,10 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照（勿擦碰厚白粉，强光温差出粉红叶尖），高颗粒排水土；-2°C 前入室，冬季 3–4 周干透少水、严禁水留叶心。",
+    "traits": [
+      "farina",
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/137.jpg",
@@ -3681,10 +4057,12 @@
   {
     "id": 138,
     "name": "Espostoa lanata",
-    "zh": "老乐 / 秘鲁老翁柱（待确认）",
     "family": "Cactaceae",
     "genus": "Espostoa",
-    "nativeRange": "秘鲁、厄瓜多尔",
+    "origins": [
+      "PE",
+      "EC"
+    ],
     "status": "Guessed",
     "rarity": 2,
     "minTemp": 5,
@@ -3693,7 +4071,9 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照或南窗强光（充足光照使白色绒毛更浓密），50%+ 高颗粒矿物土；5°C 前入室（宜 ≥8–10°C），冬季休眠期彻底断水，切忌向绒毛淋水防发黄烂茎。",
+    "traits": [
+      "furry"
+    ],
     "myPhotos": [
       {
         "url": "photos/138.jpg",
@@ -3708,10 +4088,11 @@
   {
     "id": 139,
     "name": "Kalanchoe laetivirens",
-    "zh": "蕾丝姑娘（鲜绿落地生根）",
     "family": "Crassulaceae",
     "genus": "Kalanchoe",
-    "nativeRange": "马达加斯加",
+    "origins": [
+      "MG"
+    ],
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 5,
@@ -3720,7 +4101,10 @@
     "rainHardy": false,
     "season": "summer",
     "light": "bright-direct",
-    "careTip": "明亮光照带柔和直射光（南/东/西窗防徒长），疏松排水土；不耐霜冻（宜 ≥10°C 入室，最低 5°C），冬季 3–5 周干透少水、停肥防黑腐；叶缘不定芽极易落地自播；全株含强心苷对宠物及人有毒。",
+    "traits": [
+      "toxic-pet",
+      "plantlets-self-sow"
+    ],
     "myPhotos": [
       {
         "url": "photos/139.jpg",
@@ -3735,10 +4119,12 @@
   {
     "id": 140,
     "name": "Pilosocereus pachycladus (syn. Pilosocereus azureus)",
-    "zh": "蓝衣柱 / 巴西蓝柱",
     "family": "Cactaceae",
     "genus": "Pilosocereus",
-    "nativeRange": "巴西东北部",
+    "origins": [
+      "BR"
+    ],
+    "originSub": "br-northeast",
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 5,
@@ -3747,7 +4133,9 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照或南窗强光（充足直射光可促出标志性蓝白粉霜，室内弱光下茎体偏绿），50%+ 高颗粒矿物土；原产巴西热带极怕霜冻（5°C 前入室、宜 ≥10°C），冬季冷凉休眠期彻底断水防烂根。",
+    "traits": [
+      "farina"
+    ],
     "myPhotos": [
       {
         "url": "photos/140.jpg",
@@ -3762,10 +4150,12 @@
   {
     "id": 141,
     "name": "Opuntia microdasys (f. albispina)",
-    "zh": "白乌帽子 / 兔耳仙人掌",
     "family": "Cactaceae",
     "genus": "Opuntia",
-    "nativeRange": "墨西哥中北部",
+    "origins": [
+      "MX"
+    ],
+    "originSub": "mx-north-central",
     "status": "Confirmed",
     "rarity": 1,
     "minTemp": 0,
@@ -3774,7 +4164,9 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照或南窗强直射光（缺强光新茎片极易徒长变细条），50%+ 高颗粒矿物土；0°C 前入室放冷凉处（宜 5–10°C），冬季休眠期彻底断水防湿冷烂根；白色钩毛芒刺极易脱落扎手，操作需用夹子或厚手套。",
+    "traits": [
+      "glochids"
+    ],
     "myPhotos": [
       {
         "url": "photos/141.jpg",
@@ -3789,10 +4181,12 @@
   {
     "id": 142,
     "name": "Mammillaria spinosissima",
-    "zh": "猩猩丸 / 红刺多刺丸（待确认）",
     "family": "Cactaceae",
     "genus": "Mammillaria",
-    "nativeRange": "墨西哥中部",
+    "origins": [
+      "MX"
+    ],
+    "originSub": "mx-central",
     "status": "Guessed",
     "rarity": 1,
     "minTemp": 0,
@@ -3801,7 +4195,9 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照或南窗强直射光（定期转盆防柱体向光倾斜，长高后自然微倾属正常习性），50%+ 高颗粒矿物土；0°C 前入室放 5–10°C 冷凉明亮处并彻底断水休眠，有助于春季在顶端开出一圈紫粉色花环。",
+    "traits": [
+      "creeping-stem"
+    ],
     "myPhotos": [
       {
         "url": "photos/142.jpg",
@@ -3816,10 +4212,12 @@
   {
     "id": 143,
     "name": "Mammillaria matudae",
-    "zh": "白蛇丸（马图达乳突球）",
     "family": "Cactaceae",
     "genus": "Mammillaria",
-    "nativeRange": "墨西哥中部",
+    "origins": [
+      "MX"
+    ],
+    "originSub": "mx-central",
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 0,
@@ -3828,7 +4226,9 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照或南窗强直射光（柱体长高后呈蛇形弯曲或半匍匐属白蛇丸自然习性，非病态），50%+ 高颗粒矿物土；0°C 前入室放 5–10°C 冷凉明亮处并彻底断水休眠，有助于春季顶端开出紫红色小花环。",
+    "traits": [
+      "creeping-stem"
+    ],
     "myPhotos": [
       {
         "url": "photos/143.jpg",
@@ -3843,10 +4243,11 @@
   {
     "id": 144,
     "name": "Echeveria 'Madiba'",
-    "zh": "马迪巴拟石莲",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "园艺栽培品种",
+    "origins": [
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": -2,
@@ -3855,7 +4256,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南窗强光（强光与温差可促出标志性的粉紫红边与叶缘皱褶，盛夏高温适当遮阴通风），高颗粒透水土；-2°C 前入室，冬季 3–4 周干透少水、严禁叶心积水防黑腐。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/144.jpg",
@@ -3867,10 +4270,11 @@
   {
     "id": 145,
     "name": "Sedum 'Gospo'",
-    "zh": "Gospo 景天",
     "family": "Crassulaceae",
     "genus": "Sedum",
-    "nativeRange": "园艺栽培品种",
+    "origins": [
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 0,
@@ -3879,7 +4283,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南/西窗强光（充足光照与温差促出果冻黄绿与红尖状态），50%+ 高颗粒排水土；不耐严霜，0°C 前入室，冬季 3–4 周干透少水、忌冷湿积水。",
     "myPhotos": [
       {
         "url": "photos/145.jpg",
@@ -3895,10 +4298,11 @@
   {
     "id": 146,
     "name": "x Pachyveria 'Yvonne'",
-    "zh": "伊冯厚叶石莲（待确认）",
     "family": "Crassulaceae",
     "genus": "Pachyveria",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Guessed",
     "rarity": 3,
     "minTemp": 0,
@@ -3907,7 +4311,10 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南/西窗强光（维持厚实棱面与白粉状态，勿擦拭叶粉），高颗粒透水土；不耐严霜，0°C 前入室放偏凉亮窗台，冬季 3–4 周干透少水、忌叶心积水。",
+    "traits": [
+      "farina",
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/146.jpg",
@@ -3919,10 +4326,11 @@
   {
     "id": 148,
     "name": "Echeveria 'Green Emerald' Variegata",
-    "zh": "绿翡翠锦",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "园艺栽培品种",
+    "origins": [
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 4,
     "dead": true,
@@ -3932,7 +4340,10 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-direct",
-    "careTip": "明亮散射光至柔和直射光（极高锦斑缺乏叶绿素，盛夏严禁正午暴晒且忌闷热潮湿），70%+ 高颗粒透水土；不耐霜冻，2°C 前入室，冬季 3–4 周干透少水、严禁叶心积水。",
+    "traits": [
+      "variegated",
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/148.jpg",
@@ -3944,10 +4355,12 @@
   {
     "id": 149,
     "name": "Aeonium haworthii",
-    "zh": "豪氏莲花掌 / 绿夕映（待确认）",
     "family": "Crassulaceae",
     "genus": "Aeonium",
-    "nativeRange": "西班牙（加那利群岛）",
+    "origins": [
+      "ES",
+      "IC"
+    ],
     "status": "Guessed",
     "rarity": 1,
     "minTemp": 0,
@@ -3956,7 +4369,6 @@
     "rainHardy": false,
     "season": "winter",
     "light": "full-sun",
-    "careTip": "冬型种（秋冬春生长、盛夏休眠控水），全日照至柔和直射光（盛夏遮阴通风），高颗粒排水土；不耐霜冻，0°C 前入室放明亮冷窗台，冬季生长期干透少水、盛夏控水。",
     "myPhotos": [
       {
         "url": "photos/149.jpg",
@@ -3971,10 +4383,12 @@
   {
     "id": 150,
     "name": "Curio rowleyanus 'Variegata' (syn. Senecio rowleyanus 'Variegata')",
-    "zh": "佛珠锦 / 绿之铃锦",
     "family": "Asteraceae",
     "genus": "Curio",
-    "nativeRange": "南非（园艺栽培品种）",
+    "origins": [
+      "ZA",
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "dead": true,
@@ -3984,7 +4398,10 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光或柔和晨光（南/东/西窗，维持奶白与紫粉锦斑，严忌烈日暴晒和冷风直吹），高颗粒透气土；不耐寒湿，深秋 8–10°C 前入室，等珠体微瘪再少量给水、严忌积水烂根。",
+    "traits": [
+      "hanging-fragile",
+      "variegated"
+    ],
     "myPhotos": [
       {
         "url": "photos/150.jpg",
@@ -3996,10 +4413,11 @@
   {
     "id": 151,
     "name": "Echeveria 'Nacre'",
-    "zh": "珠母贝拟石莲（Nacre）",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "dead": true,
@@ -4009,7 +4427,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南/西窗强光（强光与温差可促出浓烈酒红血斑与紧凑莲座，盛夏高温略遮阴通风），60%+ 高颗粒排水土；干土可耐短时轻霜，强寒潮（≤-2°C）前入室，冬季 3–4 周干透少水、严禁叶心积水。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/151.jpg",
@@ -4021,10 +4441,11 @@
   {
     "id": 152,
     "name": "Echeveria 'Tynie Burger'",
-    "zh": "小汉堡 / Tynie Burger 拟石莲",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": -2,
@@ -4033,7 +4454,10 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南/西窗强光（维持厚实粉紫瓷白莲座与白粉，勿擦拭叶粉，盛夏略遮阴通风），60%+ 高颗粒排水土；干土耐短时轻霜，强寒潮（≤-2°C）前入室，冬季 3–4 周干透少水、严禁叶心积水。",
+    "traits": [
+      "farina",
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/152.jpg",
@@ -4049,10 +4473,11 @@
   {
     "id": 153,
     "name": "x Sedeveria 'Pudgy'",
-    "zh": "胖丁景天石莲（Pudgy）",
     "family": "Crassulaceae",
     "genus": "Sedeveria",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "dead": true,
@@ -4062,7 +4487,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南/西窗强光（保持圆胖紧凑莲座与红褐叶尖/血斑，缺光易徒长），60%+ 高颗粒透水土；干土可耐短时轻霜，强寒潮（≤-2°C）前入室，冬季 3–4 周干透少水、忌叶心积水。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/153.jpg",
@@ -4074,10 +4501,11 @@
   {
     "id": 154,
     "name": "Echeveria 'Tamina'",
-    "zh": "塔米娜拟石莲（Tamina）",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "园艺栽培品种",
+    "origins": [
+      "cultivar"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "dead": true,
@@ -4087,7 +4515,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南/西窗强光（强光与低温温差可促出浓郁暗紫红与霜粉质感，盛夏适当遮阴通风），60%+ 高颗粒排水土；干土耐短时轻霜，强寒潮（≤-2°C）前入室，冬季 3–4 周干透少水、忌叶心积水。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/154.jpg",
@@ -4099,10 +4529,11 @@
   {
     "id": 155,
     "name": "Echeveria elegans x laui",
-    "zh": "月影×雪莲（雪莲月影杂交）",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "园艺杂交种",
+    "origins": [
+      "hybrid"
+    ],
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 0,
@@ -4111,7 +4542,10 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南/西窗强光（维持厚白粉与粉紫果冻边，严禁擦碰叶粉，盛夏避高温闷热），70%+ 高颗粒排水土；受雪莲亲本影响极忌冷湿，0°C 前入室，冬季 3–4 周干透少水、严禁叶心积水。",
+    "traits": [
+      "farina",
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/155.jpg",
@@ -4127,10 +4561,12 @@
   {
     "id": 156,
     "name": "Haworthia marumiana var. batesiana",
-    "zh": "贝氏网纹十二卷 / 贝氏宝草",
     "family": "Asphodelaceae",
     "genus": "Haworthia",
-    "nativeRange": "南非（东开普省格拉夫-里内特一带）",
+    "origins": [
+      "ZA"
+    ],
+    "originSub": "za-graaff-reinet",
     "status": "Confirmed",
     "rarity": 3,
     "minTemp": 0,
@@ -4139,7 +4575,6 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "bright-indirect",
-    "careTip": "明亮散射光或柔和东/西窗光（避免夏季暴晒发暗干尖，易群生爆崽），50%–60% 颗粒排水土；0°C 前入室，冬季 3–4 周干透少水、忌盆土长期冷湿烂根。",
     "myPhotos": [
       {
         "url": "photos/156.jpg",
@@ -4154,10 +4589,12 @@
   {
     "id": 157,
     "name": "Echeveria purpusorum",
-    "zh": "大和锦",
     "family": "Crassulaceae",
     "genus": "Echeveria",
-    "nativeRange": "墨西哥（普埃布拉州、瓦哈卡州）",
+    "origins": [
+      "MX"
+    ],
+    "originSub": "mx-puebla-oaxaca",
     "status": "Confirmed",
     "rarity": 2,
     "dead": true,
@@ -4167,7 +4604,9 @@
     "rainHardy": false,
     "season": "spring-autumn",
     "light": "full-sun",
-    "careTip": "全日照或南窗强光（强光促出深红褐叶背与密布血斑，生长较慢忌闷热），60%+ 高颗粒排水土；干土可耐短时轻霜，强寒潮（≤-2°C）前入室，冬季 3–4 周干透少水、严禁叶心积水。",
+    "traits": [
+      "no-rosette-water"
+    ],
     "myPhotos": [
       {
         "url": "photos/157.jpg",
@@ -4182,10 +4621,12 @@
   {
     "id": 158,
     "name": "Mammillaria polythele (f. inermis)",
-    "zh": "无刺香花球 / 托卢卡无刺丸（多疣乳突球无刺型）",
     "family": "Cactaceae",
     "genus": "Mammillaria",
-    "nativeRange": "墨西哥（伊达尔戈州、瓜纳华托州、克雷塔罗州）",
+    "origins": [
+      "MX"
+    ],
+    "originSub": "mx-hidalgo-gto-qro",
     "status": "Confirmed",
     "rarity": 2,
     "minTemp": 0,
@@ -4194,7 +4635,9 @@
     "rainHardy": false,
     "season": "summer",
     "light": "full-sun",
-    "careTip": "全日照或南窗强光（充足光照防止柱体徒长并促春季顶冠开紫红花环，偶有侧芽返祖长刺属正常现象），70%+ 矿物颗粒排水土；0°C 前入室放明亮凉爽处，冬季彻底断水休眠以防冷湿烂根。",
+    "traits": [
+      "reverting-spines"
+    ],
     "myPhotos": [
       {
         "url": "photos/158.jpg",

@@ -86,10 +86,18 @@ body.filter-open {
 .site-header {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
-  gap: 6px 16px;
+  gap: 8px 16px;
   padding: 4px 0 12px;
+}
+
+.header-titles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+  min-width: 0;
 }
 
 .site-header h1 {
@@ -103,6 +111,42 @@ body.filter-open {
   margin: 0;
   font-size: 0.85rem;
   color: var(--muted);
+}
+
+.lang-switch {
+  display: inline-flex;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 2px;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.lang-btn {
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.lang-btn:hover {
+  color: var(--text);
+}
+
+.lang-btn.active {
+  background: var(--accent);
+  color: #fff;
+}
+
+.lang-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 /* Sticky Compact Toolbar */
@@ -267,6 +311,7 @@ select.sort-select:focus-visible,
 
 @media (prefers-color-scheme: dark) {
   .life-btn.active,
+  .lang-btn.active,
   button.pill.active,
   .filter-badge {
     color: #0b140e;
@@ -1061,6 +1106,11 @@ button.pill.dim {
 
   .site-header h1 {
     font-size: 1.15rem;
+  }
+
+  .lang-btn {
+    padding: 3px 8px;
+    font-size: 0.72rem;
   }
 
   .toolbar {

@@ -1,0 +1,329 @@
+{
+  "meta": {
+    "htmlLang": "fr",
+    "title": "Les Succulentes de Jacques",
+    "description": "Les Succulentes de Jacques — Catalogue de plantes succulentes cultivées sur un balcon orienté sud à Paris : recherche taxonomique, hivernage et guide d'arrosage."
+  },
+  "header": {
+    "skipLink": "Aller à la liste des plantes",
+    "summary_one": "Balcon parisien · {{total}} plante ({{alive}} vivantes · {{dead}} perdues) · {{families}} familles · {{genera}} genres",
+    "summary_other": "Balcon parisien · {{total}} plantes ({{alive}} vivantes · {{dead}} perdues) · {{families}} familles · {{genera}} genres",
+    "summary": "Balcon parisien · {{total}} plantes ({{alive}} vivantes · {{dead}} perdues) · {{families}} familles · {{genera}} genres",
+    "loadFailed": "Échec du chargement"
+  },
+  "toolbar": {
+    "ariaLabel": "Recherche et filtres",
+    "searchPlaceholder": "Rechercher par #, nom latin, nom commun (FR/EN/ZH), famille, origine, entretien ou date...",
+    "searchAria": "Rechercher une plante",
+    "familyAria": "Filtrer par famille",
+    "genusAria": "Filtrer par genre",
+    "sortAria": "Trier par",
+    "allFamilies": "Toutes familles ({{count}})",
+    "allGenera": "Tous genres ({{count}})",
+    "filterBtn": "Filtres",
+    "resultCount": "{{shown}} / {{total}} plantes",
+    "reset": "Réinitialiser",
+    "backToTop": "Haut de page"
+  },
+  "life": {
+    "ariaLabel": "Statut",
+    "alive": "Vivantes",
+    "all": "Toutes",
+    "dead": "Perdues",
+    "deadSearchTerms": "perdue morte decedee dead rip"
+  },
+  "sort": {
+    "id": "Par numéro (#)",
+    "rarityDesc": "Rareté (plus rares d'abord)",
+    "rarityAsc": "Rareté (plus courantes d'abord)",
+    "tempDesc": "Rusticité (plus frileuses d'abord)",
+    "tempAsc": "Rusticité (plus rustiques d'abord)"
+  },
+  "filters": {
+    "paris": "Hivernage à Paris",
+    "water": "Arrosage d'hiver",
+    "season": "Saison de croissance",
+    "light": "Exposition",
+    "status": "Identification",
+    "flags": "Autres critères",
+    "flagRare": "Rares ★4–5",
+    "flagHardy": "Rustiques ≤-8°C"
+  },
+  "panel": {
+    "title": "Filtres",
+    "close": "Fermer les filtres",
+    "reset": "Réinitialiser",
+    "apply_one": "Voir {{count}} résultat",
+    "apply_other": "Voir {{count}} résultats",
+    "apply": "Voir {{count}} résultats"
+  },
+  "chips": {
+    "removeTitle": "Retirer ce filtre",
+    "search": "Recherche : {{value}}",
+    "family": "Famille : {{value}}",
+    "genus": "Genre : {{value}}"
+  },
+  "card": {
+    "copyIdTitle": "Copier le lien vers cette fiche",
+    "familyPending": "Famille à vérifier",
+    "genusPending": "Genre à vérifier",
+    "filterFamilyTitle": "Filtrer par cette famille",
+    "filterGenusTitle": "Filtrer par ce genre",
+    "originNativePrefix": "Origine : ",
+    "originHortPrefix": "Type : ",
+    "careLabel": "Entretien : ",
+    "careFallback": "À compléter / vérifier",
+    "photoReal": "Photo",
+    "photoRealDate": "Photo {{date}}",
+    "photoRef": "Référence",
+    "photoDead": "Perdue",
+    "openLightboxAria": "Agrandir : {{title}}",
+    "imgBroken": "Image indisponible"
+  },
+  "badges": {
+    "dead": "Perdue",
+    "Guessed": "À confirmer",
+    "GuessedTitle": "Identification à confirmer",
+    "Unknown": "Inconnue",
+    "UnknownTitle": "Variété non identifiée",
+    "Confirmed": "Confirmée"
+  },
+  "specs": {
+    "overwinterPending": "Hivernage à évaluer",
+    "overwinterPendingTip": "Température minimale manquante",
+    "tempPending": "🌡 Temp. à vérifier",
+    "tempPendingTip": "Aucune donnée de rusticité fiable",
+    "tempVerify": "à vérifier",
+    "tempTip": "Min. {{min}} / Max. {{max}}"
+  },
+  "season": {
+    "winter": "Hivernale",
+    "summer": "Estivale",
+    "spring-autumn": "Printemps-automne",
+    "winterTip": "Croissance automne-hiver-printemps, dormance estivale",
+    "summerTip": "Croissance printemps-été, repos hivernal au sec",
+    "spring-autumnTip": "Croissance au printemps et à l'automne, ralentissement aux extrêmes"
+  },
+  "light": {
+    "full-sun": "☀ Plein soleil",
+    "bright-direct": "🌤 Soleil doux",
+    "bright-indirect": "⛅ Lumière tamisée",
+    "full-sunTip": "Plein soleil : 5–6+ h de soleil direct",
+    "bright-directTip": "Soleil doux : éviter le soleil brûlant de midi en été",
+    "bright-indirectTip": "Lumière vive sans soleil direct brûlant"
+  },
+  "water": {
+    "stop": "Repos hivernal au sec",
+    "stopShort": "💧 Hiver au sec",
+    "stopTip": "Arrêt total de l'arrosage pendant la dormance hivernale",
+    "keep": "Arrosage hivernal réduit",
+    "keepShort": "💧 Peu d'eau l'hiver",
+    "keepTip": "Arrosage très espacé selon l'état du substrat",
+    "unknownShort": "💧 Hiver à vérifier",
+    "unknownTip": "Besoin d'arrêt hivernal non vérifié"
+  },
+  "rarity": {
+    "1": "Courante",
+    "2": "Assez courante",
+    "3": "Modérée",
+    "4": "Rare",
+    "5": "Très rare",
+    "unknownTip": "Rareté non définie",
+    "tip": "Rareté {{value}}/5 ({{label}})",
+    "searchPrefix": "rareté"
+  },
+  "paris": {
+    "outdoor": {
+      "label": "🌧 Extérieur toute l'année",
+      "mdLabel": "Extérieur toute l'année",
+      "chipLabel": "Extérieur (tolère la pluie)",
+      "tip": "Très rustique (≤-8°C) et tolère la pluie d'hiver en substrat drainant",
+      "searchTerms": "exterieur pluie rustique pleine terre balcon"
+    },
+    "shelter": {
+      "label": "☂ Balcon abrité",
+      "mdLabel": "Balcon abrité de la pluie",
+      "chipLabel": "Balcon abrité",
+      "tip": "Rustique ≤ -8°C : passe l'hiver dehors à l'abri de la pluie",
+      "searchTerms": "balcon abrite pluie protege"
+    },
+    "frost-buffer": {
+      "label": "🌤 Gelée légère",
+      "mdLabel": "Gelée légère (rentrer par grand froid)",
+      "chipLabel": "Gelée légère (-7~-1°C)",
+      "tip": "Min. -7°C à -1°C : supporte une gelée légère au sec ; rentrer sous ≤ -2°C",
+      "searchTerms": "gelee legere abri froid"
+    },
+    "cool-indoor": {
+      "label": "🏠 Intérieur frais",
+      "mdLabel": "Intérieur frais et lumineux",
+      "chipLabel": "Intérieur frais (0~4°C)",
+      "tip": "Min. 0°C à +4°C : rentrer avant les premières gelées en pièce fraîche et lumineuse",
+      "searchTerms": "interieur frais lumineux hiver"
+    },
+    "warm-indoor": {
+      "label": "🔥 Intérieur chauffé",
+      "mdLabel": "Intérieur chaud",
+      "chipLabel": "Intérieur chaud (≥5°C)",
+      "tip": "Min. ≥ +5°C : frileuse, rentrer dès l'automne (nuits < 8–10°C) au chaud",
+      "searchTerms": "interieur chaud frileuse"
+    },
+    "winterFreezeSuffix": " ; éviter le gel 3 jours après un arrosage hivernal"
+  },
+  "lightbox": {
+    "close": "Fermer",
+    "prev": "Précédente",
+    "next": "Suivante",
+    "openOriginal": "Ouvrir l'originale",
+    "closeBar": "Fermer (Échap)"
+  },
+  "empty": {
+    "noResults": "Aucune plante ne correspond aux critères",
+    "resetAll": "Réinitialiser tous les filtres"
+  },
+  "toast": {
+    "copied": "Lien de #{{id}} copié"
+  },
+  "errors": {
+    "loadPlants": "Impossible de charger les données. Ouvrez la page via un serveur local ou l'URL du site."
+  },
+  "origins": {
+    "hybrid": "Hybride horticole",
+    "cultivar": "Cultivar horticole",
+    "selection": "Sélection horticole",
+    "unknown": "À vérifier",
+    "region:africa": "Afrique",
+    "region:east-africa": "Afrique de l'Est",
+    "region:arabian-peninsula": "Péninsule arabique",
+    "region:south-asia": "Asie du Sud",
+    "region:caucasus": "Caucase",
+    "region:balkans": "Balkans"
+  },
+  "originSubs": {
+    "za-graaff-reinet": "Cap-Oriental, région de Graaff-Reinet",
+    "mx-north-central": "centre-nord du Mexique",
+    "mx-central": "centre du Mexique",
+    "mx-puebla-oaxaca": "Puebla, Oaxaca",
+    "mx-hidalgo-gto-qro": "Hidalgo, Guanajuato, Querétaro",
+    "mx-parents": "parents originaires du Mexique",
+    "br-northeast": "Nord-Est",
+    "br-rio-grande-do-sul": "Rio Grande do Sul",
+    "bo-santa-cruz": "Santa Cruz",
+    "us-or-ca-coast": "côte de l'Oregon à la Californie"
+  },
+  "careGen": {
+    "light": {
+      "full-sun": "Plein soleil ou fenêtre sud/ouest lumineuse",
+      "bright-direct": "Lumière vive avec soleil doux (ombrer à midi en été)",
+      "bright-indirect": "Lumière vive tamisée (éviter le soleil brûlant)",
+      "unknown": "Exposition à vérifier"
+    },
+    "substrate": {
+      "gritty": "substrat très drainant",
+      "mineral-60": "substrat minéral à 60 %+",
+      "mineral-80": "substrat minéral à 80 %+",
+      "epiphyte": "mélange épiphyte aéré"
+    },
+    "winter": {
+      "outdoor": "Rustique et tolère la pluie : extérieur toute l'année à Paris sans arrosage hivernal (drainage parfait requis)",
+      "shelter": "Très résistante au froid sec (jusqu'à {{minTemp}}°C) : abritée de la pluie sur le balcon, quasi au sec l'hiver",
+      "frost-buffer_keep": "Supporte une gelée légère au sec ; rentrer avant {{minTemp}}°C, peu d'eau toutes les 3–4 semaines",
+      "frost-buffer_stop": "Rentrer au frais et au lumineux avant {{minTemp}}°C ; arrêt total de l'arrosage l'hiver",
+      "frost-buffer_winter": "Espèce hivernale (repos estival) ; protéger sous {{minTemp}}°C et éviter le gel après arrosage",
+      "cool-indoor_keep": "Rentrer avant {{minTemp}}°C en pièce fraîche et lumineuse ; léger arrosage toutes les 3–4 semaines",
+      "cool-indoor_stop": "Rentrer avant {{minTemp}}°C en pièce fraîche ; repos hivernal strictement au sec",
+      "cool-indoor_winter": "Espèce hivernale (repos estival) ; rentrer avant {{minTemp}}°C à la lumière, arroser quand le substrat sèche",
+      "warm-indoor_keep": "Rentrer avant {{minTemp}}°C en intérieur chauffé ; arroser très modérément toutes les 3–5 semaines",
+      "warm-indoor_stop": "Rentrer avant {{minTemp}}°C au chaud ; arrêt complet de l'arrosage pendant le repos hivernal",
+      "warm-indoor_winter": "Espèce hivernale (repos estival) ; rentrer avant {{minTemp}}°C à la lumière, arrosage modéré après séchage",
+      "unknown": "Hivernage et arrosage d'hiver à vérifier"
+    }
+  },
+  "traits": {
+    "farina": "ne pas toucher ni mouiller la pruine",
+    "no-rosette-water": "éviter l'eau au cœur de la rosette",
+    "furry": "feuillage duveteux : ne pas mouiller",
+    "variegated": "panachure sensible au soleil brûlant d'été",
+    "toxic-sap": "sève laiteuse toxique (porter des gants)",
+    "toxic-pet": "toxique pour humains et animaux",
+    "glochids": "glochides urticants : manipuler avec des gants épais",
+    "monocarpic-offsets": "rosette monocarpique (les rejets prennent le relais)",
+    "window-leaf": "éviter le soleil direct sur les fenêtres foliaires",
+    "hanging-fragile": "idéale en suspension, feuilles fragiles",
+    "lithops-split": "au sec jusqu'à la fin de la mue printanière, ne pas retirer l'ancienne peau",
+    "conophytum-sheath": "quasi au sec en été sous gaine sèche, ne pas forcer la mue",
+    "rose-dormancy": "se referme en « rose » en dormance estivale",
+    "epiphyte-budding": "garder légèrement humide pendant la floraison automne-hiver",
+    "winter-deciduous": "perte normale des feuilles en dormance hivernale",
+    "summer-deciduous": "perte normale des feuilles en dormance estivale",
+    "acidic-soil": "préfère un substrat légèrement acide et une eau douce",
+    "creeping-stem": "port naturellement courbé ou rampant avec l'âge",
+    "reverting-spines": "quelques rejets peuvent réapparaître avec des épines",
+    "plantlets-self-sow": "bulbilles foliaires très prolifiques"
+  },
+  "names": {
+    "1": "Pourpier de Cooper / Ficoïde de Cooper",
+    "2": "Orpin de Palmer",
+    "3": "Arbre de jade miniature / Colliers",
+    "4": "Orpin de Stahl",
+    "5": "Arbre de jade à feuilles obliques",
+    "8": "Haworthie zébrée",
+    "9": "Mère de milliers",
+    "13": "Echeveria Topsy Turvy",
+    "14": "Cactus de Noël",
+    "15": "Patte d'ours",
+    "16": "Collier de perles",
+    "17": "Craie bleue",
+    "24": "Cotylédon pendant",
+    "25": "Pierre de lune",
+    "26": "Haworthia cymbiformis",
+    "27": "Euphorbe trigone / Cactus cathédrale",
+    "28": "Arbre de jade bleu",
+    "29": "Crassula sapin",
+    "30": "Queue de rat / Crassula mousse",
+    "31": "Haricot de gelée / Orpin rubrotinctum",
+    "32": "Étoile des rochers",
+    "39": "Arbre à éléphants",
+    "42": "Perle de Nuremberg",
+    "43": "Arbre à éléphants panaché",
+    "47": "Langue de belle-mère cylindrique",
+    "48": "Jade chinois",
+    "50": "Oreilles de Shrek / Arbre de jade Gollum",
+    "51": "Plante porcelaine",
+    "52": "Arbre de jade ondulé",
+    "57": "Arbre de jade / Plante de l'amitié",
+    "61": "Aloès des montagnes",
+    "64": "Agave de la reine Victoria",
+    "65": "Queue de singe",
+    "72": "Haworthia cooperi",
+    "73": "Arbre de jade panaché",
+    "77": "Feu de camp",
+    "79": "Plante chandelle",
+    "81": "Orpin des rochers doré",
+    "82": "Orpin des rochers 'Angelina'",
+    "83": "Orpin bâtard pourpre",
+    "84": "Collier de bananes",
+    "87": "Euphorbe obèse / Ballon de baseball",
+    "91": "Épi de maïs panaché",
+    "98": "Bonnet d'évêque",
+    "104": "Sansevieria samouraï",
+    "106": "Joubarbe à toile d'araignée",
+    "107": "Orteils de bébé",
+    "109": "Patte d'ours panachée",
+    "110": "Collier de perles carrées",
+    "125": "Queue d'âne",
+    "126": "Aloès aristé / Plante dentelle",
+    "129": "Echeveria cireux",
+    "130": "Chouette noire / Aeonium pourpre",
+    "132": "Orpin spatulé 'Cape Blanco'",
+    "133": "Plante-caillou",
+    "136": "Raquette panachée",
+    "138": "Cactus vieil homme péruvien",
+    "139": "Mère de milliers verte",
+    "141": "Oreilles de lapin blanches",
+    "142": "Mammillaire épineuse",
+    "143": "Mammillaire de Matuda",
+    "150": "Collier de perles panaché",
+    "158": "Mammillaire sans épines"
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "meta": {
+    "htmlLang": "en",
+    "title": "Les Succulentes de Jacques",
+    "description": "Les Succulentes de Jacques — Paris south-facing balcony succulent catalog with taxonomy search, overwintering tiers, hardiness, and winter watering guide."
+  },
+  "header": {
+    "skipLink": "Skip to plant list",
+    "summary_one": "Paris balcony catalog · {{total}} plant ({{alive}} alive · {{dead}} lost) · {{families}} families · {{genera}} genera",
+    "summary_other": "Paris balcony catalog · {{total}} plants ({{alive}} alive · {{dead}} lost) · {{families}} families · {{genera}} genera",
+    "summary": "Paris balcony catalog · {{total}} plants ({{alive}} alive · {{dead}} lost) · {{families}} families · {{genera}} genera",
+    "loadFailed": "Failed to load data"
+  },
+  "toolbar": {
+    "ariaLabel": "Search and filters",
+    "searchPlaceholder": "Search by #, scientific or common name (EN/FR/ZH), family, origin, care, or photo date...",
+    "searchAria": "Search plants",
+    "familyAria": "Filter by family",
+    "genusAria": "Filter by genus",
+    "sortAria": "Sort by",
+    "allFamilies": "All families ({{count}})",
+    "allGenera": "All genera ({{count}})",
+    "filterBtn": "Filters",
+    "resultCount": "Showing {{shown}} / {{total}} plants",
+    "reset": "Reset filters",
+    "backToTop": "Back to top"
+  },
+  "life": {
+    "ariaLabel": "Status",
+    "alive": "Alive",
+    "all": "All",
+    "dead": "Lost",
+    "deadSearchTerms": "lost dead deceased rip"
+  },
+  "sort": {
+    "id": "Sort by ID (#)",
+    "rarityDesc": "Rarity (rarest first)",
+    "rarityAsc": "Rarity (common first)",
+    "tempDesc": "Hardiness (tender first)",
+    "tempAsc": "Hardiness (hardiest first)"
+  },
+  "filters": {
+    "paris": "Paris overwintering",
+    "water": "Winter watering",
+    "season": "Growth season",
+    "light": "Light needs",
+    "status": "ID status",
+    "flags": "Other traits",
+    "flagRare": "Rare ★4–5",
+    "flagHardy": "Hardy ≤-8°C"
+  },
+  "panel": {
+    "title": "Filters",
+    "close": "Close filters",
+    "reset": "Reset",
+    "apply_one": "Show {{count}} result",
+    "apply_other": "Show {{count}} results",
+    "apply": "Show {{count}} results"
+  },
+  "chips": {
+    "removeTitle": "Remove filter",
+    "search": "Search: {{value}}",
+    "family": "Family: {{value}}",
+    "genus": "Genus: {{value}}"
+  },
+  "card": {
+    "copyIdTitle": "Copy direct link",
+    "familyPending": "Family TBD",
+    "genusPending": "Genus TBD",
+    "filterFamilyTitle": "Filter by family",
+    "filterGenusTitle": "Filter by genus",
+    "originNativePrefix": "Native: ",
+    "originHortPrefix": "Origin: ",
+    "careLabel": "Care: ",
+    "careFallback": "To be confirmed",
+    "photoReal": "Photo",
+    "photoRealDate": "Photo {{date}}",
+    "photoRef": "Reference",
+    "photoDead": "Lost",
+    "openLightboxAria": "View full size: {{title}}",
+    "imgBroken": "Image unavailable"
+  },
+  "badges": {
+    "dead": "Lost",
+    "Guessed": "Tentative",
+    "GuessedTitle": "ID to be confirmed",
+    "Unknown": "Unknown",
+    "UnknownTitle": "Not yet identified",
+    "Confirmed": "Confirmed"
+  },
+  "specs": {
+    "overwinterPending": "Overwintering TBD",
+    "overwinterPendingTip": "Missing minimum temperature data",
+    "tempPending": "🌡 Temp. TBD",
+    "tempPendingTip": "No reliable temperature range yet",
+    "tempVerify": "TBD",
+    "tempTip": "Min {{min}} / Max {{max}}"
+  },
+  "season": {
+    "winter": "Winter grower",
+    "summer": "Summer grower",
+    "spring-autumn": "Spring–autumn",
+    "winterTip": "Active autumn–spring; dormant in peak summer",
+    "summerTip": "Active spring–summer; rests dry in winter",
+    "spring-autumnTip": "Active spring & autumn; slows in extreme heat or cold"
+  },
+  "light": {
+    "full-sun": "☀ Full sun",
+    "bright-direct": "🌤 Bright direct",
+    "bright-indirect": "⛅ Bright indirect",
+    "full-sunTip": "Full sun: 5–6+ hrs direct sun daily",
+    "bright-directTip": "Bright light with gentle sun; shade from harsh summer midday",
+    "bright-indirectTip": "Bright indirect / east window; avoid scorching direct sun"
+  },
+  "water": {
+    "stop": "Dry winter dormancy",
+    "stopShort": "💧 Dry winter",
+    "stopTip": "Withhold water completely during winter dormancy",
+    "keep": "Minimal winter water",
+    "keepShort": "💧 Light winter water",
+    "keepTip": "No strict dry rest; water sparingly when completely dry",
+    "unknownShort": "💧 Winter TBD",
+    "unknownTip": "Winter watering requirement not yet verified"
+  },
+  "rarity": {
+    "1": "Common",
+    "2": "Fairly common",
+    "3": "Moderate",
+    "4": "Rare",
+    "5": "Very rare",
+    "unknownTip": "Rarity unrated",
+    "tip": "Rarity {{value}}/5 ({{label}})",
+    "searchPrefix": "rarity"
+  },
+  "paris": {
+    "outdoor": {
+      "label": "🌧 Year-round outdoors",
+      "mdLabel": "Year-round outdoors (rain-hardy)",
+      "chipLabel": "Outdoors (rain-hardy)",
+      "tip": "Very hardy (≤-8°C) and tolerates winter rain in gritty drainage",
+      "searchTerms": "outdoors rain hardy year round"
+    },
+    "shelter": {
+      "label": "☂ Sheltered balcony",
+      "mdLabel": "Sheltered balcony",
+      "chipLabel": "Sheltered balcony",
+      "tip": "Hardy ≤ -8°C: overwinters outdoors protected from rain",
+      "searchTerms": "sheltered balcony rain cover"
+    },
+    "frost-buffer": {
+      "label": "🌤 Light-frost buffer",
+      "mdLabel": "Light-frost buffer",
+      "chipLabel": "Frost buffer (-7~-1°C)",
+      "tip": "Min -7°C to -1°C: handles light dry frost; bring inside before ≤ -2°C",
+      "searchTerms": "frost buffer cold snap move inside"
+    },
+    "cool-indoor": {
+      "label": "🏠 Cool indoors",
+      "mdLabel": "Cool bright indoors",
+      "chipLabel": "Cool indoors (0~4°C)",
+      "tip": "Min 0°C to +4°C: move to a cool bright windowsill before frost",
+      "searchTerms": "cool indoors windowsill frost"
+    },
+    "warm-indoor": {
+      "label": "🔥 Warm indoors",
+      "mdLabel": "Warm indoors",
+      "chipLabel": "Warm indoors (≥5°C)",
+      "tip": "Min ≥ +5°C: tender; move inside early when nights drop below 8–10°C",
+      "searchTerms": "warm indoors tender heat"
+    },
+    "winterFreezeSuffix": "; avoid freezing for 3 days after winter watering"
+  },
+  "lightbox": {
+    "close": "Close",
+    "prev": "Previous",
+    "next": "Next",
+    "openOriginal": "Open original",
+    "closeBar": "Close (Esc)"
+  },
+  "empty": {
+    "noResults": "No plants match the current filters",
+    "resetAll": "Reset all filters"
+  },
+  "toast": {
+    "copied": "Copied link to #{{id}}"
+  },
+  "errors": {
+    "loadPlants": "Unable to load data files. Please open via a local server or website URL."
+  },
+  "origins": {
+    "hybrid": "Horticultural hybrid",
+    "cultivar": "Cultivar",
+    "selection": "Horticultural selection",
+    "unknown": "Unverified",
+    "region:africa": "Africa",
+    "region:east-africa": "East Africa",
+    "region:arabian-peninsula": "Arabian Peninsula",
+    "region:south-asia": "South Asia",
+    "region:caucasus": "Caucasus",
+    "region:balkans": "Balkans"
+  },
+  "originSubs": {
+    "za-graaff-reinet": "Eastern Cape, Graaff-Reinet area",
+    "mx-north-central": "north-central Mexico",
+    "mx-central": "central Mexico",
+    "mx-puebla-oaxaca": "Puebla, Oaxaca",
+    "mx-hidalgo-gto-qro": "Hidalgo, Guanajuato, Querétaro",
+    "mx-parents": "parentage from Mexico",
+    "br-northeast": "Northeast",
+    "br-rio-grande-do-sul": "Rio Grande do Sul",
+    "bo-santa-cruz": "Santa Cruz",
+    "us-or-ca-coast": "Oregon to California coast"
+  },
+  "careGen": {
+    "light": {
+      "full-sun": "Full sun or bright south/west window",
+      "bright-direct": "Bright light with gentle direct sun (shade midday summer)",
+      "bright-indirect": "Bright indirect light (avoid harsh direct sun)",
+      "unknown": "Light needs to verify"
+    },
+    "substrate": {
+      "gritty": "gritty fast-draining succulent mix",
+      "mineral-60": "60%+ gritty mineral mix",
+      "mineral-80": "80%+ pure mineral grit",
+      "epiphyte": "airy organic-gritty epiphyte mix"
+    },
+    "winter": {
+      "outdoor": "Cold- and rain-hardy: year-round outdoors in Paris with no winter watering (excellent drainage required)",
+      "shelter": "Very cold-hardy in dry soil (to {{minTemp}}°C): sheltered from rain outdoors, keep nearly dry in winter",
+      "frost-buffer_keep": "Handles light dry frost; bring inside before {{minTemp}}°C, water sparingly every 3–4 weeks",
+      "frost-buffer_stop": "Bring to a cool bright spot before {{minTemp}}°C; keep completely dry in winter dormancy",
+      "frost-buffer_winter": "Winter grower (summer dormant); shelter before {{minTemp}}°C and protect from freeze after watering",
+      "cool-indoor_keep": "Bring inside before {{minTemp}}°C to a cool bright window; light water every 3–4 weeks",
+      "cool-indoor_stop": "Bring inside before {{minTemp}}°C to a cool bright spot; withhold water completely in winter",
+      "cool-indoor_winter": "Winter grower (summer dormant); bring inside before {{minTemp}}°C and water as top soil dries",
+      "warm-indoor_keep": "Bring inside before {{minTemp}}°C to a warm room; water sparingly every 3–5 weeks",
+      "warm-indoor_stop": "Bring inside before {{minTemp}}°C to a warm spot; keep completely dry during winter dormancy",
+      "warm-indoor_winter": "Winter grower (summer dormant); bring inside before {{minTemp}}°C to bright warmth, light water when dry",
+      "unknown": "Overwintering and winter watering to verify"
+    }
+  },
+  "traits": {
+    "farina": "do not rub or wet the powdery farina",
+    "no-rosette-water": "avoid water sitting in the rosette center",
+    "furry": "avoid wetting fuzzy leaves",
+    "variegated": "protect variegation from harsh summer sun",
+    "toxic-sap": "toxic milky sap — wear gloves when handling",
+    "toxic-pet": "toxic to pets and humans",
+    "glochids": "fine barbed glochids — handle with tongs or thick gloves",
+    "monocarpic-offsets": "monocarpic rosettes (offsets continue growth)",
+    "window-leaf": "shield leaf windows from harsh scorching sun",
+    "hanging-fragile": "suited for hanging pots; fragile leaves drop easily",
+    "lithops-split": "keep dry until spring splitting finishes; do not peel old leaves",
+    "conophytum-sheath": "nearly dry inside papery sheath in summer; do not force peeling",
+    "rose-dormancy": "curls tightly into a rosebud during summer dormancy",
+    "epiphyte-budding": "keep lightly moist while budding and blooming in autumn–winter",
+    "winter-deciduous": "normally drops leaves during winter dormancy",
+    "summer-deciduous": "normally drops leaves during summer dormancy",
+    "acidic-soil": "prefers slightly acidic soil and soft water",
+    "creeping-stem": "naturally leans or creeps as stems mature",
+    "reverting-spines": "occasional offsets may revert with spines",
+    "plantlets-self-sow": "leaf-margin plantlets readily drop and self-sow"
+  },
+  "names": {
+    "1": "Trailing Ice Plant",
+    "2": "Palmer's Sedum",
+    "3": "String of Buttons",
+    "4": "Coral Beads",
+    "5": "Oblique Jade Plant",
+    "8": "Zebra Haworthia",
+    "9": "Mother of Thousands",
+    "13": "Topsy Turvy Echeveria",
+    "14": "Thanksgiving / Christmas Cactus",
+    "15": "Bear's Paw",
+    "16": "String of Pearls",
+    "17": "Blue Chalksticks",
+    "23": "Ivory Towers / String of Buttons",
+    "24": "Cliff Cotyledon",
+    "25": "Moonstones",
+    "26": "Cathedral Window Haworthia",
+    "27": "African Milk Tree",
+    "28": "Blue Bird Silver Jade",
+    "29": "Miniature Pine Tree",
+    "30": "Watch Chain",
+    "31": "Jelly Bean Plant",
+    "32": "Baby's Necklace / Kebab Bush",
+    "35": "Variegated Sunset Jade",
+    "37": "Zebra Haworthia",
+    "39": "Elephant Bush",
+    "42": "Pearl of Nuremberg",
+    "43": "Variegated Elephant Bush",
+    "47": "African Spear / Cylindrical Snake Plant",
+    "48": "Chinese Jade",
+    "50": "Gollum Jade / Shrek Ears",
+    "51": "Ghost Plant",
+    "52": "Ripple Jade",
+    "57": "Jade Plant",
+    "61": "Mountain Aloe",
+    "64": "Queen Victoria Agave",
+    "65": "Monkey Tail Cactus",
+    "66": "Pickle Plant",
+    "72": "Glass Window Haworthia",
+    "73": "Variegated Jade Plant",
+    "77": "Campfire Crassula",
+    "79": "Candle Plant / Hot Dog Cactus",
+    "81": "Golden Reflexed Stonecrop",
+    "82": "Angelina Stonecrop",
+    "83": "Dragon's Blood Sedum",
+    "84": "String of Bananas",
+    "86": "Variegated Fairy Washboard",
+    "87": "Baseball Plant",
+    "91": "Variegated Corn Cob Euphorbia",
+    "98": "Bishop's Cap Cactus",
+    "100": "Horse's Teeth",
+    "104": "Samurai Dwarf Snake Plant",
+    "106": "Cobweb Houseleek",
+    "107": "Baby Toes",
+    "109": "Variegated Bear's Paw",
+    "110": "Baby's Necklace",
+    "125": "Burro's Tail",
+    "126": "Lace Aloe",
+    "129": "Molded Wax Agave",
+    "130": "Black Rose Aeonium",
+    "132": "Broadleaf Stonecrop",
+    "133": "Living Stones",
+    "136": "Variegated Joseph's Coat",
+    "138": "Peruvian Old Lady Cactus",
+    "139": "Mother of Thousands",
+    "140": "Blue Torch Cactus",
+    "141": "White Bunny Ears",
+    "142": "Red-Headed Irishman",
+    "143": "Matuda's Mammillaria",
+    "150": "Variegated String of Pearls",
+    "158": "Spineless Mammillaria"
+  }
+}

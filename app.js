@@ -2,67 +2,8 @@
 
 let PLANTS = [];
 const PLANT_BY_ID = new Map();
-
-const FAMILY_ZH = {
-  Crassulaceae: '景天科',
-  Asphodelaceae: '阿福花科',
-  Asparagaceae: '天门冬科',
-  Asteraceae: '菊科',
-  Euphorbiaceae: '大戟科',
-  Aizoaceae: '番杏科',
-  Cactaceae: '仙人掌科',
-  Piperaceae: '胡椒科',
-  Didiereaceae: '刺戟木科',
-  Anacampserotaceae: '回欢草科'
-};
-
-const GENUS_ZH = {
-  Crassula: '青锁龙属',
-  Echeveria: '拟石莲花属',
-  Sedum: '景天属',
-  Aeonium: '莲花掌属',
-  Agave: '龙舌兰属',
-  Cotyledon: '银波锦属',
-  Haworthia: '十二卷属',
-  Euphorbia: '大戟属',
-  Haworthiopsis: '条纹十二卷属',
-  Curio: '千里光/仙人笔属',
-  Graptoveria: '风车石莲属',
-  Pachyphytum: '厚叶草属',
-  Sedeveria: '景天石莲属',
-  Aloe: '芦荟属',
-  Kalanchoe: '伽蓝菜属',
-  Portulacaria: '马齿苋树属',
-  Petrosedum: '岩景天属',
-  Peperomia: '草胡椒属',
-  Kleinia: '仙人笔属',
-  Anacampseros: '回欢草属',
-  Aristaloe: '绫锦芦荟属',
-  Astrophytum: '星球属',
-  Cleistocactus: '管花柱属',
-  Conophytum: '肉锥花属',
-  Delosperma: '露子花属',
-  Dracaena: '龙血树/虎尾兰属',
-  Espostoa: '老乐柱属',
-  Fenestraria: '棒叶花属',
-  Gasteraloe: '鲨鱼掌芦荟属',
-  Gasteria: '鲨鱼掌属',
-  Glottiphyllum: '舌叶花属',
-  Graptopetalum: '风车草属',
-  Graptosedum: '风车景天属',
-  Gymnocalycium: '裸萼球属',
-  Lithops: '生石花属',
-  Mammillaria: '乳突球属',
-  Opuntia: '仙人掌属',
-  Pachyveria: '厚叶石莲属',
-  Phedimus: '费菜属',
-  Pilosocereus: '毛柱属',
-  Sansevieria: '虎尾兰属',
-  Schlumbergera: '蟹爪兰属',
-  Sempervivum: '长生草属',
-  Sinocrassula: '石莲属',
-  Titanopsis: '天女属'
-};
+const LOCALES = { zh: null, fr: null, en: null };
+const SUPPORTED_LANGS = ['zh', 'fr', 'en'];
 
 const ALLOWED_LIFE = new Set(['alive', 'all', 'dead']);
 const ALLOWED_SORT = new Set(['id', 'rarity-desc', 'rarity-asc', 'temp-desc', 'temp-asc']);
@@ -71,35 +12,6 @@ const ALLOWED_WATER = new Set(['stop', 'keep']);
 const ALLOWED_SEASON = new Set(['winter', 'summer', 'spring-autumn']);
 const ALLOWED_LIGHT = new Set(['full-sun', 'bright-direct', 'bright-indirect']);
 const ALLOWED_STATUS = new Set(['Confirmed', 'Guessed', 'Unknown']);
-
-const CHIP_LABELS = {
-  paris: Object.fromEntries(
-    Object.entries(classifyParis.TIERS).map(([k, v]) => [k, v.chipLabel])
-  ),
-  water: {
-    stop: '冬季彻底断水',
-    keep: '冬季可少水'
-  },
-  season: {
-    winter: '冬型种',
-    summer: '夏型种',
-    'spring-autumn': '春秋型'
-  },
-  light: {
-    'full-sun': '全日照',
-    'bright-direct': '柔和直射',
-    'bright-indirect': '散射光'
-  },
-  status: {
-    Confirmed: '已确认',
-    Guessed: '待确认',
-    Unknown: '未知'
-  },
-  flags: {
-    rare: '高稀有 ★4–5',
-    hardy: '耐严寒 ≤-8°C'
-  }
-};
 
 const state = {
   life: 'alive',
@@ -116,6 +28,9 @@ const state = {
 };
 
 let urlHadExplicitLife = false;
+let urlHadExplicitLang = false;
+let activeLang = 'zh';
+let i18nReady = false;
 let searchDebounceTimer = null;
 let toastTimer = null;
 let highlightTimer = null;
@@ -127,6 +42,91 @@ let lbIndex = 0;
 let lbTriggerEl = null;
 let lbTouchStartX = 0;
 let lbTouchStartY = 0;
+
+function hasI18next() {
+  return Boolean(typeof globalThis.i18next === 'object' && globalThis.i18next && typeof globalThis.i18next.t === 'function');
+}
+
+function detectFallbackLang() {
+  const params = new URLSearchParams(window.location.search);
+  const q = (params.get('lang') || '').slice(0, 2).toLowerCase();
+  if (SUPPORTED_LANGS.includes(q)) return q;
+  try {
+    const saved = (localStorage.getItem('succulents_lang') || '').slice(0, 2).toLowerCase();
+    if (SUPPORTED_LANGS.includes(saved)) return saved;
+  } catch (_) { /* ignore storage errors */ }
+  const nav = (navigator.language || (navigator.languages && navigator.languages[0]) || 'en').slice(0, 2).toLowerCase();
+  return SUPPORTED_LANGS.includes(nav) ? nav : 'en';
+}
+
+function lookupDotPath(obj, path) {
+  return path.split('.').reduce((acc, part) => (acc && acc[part] !== undefined ? acc[part] : undefined), obj);
+}
+
+function fallbackTranslate(key, opts = {}) {
+  const loc = LOCALES[activeLang] || LOCALES.en || LOCALES.zh || {};
+  let val;
+  if (typeof opts.count === 'number') {
+    const form = opts.count === 1 ? `${key}_one` : `${key}_other`;
+    val = lookupDotPath(loc, form);
+  }
+  if (val === undefined) val = lookupDotPath(loc, key);
+  if (val === undefined && LOCALES.en) val = lookupDotPath(LOCALES.en, key);
+  if (val === undefined && LOCALES.zh) val = lookupDotPath(LOCALES.zh, key);
+  if (typeof val !== 'string') return key;
+  return val.replace(/\{\{(\w+)\}\}/g, (_, k) => (opts[k] !== undefined ? String(opts[k]) : `{{${k}}}`));
+}
+
+function currentLang() {
+  if (i18nReady && hasI18next()) {
+    const raw = (globalThis.i18next.resolvedLanguage || globalThis.i18next.language || activeLang).slice(0, 2);
+    return SUPPORTED_LANGS.includes(raw) ? raw : 'en';
+  }
+  return SUPPORTED_LANGS.includes(activeLang) ? activeLang : 'en';
+}
+
+function curLocale() {
+  return LOCALES[currentLang()] || LOCALES.en || LOCALES.zh;
+}
+
+function t(key, opts) {
+  if (i18nReady && hasI18next()) {
+    return globalThis.i18next.t(key, opts);
+  }
+  return fallbackTranslate(key, opts);
+}
+
+function getFamilyDisplay(fam) {
+  if (!fam) return '';
+  if (currentLang() === 'zh' && LOCALES.zh?.families?.[fam]) {
+    return `${LOCALES.zh.families[fam]} ${fam}`;
+  }
+  return fam;
+}
+
+function getGenusDisplay(gen) {
+  if (!gen) return '';
+  if (currentLang() === 'zh' && LOCALES.zh?.genera?.[gen]) {
+    return `${LOCALES.zh.genera[gen]} ${gen}`;
+  }
+  return gen;
+}
+
+function getChipLabel(group, value) {
+  if (group === 'paris') {
+    const meta = classifyParis.getMeta(value, null, curLocale()?.paris);
+    return meta ? meta.chipLabel : value;
+  }
+  if (group === 'water') return t(`water.${value}`);
+  if (group === 'season') return t(`season.${value}`);
+  if (group === 'light') return t(`light.${value}`);
+  if (group === 'status') return t(`badges.${value}`);
+  if (group === 'flags') {
+    if (value === 'rare') return t('filters.flagRare');
+    if (value === 'hardy') return t('filters.flagHardy');
+  }
+  return value;
+}
 
 function getThumbUrl(url) {
   if (!url) return url;
@@ -156,64 +156,49 @@ function computeParisBucket(plant) {
 
 function buildHaystack(p) {
   const dates = (p.myPhotos || []).map(x => x.date || '').join(' ');
-  const deadTxt = p.dead ? '已故 已死 死了 dead rip' : '';
-  const waterTxt = p.winterWaterStop === true
-    ? '冬季彻底断水 断水'
-    : p.winterWaterStop === false
-      ? '冬季可少水 不要求断水'
-      : '';
-  const parisMeta = classifyParis.getMeta(p._parisBucket, p);
-  const rainTxt = parisMeta ? parisMeta.searchTerms : '';
-  const seasonTxt = p.season === 'winter'
-    ? '冬型种'
-    : p.season === 'summer'
-      ? '夏型种'
-      : p.season === 'spring-autumn'
-        ? '春秋型'
-        : '';
-  const lightTxt = p.light === 'full-sun'
-    ? '全日照'
-    : p.light === 'bright-direct'
-      ? '柔和直射'
-      : p.light === 'bright-indirect'
-        ? '散射光'
-        : '';
-  const statusZh = p.status === 'Confirmed'
-    ? '已确认'
-    : p.status === 'Guessed'
-      ? '待确认'
-      : p.status === 'Unknown'
-        ? '未知'
-        : '';
-  const rarityTxt = Number.isFinite(p.rarity) ? `稀有度 ★${p.rarity}` : '';
-  const famZh = p.family && FAMILY_ZH[p.family] ? FAMILY_ZH[p.family] : '';
-  const genZh = p.genus && GENUS_ZH[p.genus] ? GENUS_ZH[p.genus] : '';
-  const minTxt = Number.isFinite(p.minTemp) ? `${p.minTemp}°c` : '';
-  const maxTxt = Number.isFinite(p.maxTemp) ? `${p.maxTemp}°c` : '';
-
-  return [
+  const parts = [
     `#${p.id}`,
     String(p.id),
     p.name || '',
-    p.zh || '',
     p.family || '',
-    famZh,
     p.genus || '',
-    genZh,
-    p.nativeRange || '',
-    p.careTip || '',
-    p.status || '',
-    statusZh,
+    LOCALES.zh?.families?.[p.family] || '',
+    LOCALES.zh?.genera?.[p.genus] || '',
     dates,
-    deadTxt,
-    waterTxt,
-    rainTxt,
-    seasonTxt,
-    lightTxt,
-    rarityTxt,
-    minTxt,
-    maxTxt
-  ].join(' ').toLowerCase();
+    p.status || '',
+    Number.isFinite(p.minTemp) ? `${p.minTemp}°c` : '',
+    Number.isFinite(p.maxTemp) ? `${p.maxTemp}°c` : ''
+  ];
+
+  // Index common names, origins, care terms, status, season, light, and Paris labels in ALL 3 languages
+  for (const lng of SUPPORTED_LANGS) {
+    const loc = LOCALES[lng];
+    if (!loc) continue;
+    const common = CareGenerator.getCommonName(p, loc);
+    if (common) parts.push(common);
+
+    const origin = CareGenerator.formatOrigin(p, lng, loc);
+    if (origin?.text) parts.push(origin.text);
+
+    const care = CareGenerator.formatCareTip(p, lng, loc);
+    if (care) parts.push(care);
+
+    if (p.dead && loc.life?.deadSearchTerms) parts.push(loc.life.deadSearchTerms);
+    if (p.winterWaterStop === true && loc.water?.stop) parts.push(loc.water.stop);
+    else if (p.winterWaterStop === false && loc.water?.keep) parts.push(loc.water.keep);
+
+    const parisMeta = classifyParis.getMeta(p._parisBucket, p, loc.paris);
+    if (parisMeta?.searchTerms) parts.push(parisMeta.searchTerms);
+
+    if (p.season && loc.season?.[p.season]) parts.push(loc.season[p.season]);
+    if (p.light && loc.light?.[p.light]) parts.push(loc.light[p.light]);
+    if (p.status && loc.badges?.[p.status]) parts.push(loc.badges[p.status]);
+    if (Number.isFinite(p.rarity) && loc.rarity?.searchPrefix) {
+      parts.push(`${loc.rarity.searchPrefix} ★${p.rarity}`);
+    }
+  }
+
+  return parts.join(' ').toLowerCase();
 }
 
 function parseSetParam(params, key, allowed, targetSet) {
@@ -227,6 +212,8 @@ function parseSetParam(params, key, allowed, targetSet) {
 
 function readStateFromUrl() {
   const params = new URLSearchParams(window.location.search);
+  urlHadExplicitLang = Boolean(params.get('lang'));
+
   const lifeParam = params.get('life');
   if (lifeParam && ALLOWED_LIFE.has(lifeParam)) {
     state.life = lifeParam;
@@ -268,6 +255,7 @@ function readStateFromUrl() {
 
 function writeStateToUrl() {
   const params = new URLSearchParams();
+  if (urlHadExplicitLang) params.set('lang', currentLang());
   if (state.search.trim()) params.set('q', state.search.trim());
   if (state.life !== 'alive') params.set('life', state.life);
   if (state.family) params.set('family', state.family);
@@ -284,6 +272,34 @@ function writeStateToUrl() {
   const query = params.toString();
   const nextUrl = `${window.location.pathname}${query ? `?${query}` : ''}${window.location.hash}`;
   history.replaceState(null, '', nextUrl);
+}
+
+function localizeStaticDom() {
+  const lng = currentLang();
+  document.documentElement.lang = t('meta.htmlLang');
+  document.title = t('meta.title');
+  const desc = document.querySelector('meta[name="description"]');
+  if (desc) desc.setAttribute('content', t('meta.description'));
+
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.dataset.i18n;
+    el.textContent = t(key);
+  });
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+    el.setAttribute('placeholder', t(el.dataset.i18nPlaceholder));
+  });
+  document.querySelectorAll('[data-i18n-aria-label]').forEach(el => {
+    el.setAttribute('aria-label', t(el.dataset.i18nAriaLabel));
+  });
+  document.querySelectorAll('[data-i18n-title]').forEach(el => {
+    el.setAttribute('title', t(el.dataset.i18nTitle));
+  });
+
+  document.querySelectorAll('.lang-btn[data-lang]').forEach(btn => {
+    const active = btn.dataset.lang === lng;
+    btn.classList.toggle('active', active);
+    btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+  });
 }
 
 function syncControlsFromState() {
@@ -325,10 +341,9 @@ function populateTaxonFilters() {
   const famOptions = [...famCounts.entries()]
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
     .map(([fam, cnt]) => {
-      const zh = FAMILY_ZH[fam] ? `${FAMILY_ZH[fam]} ` : '';
-      return `<option value="${escapeHtml(fam)}">${zh}${escapeHtml(fam)} (${cnt})</option>`;
+      return `<option value="${escapeHtml(fam)}">${escapeHtml(getFamilyDisplay(fam))} (${cnt})</option>`;
     });
-  famSelect.innerHTML = `<option value="">全部科 (${famCounts.size})</option>` + famOptions.join('');
+  famSelect.innerHTML = `<option value="">${escapeHtml(t('toolbar.allFamilies', { count: famCounts.size }))}</option>` + famOptions.join('');
   famSelect.value = state.family;
 
   const genCounts = new Map();
@@ -343,10 +358,9 @@ function populateTaxonFilters() {
   const genOptions = [...genCounts.entries()]
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
     .map(([gen, cnt]) => {
-      const zh = GENUS_ZH[gen] ? `${GENUS_ZH[gen]} ` : '';
-      return `<option value="${escapeHtml(gen)}">${zh}${escapeHtml(gen)} (${cnt})</option>`;
+      return `<option value="${escapeHtml(gen)}">${escapeHtml(getGenusDisplay(gen))} (${cnt})</option>`;
     });
-  genSelect.innerHTML = `<option value="">全部属 (${genCounts.size})</option>` + genOptions.join('');
+  genSelect.innerHTML = `<option value="">${escapeHtml(t('toolbar.allGenera', { count: genCounts.size }))}</option>` + genOptions.join('');
   genSelect.value = state.genus;
 }
 
@@ -458,88 +472,66 @@ function getAllPhotos(p) {
 
 function rarityBadge(r) {
   if (!Number.isFinite(r) || r < 1 || r > 5) {
-    return '<span class="badge r-unknown" title="稀有度待定">★?</span>';
+    return `<span class="badge r-unknown" title="${escapeHtml(t('rarity.unknownTip'))}">★?</span>`;
   }
-  const labels = {
-    1: '常见',
-    2: '较常见',
-    3: '中等',
-    4: '较稀有',
-    5: '极稀有'
-  };
-  const label = labels[r] || '';
-  return `<span class="badge r-${r}" title="稀有度 ${r}/5（${label}）">★${r}</span>`;
+  const label = t(`rarity.${r}`);
+  return `<span class="badge r-${r}" title="${escapeHtml(t('rarity.tip', { value: r, label }))}">★${r}</span>`;
 }
 
 function statusBadge(status) {
   if (status === 'Guessed') {
-    return '<span class="badge Guessed" title="学名待进一步确认">待确认</span>';
+    return `<span class="badge Guessed" title="${escapeHtml(t('badges.GuessedTitle'))}">${escapeHtml(t('badges.Guessed'))}</span>`;
   }
   if (status === 'Unknown') {
-    return '<span class="badge Unknown" title="尚未鉴定品种">未知</span>';
+    return `<span class="badge Unknown" title="${escapeHtml(t('badges.UnknownTitle'))}">${escapeHtml(t('badges.Unknown'))}</span>`;
   }
   return '';
 }
 
-function formatTemp(t) {
-  return `${t > 0 ? '+' : ''}${t}°C`;
+function formatTemp(tVal) {
+  return `${tVal > 0 ? '+' : ''}${tVal}°C`;
 }
 
 function renderSpecs(p) {
   const items = [];
+  const loc = curLocale();
 
   // 1. Overwintering / Paris
-  const parisMeta = classifyParis.getMeta(p._parisBucket, p);
+  const parisMeta = classifyParis.getMeta(p._parisBucket, p, loc?.paris);
   if (parisMeta) {
-    items.push(`<span class="spec-item spec-paris ${parisMeta.cssClass}" title="${escapeHtml(parisMeta.tip)}">${parisMeta.label}</span>`);
+    items.push(`<span class="spec-item spec-paris ${parisMeta.cssClass}" title="${escapeHtml(parisMeta.tip)}">${escapeHtml(parisMeta.label)}</span>`);
   } else {
-    items.push('<span class="spec-item" title="缺少最低耐温数据，无法估算">待评估越冬</span>');
+    items.push(`<span class="spec-item" title="${escapeHtml(t('specs.overwinterPendingTip'))}">${escapeHtml(t('specs.overwinterPending'))}</span>`);
   }
 
   // 2. Temperature range
   const hasMin = Number.isFinite(p.minTemp);
   const hasMax = Number.isFinite(p.maxTemp);
   if (hasMin || hasMax) {
-    const fmin = hasMin ? formatTemp(p.minTemp) : '待核实';
-    const fmax = hasMax ? formatTemp(p.maxTemp) : '待核实';
-    items.push(`<span class="spec-item" title="最低耐温 ${fmin} / 最高耐温 ${fmax}">🌡 ${fmin} ~ ${fmax}</span>`);
+    const fmin = hasMin ? formatTemp(p.minTemp) : t('specs.tempVerify');
+    const fmax = hasMax ? formatTemp(p.maxTemp) : t('specs.tempVerify');
+    items.push(`<span class="spec-item" title="${escapeHtml(t('specs.tempTip', { min: fmin, max: fmax }))}">🌡 ${escapeHtml(fmin)} ~ ${escapeHtml(fmax)}</span>`);
   } else {
-    items.push('<span class="spec-item" title="尚无可靠耐温数据">🌡 耐温待核实</span>');
+    items.push(`<span class="spec-item" title="${escapeHtml(t('specs.tempPendingTip'))}">${escapeHtml(t('specs.tempPending'))}</span>`);
   }
 
   // 3. Season
-  const seasonLabels = { winter: '冬型种', summer: '夏型种', 'spring-autumn': '春秋型' };
-  const seasonTips = {
-    winter: '冬型种：秋冬春生长、盛夏休眠控水',
-    summer: '夏型种：春夏生长、冬季休眠控水',
-    'spring-autumn': '春秋型：春秋生长、冬夏极端温度减水'
-  };
-  if (seasonLabels[p.season]) {
-    items.push(`<span class="spec-item" title="${seasonTips[p.season]}">${seasonLabels[p.season]}</span>`);
+  if (p.season && loc?.season?.[p.season]) {
+    items.push(`<span class="spec-item" title="${escapeHtml(t(`season.${p.season}Tip`))}">${escapeHtml(t(`season.${p.season}`))}</span>`);
   }
 
   // 4. Light
-  const lightLabels = {
-    'full-sun': '☀ 全日照',
-    'bright-direct': '🌤 柔和直射',
-    'bright-indirect': '⛅ 散射光'
-  };
-  const lightTips = {
-    'full-sun': '全日照：需充足直射光（每日 5–6+ 小时）',
-    'bright-direct': '柔和直射：明亮光带柔和日照，盛夏避正午暴晒',
-    'bright-indirect': '散射光：明亮散射光/东窗，忌强光直晒'
-  };
-  if (lightLabels[p.light]) {
-    items.push(`<span class="spec-item" title="${lightTips[p.light]}">${lightLabels[p.light]}</span>`);
+  if (p.light && loc?.light?.[p.light]) {
+    items.push(`<span class="spec-item" title="${escapeHtml(t(`light.${p.light}Tip`))}">${escapeHtml(t(`light.${p.light}`))}</span>`);
   }
 
   // 5. Winter water
   if (p.winterWaterStop === true) {
-    items.push('<span class="spec-item spec-warn" title="冬季休眠期间需要彻底停止浇水">💧 冬季断水</span>');
+    items.push(`<span class="spec-item spec-warn" title="${escapeHtml(t('water.stopTip'))}">${escapeHtml(t('water.stopShort'))}</span>`);
   } else if (p.winterWaterStop === false) {
-    items.push('<span class="spec-item" title="不要求彻底断水；仍需按植物状态和土壤干湿调整">💧 冬季可少水</span>');
+    items.push(`<span class="spec-item" title="${escapeHtml(t('water.keepTip'))}">${escapeHtml(t('water.keepShort'))}</span>`);
   } else {
-    items.push('<span class="spec-item" title="尚无可靠依据确认冬季是否需要彻底断水">💧 冬水未核实</span>');
+    items.push(`<span class="spec-item" title="${escapeHtml(t('water.unknownTip'))}">${escapeHtml(t('water.unknownShort'))}</span>`);
   }
 
   return `<div class="care-specs">${items.join('')}</div>`;
@@ -553,12 +545,18 @@ function updateSiteSummary() {
   const genCount = new Set(PLANTS.map(p => p.genus).filter(Boolean)).size;
   const el = document.getElementById('siteSummary');
   if (el) {
-    el.textContent = `巴黎阳台多肉图鉴 · 共 ${total} 株（${alive} 在养 · ${dead} 已故）· ${famCount} 科 ${genCount} 属`;
+    el.textContent = t('header.summary', {
+      count: total,
+      total,
+      alive,
+      dead,
+      families: famCount,
+      genera: genCount
+    });
   }
 }
 
 function updateFacetCounts() {
-  // Life switcher counts (exclude life dimension)
   let lifeAll = 0;
   let lifeAlive = 0;
   let lifeDead = 0;
@@ -572,7 +570,6 @@ function updateFacetCounts() {
   document.getElementById('cLifeAll').textContent = lifeAll;
   document.getElementById('cLifeDead').textContent = lifeDead;
 
-  // Faceted pill counts inside #filterPanel
   const groupCounts = {
     paris: { outdoor: 0, shelter: 0, 'frost-buffer': 0, 'cool-indoor': 0, 'warm-indoor': 0 },
     water: { stop: 0, keep: 0 },
@@ -635,15 +632,13 @@ function updateFacetCounts() {
 function renderActiveChips() {
   const chips = [];
   if (state.search.trim()) {
-    chips.push({ type: 'search', label: `搜索: ${state.search.trim()}` });
+    chips.push({ type: 'search', label: t('chips.search', { value: state.search.trim() }) });
   }
   if (state.family) {
-    const zh = FAMILY_ZH[state.family] ? `${FAMILY_ZH[state.family]} ` : '';
-    chips.push({ type: 'family', label: `科: ${zh}${state.family}` });
+    chips.push({ type: 'family', label: t('chips.family', { value: getFamilyDisplay(state.family) }) });
   }
   if (state.genus) {
-    const zh = GENUS_ZH[state.genus] ? `${GENUS_ZH[state.genus]} ` : '';
-    chips.push({ type: 'genus', label: `属: ${zh}${state.genus}` });
+    chips.push({ type: 'genus', label: t('chips.genus', { value: getGenusDisplay(state.genus) }) });
   }
 
   ['paris', 'water', 'season', 'light', 'status', 'flags'].forEach(group => {
@@ -652,18 +647,19 @@ function renderActiveChips() {
         type: 'facet',
         group,
         value: val,
-        label: CHIP_LABELS[group][val] || val
+        label: getChipLabel(group, val)
       });
     });
   });
 
   const container = document.getElementById('activeChips');
   if (container) {
+    const removeTitle = escapeHtml(t('chips.removeTitle'));
     container.innerHTML = chips.map(ch => {
       const attrs = ch.type === 'facet'
         ? `data-chip-type="facet" data-group="${escapeHtml(ch.group)}" data-value="${escapeHtml(ch.value)}"`
         : `data-chip-type="${escapeHtml(ch.type)}"`;
-      return `<button type="button" class="chip" ${attrs} title="点击移除此筛选"><span>${escapeHtml(ch.label)}</span><span class="chip-x" aria-hidden="true">×</span></button>`;
+      return `<button type="button" class="chip" ${attrs} title="${removeTitle}"><span>${escapeHtml(ch.label)}</span><span class="chip-x" aria-hidden="true">×</span></button>`;
     }).join('');
     container.hidden = chips.length === 0;
   }
@@ -675,77 +671,87 @@ function renderActiveChips() {
   }
 }
 
+function buildPhotoLabel(ph, plant) {
+  if (!ph.mine) return ` (${t('card.photoRef')})`;
+  const deadSuffix = plant.dead ? ` · ${t('card.photoDead')}` : '';
+  const base = ph.date ? t('card.photoRealDate', { date: ph.date }) : t('card.photoReal');
+  return ` (${base}${deadSuffix})`;
+}
+
 function render() {
   syncControlsFromState();
   updateFacetCounts();
   renderActiveChips();
 
+  const lng = currentLang();
+  const loc = curLocale();
   const filtered = sortPlants(PLANTS.filter(p => matchesPlant(p)));
   const resultCount = document.getElementById('resultCount');
   if (resultCount) {
-    resultCount.textContent = `显示 ${filtered.length} / ${PLANTS.length} 株`;
+    resultCount.textContent = t('toolbar.resultCount', { shown: filtered.length, total: PLANTS.length });
   }
   const applyBtn = document.getElementById('filterApplyBtn');
   if (applyBtn) {
-    applyBtn.textContent = `查看 ${filtered.length} 株结果`;
+    applyBtn.textContent = t('panel.apply', { count: filtered.length });
   }
 
   const root = document.getElementById('content');
   if (!filtered.length) {
     root.innerHTML = `
       <div class="empty">
-        <p>没有符合条件的植物</p>
-        <button type="button" class="empty-reset-btn" data-action="reset">重置所有筛选</button>
+        <p>${escapeHtml(t('empty.noResults'))}</p>
+        <button type="button" class="empty-reset-btn" data-action="reset">${escapeHtml(t('empty.resetAll'))}</button>
       </div>
     `;
     return;
   }
 
+  const copyIdTitle = escapeHtml(t('card.copyIdTitle'));
+  const famTitle = escapeHtml(t('card.filterFamilyTitle'));
+  const genTitle = escapeHtml(t('card.filterGenusTitle'));
+  const careLabel = escapeHtml(t('card.careLabel'));
+
   root.innerHTML = '<div class="grid">' + filtered.map(p => {
+    const commonName = CareGenerator.getCommonName(p, loc);
     const photos = getAllPhotos(p);
     const cls = photos.length >= 4 ? 'quad' : photos.length === 3 ? 'multi' : photos.length === 2 ? 'duo' : 'single';
     const imgsHtml = photos.map((ph, idx) => {
-      const tagText = ph.date ? `实拍 ${ph.date}` : '实拍';
-      const lbLabel = ph.mine
-        ? (ph.date ? ` (实拍 ${ph.date}${p.dead ? ' · 已故' : ''})` : ` (实拍${p.dead ? ' · 已故' : ''})`)
-        : ' (参考图)';
+      const tagText = ph.date ? t('card.photoRealDate', { date: ph.date }) : t('card.photoReal');
       const boxCls = ph.mine ? (p.dead ? 'mine dead' : 'mine') : '';
-      const lbTitle = `#${p.id} ${p.zh || ''} · ${p.name}${lbLabel}`;
+      const lbTitle = `#${p.id}${commonName ? ` ${commonName}` : ''} · ${p.name}${buildPhotoLabel(ph, p)}`;
       const thumbUrl = getThumbUrl(ph.url);
       const fallbackAttr = thumbUrl !== ph.url ? ` data-fallback-src="${escapeHtml(ph.url)}"` : '';
-      const imgAlt = `${p.zh ? `${p.zh} (${p.name})` : p.name} - ${ph.mine ? tagText : '参考图'}`;
+      const imgAlt = `${commonName ? `${commonName} (${p.name})` : p.name} - ${ph.mine ? tagText : t('card.photoRef')}`;
       return `
-        <button type="button" class="photo-box ${boxCls}" data-plant-id="${p.id}" data-photo-index="${idx}" aria-label="查看大图：${escapeHtml(lbTitle)}">
+        <button type="button" class="photo-box ${boxCls}" data-plant-id="${p.id}" data-photo-index="${idx}" aria-label="${escapeHtml(t('card.openLightboxAria', { title: lbTitle }))}">
           <img src="${escapeHtml(thumbUrl)}"${fallbackAttr} alt="${escapeHtml(imgAlt)}" loading="lazy" decoding="async" />
           ${ph.mine ? `<span class="my-tag">${escapeHtml(tagText)}</span>` : ''}
         </button>
       `;
     }).join('');
 
-    const famZh = p.family && FAMILY_ZH[p.family] ? `${FAMILY_ZH[p.family]} ` : '';
-    const genZh = p.genus && GENUS_ZH[p.genus] ? `${GENUS_ZH[p.genus]} ` : '';
     const famBtn = p.family
-      ? `<button type="button" class="taxon-btn${state.family === p.family ? ' active' : ''}" data-filter-family="${escapeHtml(p.family)}" title="按该科筛选">${escapeHtml(famZh + p.family)}</button>`
-      : '<span class="origin-text">科待核实</span>';
+      ? `<button type="button" class="taxon-btn${state.family === p.family ? ' active' : ''}" data-filter-family="${escapeHtml(p.family)}" title="${famTitle}">${escapeHtml(getFamilyDisplay(p.family))}</button>`
+      : `<span class="origin-text">${escapeHtml(t('card.familyPending'))}</span>`;
     const genBtn = p.genus
-      ? `<button type="button" class="taxon-btn${state.genus === p.genus ? ' active' : ''}" data-filter-genus="${escapeHtml(p.genus)}" title="按该属筛选">${escapeHtml(genZh + p.genus)}</button>`
-      : '<span class="origin-text">属待核实</span>';
-    const originText = p.nativeRange && p.nativeRange.startsWith('园艺')
-      ? `来源：${escapeHtml(p.nativeRange)}`
-      : `原生：${escapeHtml(p.nativeRange || '待核实')}`;
+      ? `<button type="button" class="taxon-btn${state.genus === p.genus ? ' active' : ''}" data-filter-genus="${escapeHtml(p.genus)}" title="${genTitle}">${escapeHtml(getGenusDisplay(p.genus))}</button>`
+      : `<span class="origin-text">${escapeHtml(t('card.genusPending'))}</span>`;
+
+    const origin = CareGenerator.formatOrigin(p, lng, loc);
+    const careTip = CareGenerator.formatCareTip(p, lng, loc) || t('card.careFallback');
 
     return `
       <article class="card${p.dead ? ' dead' : ''}" id="plant-${p.id}">
         <div class="card-top">
           <div class="card-title-wrap">
-            <a class="plant-id" href="#plant-${p.id}" data-copy-id="${p.id}" title="点击复制单株链接">#${p.id}</a>
+            <a class="plant-id" href="#plant-${p.id}" data-copy-id="${p.id}" title="${copyIdTitle}">#${p.id}</a>
             <div class="card-titles">
               <div class="plant-name">${escapeHtml(p.name)}</div>
-              ${p.zh ? `<div class="plant-zh">${escapeHtml(p.zh)}</div>` : ''}
+              ${commonName ? `<div class="plant-zh">${escapeHtml(commonName)}</div>` : ''}
             </div>
           </div>
           <div class="card-status-badges">
-            ${p.dead ? '<span class="badge dead">已故</span>' : ''}
+            ${p.dead ? `<span class="badge dead">${escapeHtml(t('badges.dead'))}</span>` : ''}
             ${rarityBadge(p.rarity)}
             ${statusBadge(p.status)}
           </div>
@@ -755,11 +761,11 @@ function render() {
           <span class="meta-sep" aria-hidden="true">·</span>
           ${genBtn}
           <span class="meta-sep" aria-hidden="true">·</span>
-          <span class="origin-text">${originText}</span>
+          <span class="origin-text">${escapeHtml(origin.fullLabel)}</span>
         </div>
         <div class="photos ${cls}">${imgsHtml}</div>
         ${renderSpecs(p)}
-        <p class="care-tip"><strong>养护建议：</strong>${escapeHtml(p.careTip || '待补充/核实')}</p>
+        <p class="care-tip"><strong>${careLabel}</strong>${escapeHtml(careTip)}</p>
       </article>
     `;
   }).join('') + '</div>';
@@ -829,15 +835,11 @@ function openLb(plantId, photoIndex, triggerEl) {
   const rawPhotos = getAllPhotos(plant);
   if (!rawPhotos.length) return;
 
-  lbPhotos = rawPhotos.map(ph => {
-    const lbLabel = ph.mine
-      ? (ph.date ? ` (实拍 ${ph.date}${plant.dead ? ' · 已故' : ''})` : ` (实拍${plant.dead ? ' · 已故' : ''})`)
-      : ' (参考图)';
-    return {
-      url: ph.url,
-      title: `#${plant.id} ${plant.zh || ''} · ${plant.name}${lbLabel}`
-    };
-  });
+  const commonName = CareGenerator.getCommonName(plant, curLocale());
+  lbPhotos = rawPhotos.map(ph => ({
+    url: ph.url,
+    title: `#${plant.id}${commonName ? ` ${commonName}` : ''} · ${plant.name}${buildPhotoLabel(ph, plant)}`
+  }));
   lbIndex = Math.max(0, Math.min(photoIndex, lbPhotos.length - 1));
   lbTriggerEl = triggerEl || document.activeElement;
 
@@ -892,12 +894,65 @@ function handleInitialAnchor() {
   });
 }
 
+async function fetchJson(url) {
+  const response = await fetch(url, { cache: 'no-cache' });
+  if (!response.ok) throw new Error(`HTTP ${response.status} (${url})`);
+  return response.json();
+}
+
 async function loadPlants() {
   try {
-    const response = await fetch('plants.json', { cache: 'no-cache' });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const data = await response.json();
+    const [data, zhLoc, frLoc, enLoc] = await Promise.all([
+      fetchJson('plants.json'),
+      fetchJson('locales/zh.json'),
+      fetchJson('locales/fr.json'),
+      fetchJson('locales/en.json')
+    ]);
     if (!Array.isArray(data)) throw new Error('plants.json must contain an array');
+
+    LOCALES.zh = zhLoc;
+    LOCALES.fr = frLoc;
+    LOCALES.en = enLoc;
+
+    if (hasI18next() && typeof globalThis.i18nextBrowserLanguageDetector !== 'undefined') {
+      await globalThis.i18next
+        .use(globalThis.i18nextBrowserLanguageDetector)
+        .init({
+          supportedLngs: SUPPORTED_LANGS,
+          nonExplicitSupportedLngs: true,
+          load: 'languageOnly',
+          fallbackLng: 'en',
+          detection: {
+            order: ['querystring', 'localStorage', 'navigator'],
+            lookupQuerystring: 'lang',
+            lookupLocalStorage: 'succulents_lang',
+            caches: ['localStorage']
+          },
+          resources: {
+            zh: { translation: zhLoc },
+            fr: { translation: frLoc },
+            en: { translation: enLoc }
+          }
+        });
+      i18nReady = true;
+      activeLang = currentLang();
+    } else if (hasI18next()) {
+      activeLang = detectFallbackLang();
+      await globalThis.i18next.init({
+        lng: activeLang,
+        supportedLngs: SUPPORTED_LANGS,
+        fallbackLng: 'en',
+        resources: {
+          zh: { translation: zhLoc },
+          fr: { translation: frLoc },
+          en: { translation: enLoc }
+        }
+      });
+      i18nReady = true;
+    } else {
+      activeLang = detectFallbackLang();
+      i18nReady = false;
+    }
 
     PLANT_BY_ID.clear();
     PLANTS = data.map(p => {
@@ -908,16 +963,35 @@ async function loadPlants() {
     });
 
     readStateFromUrl();
+    localizeStaticDom();
     updateSiteSummary();
     populateTaxonFilters();
     render();
     handleInitialAnchor();
   } catch (error) {
-    console.error('Unable to load plants.json:', error);
-    document.getElementById('siteSummary').textContent = '数据加载失败';
+    console.error('Unable to load plants data:', error);
+    document.getElementById('siteSummary').textContent = 'Load failed / 数据加载失败';
     document.getElementById('content').innerHTML =
-      '<div class="empty"><p>无法加载 plants.json。请通过本地服务器或网站地址打开页面，并确认数据文件可访问。</p></div>';
+      '<div class="empty"><p>Unable to load plants.json / locales. Please open via a local server or website URL.</p></div>';
   }
+}
+
+async function switchLanguage(nextLang) {
+  if (!SUPPORTED_LANGS.includes(nextLang) || nextLang === currentLang()) return;
+  activeLang = nextLang;
+  if (i18nReady && hasI18next()) {
+    await globalThis.i18next.changeLanguage(nextLang);
+  } else {
+    try {
+      localStorage.setItem('succulents_lang', nextLang);
+    } catch (_) { /* ignore storage errors */ }
+  }
+  urlHadExplicitLang = true;
+  localizeStaticDom();
+  updateSiteSummary();
+  populateTaxonFilters();
+  writeStateToUrl();
+  render();
 }
 
 function isFilterPanelOpen() {
@@ -951,6 +1025,15 @@ function closeFilterPanel() {
 }
 
 function setupEventListeners() {
+  const langSwitch = document.getElementById('langSwitch');
+  if (langSwitch) {
+    langSwitch.addEventListener('click', e => {
+      const btn = e.target.closest('.lang-btn[data-lang]');
+      if (!btn) return;
+      switchLanguage(btn.dataset.lang);
+    });
+  }
+
   const filterToggleBtn = document.getElementById('filterToggleBtn');
   const filterPanel = document.getElementById('filterPanel');
   const filterBackdrop = document.getElementById('filterBackdrop');
@@ -1096,7 +1179,7 @@ function setupEventListeners() {
       } catch (_) {
         // Clipboard permission may be unavailable in some contexts; URL hash is still updated.
       }
-      showToast(`已复制 #${id} 链接`);
+      showToast(t('toast.copied', { id }));
       return;
     }
 
@@ -1120,7 +1203,7 @@ function setupEventListeners() {
     if (!img.dataset.brokenHandled) {
       img.dataset.brokenHandled = '1';
       img.src = EMPTY_IMG_DATA_URI;
-      img.alt = '图片加载失败';
+      img.alt = t('card.imgBroken');
       const box = img.closest('.photo-box');
       if (box) box.classList.add('img-broken');
     }

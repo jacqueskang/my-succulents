@@ -3,11 +3,14 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const classifyParis = require('../paris-classification.js');
+const CareGenerator = require('../care-generator.js');
 
 const root = path.resolve(__dirname, '..');
 const plantsPath = path.join(root, 'plants.json');
+const zhLocalePath = path.join(root, 'locales', 'zh.json');
 const markdownPath = path.join(root, 'plants.md');
 const plants = JSON.parse(fs.readFileSync(plantsPath, 'utf8'));
+const zhLocale = JSON.parse(fs.readFileSync(zhLocalePath, 'utf8'));
 
 if (!Array.isArray(plants)) {
   throw new TypeError('plants.json must contain an array');
@@ -16,13 +19,21 @@ if (!Array.isArray(plants)) {
 const inline = value => `\`${String(value).replace(/`/g, '\\`')}\``;
 const count = predicate => plants.filter(predicate).length;
 
-const seasonLabels = { winter: '冬型种', summer: '夏型种', 'spring-autumn': '春秋型' };
-const lightLabels = { 'full-sun': '全日照', 'bright-direct': '柔和直射', 'bright-indirect': '散射光' };
-const statusLabels = { Confirmed: '已确认', Guessed: '待确认', Unknown: '未知' };
+const seasonLabels = zhLocale.season;
+const lightLabels = {
+  'full-sun': '全日照',
+  'bright-direct': '柔和直射',
+  'bright-indirect': '散射光'
+};
+const statusLabels = {
+  Confirmed: zhLocale.badges.Confirmed,
+  Guessed: zhLocale.badges.Guessed,
+  Unknown: zhLocale.badges.Unknown
+};
 
 function parisSummary(plant) {
   const tier = classifyParis(plant);
-  return classifyParis.getMeta(tier, plant)?.mdLabel || '过冬待评估';
+  return classifyParis.getMeta(tier, plant, zhLocale.paris)?.mdLabel || zhLocale.specs.overwinterPending;
 }
 
 function formatTempRange(min, max) {
@@ -35,7 +46,7 @@ function formatTempRange(min, max) {
 const lines = [
   '# 多肉植物资料库',
   '',
-  '> 由 `node scripts/sync-plants-markdown.js` 从 `plants.json` 自动生成（参考图 URL 保存在 `plants.json`）。',
+  '> 由 `node scripts/sync-plants-markdown.js` 从 `plants.json` 与 `locales/zh.json` 自动生成（参考图 URL 保存在 `plants.json`）。',
   '',
   '## 概览',
   '',
@@ -48,17 +59,17 @@ const lines = [
 ];
 
 for (const plant of plants) {
+  const zhName = CareGenerator.getCommonName(plant, zhLocale);
   const titleParts = [`#${plant.id} ${plant.name}`];
-  if (plant.zh) titleParts.push(`— ${plant.zh}`);
+  if (zhName) titleParts.push(`— ${zhName}`);
   if (plant.dead) titleParts.push('[已故]');
   lines.push(`### ${titleParts.join(' ')}`);
 
   const taxonParts = [];
   const fg = [plant.family, plant.genus].filter(Boolean).join(' / ');
   taxonParts.push(fg || '科属待核实');
-  if (plant.nativeRange) {
-    taxonParts.push(plant.nativeRange.startsWith('园艺') ? `来源：${plant.nativeRange}` : `原生：${plant.nativeRange}`);
-  }
+  const origin = CareGenerator.formatOrigin(plant, 'zh', zhLocale);
+  taxonParts.push(origin.fullLabel);
   taxonParts.push(statusLabels[plant.status] || plant.status);
   if (Number.isFinite(plant.rarity)) taxonParts.push(`★${plant.rarity}`);
   lines.push(`- **分类**：${taxonParts.join('｜')}`);
@@ -70,8 +81,9 @@ for (const plant of plants) {
   if (lightLabels[plant.light]) envParts.push(lightLabels[plant.light]);
   lines.push(`- **环境**：${envParts.join('｜')}`);
 
-  if (plant.careTip) {
-    lines.push(`- **养护**：${plant.careTip}`);
+  const careTip = CareGenerator.formatCareTip(plant, 'zh', zhLocale);
+  if (careTip) {
+    lines.push(`- **养护**：${careTip}`);
   }
 
   if (plant.myPhotos?.length) {
