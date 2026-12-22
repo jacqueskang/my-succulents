@@ -11,6 +11,18 @@
     "summary": "Paris balcony catalog · {{total}} plants ({{alive}} alive · {{dead}} lost) · {{families}} families · {{genera}} genera",
     "loadFailed": "Failed to load data"
   },
+  "theme": {
+    "ariaLabel": "Switch theme",
+    "button": "Theme",
+    "forest": "Forest (Dark)",
+    "abyss": "Abyss (Dark)",
+    "dim": "Dim (Dark)",
+    "luxury": "Luxury (Dark)",
+    "garden": "Garden (Light)",
+    "caramellatte": "Caramel Latte",
+    "silk": "Silk (Light)",
+    "emerald": "Emerald (Light)"
+  },
   "toolbar": {
     "ariaLabel": "Search and filters",
     "searchPlaceholder": "Search by #, scientific or common name (EN/FR/ZH), family, origin, care, or photo date...",

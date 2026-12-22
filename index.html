@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="forest">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,59 +8,106 @@
   <meta property="og:title" content="Les Succulentes de Jacques" />
   <meta property="og:description" content="Paris south-facing balcony succulent catalog · 巴黎南向阳台多肉图鉴 · Catalogue de succulentes" />
   <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#2e7d52" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#121614" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#171212" />
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.8.3/daisyui.css" integrity="sha384-eKV1g4TuJg6HKh6NpeD4nBYsDSSw7LCI34rU2Cw/GuaGpvg9T3yOBNIWqlTjGdKM" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.8.3/themes.css" integrity="sha384-AYm2Vo3o5SqzgEOApY0+MHXYlacc3MldcCANzSpMXPfOjfhlZ2ID8PVjPwkj1cWv" crossorigin="anonymous" />
   <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var allowed = ['forest', 'abyss', 'dim', 'luxury', 'garden', 'caramellatte', 'silk', 'emerald'];
+      try {
+        var saved = localStorage.getItem('succulents_theme');
+        if (saved && allowed.indexOf(saved) !== -1) {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (_) { /* ignore storage errors */ }
+    })();
+  </script>
 </head>
 <body>
   <a href="#content" class="skip-link" data-i18n="header.skipLink">跳到植物列表</a>
   <div class="container">
     <header class="site-header">
       <div class="header-titles">
-        <h1>Les Succulentes de Jacques</h1>
+        <div class="brand-row">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3c2.2 2.4 3.2 5.2 2.4 8.2C17.4 10.4 20 11 21 13.4c-2.6 1.8-5.4 2.2-8.2 1.2 1.2 2.4 1 5.1-.8 6.9-1.8-1.8-2-4.5-.8-6.9-2.8 1-5.6.6-8.2-1.2 1-2.4 3.6-3 6.6-2.2C8.8 8.2 9.8 5.4 12 3z" />
+              <circle cx="12" cy="12.5" r="1.4" fill="currentColor" stroke="none" />
+            </svg>
+          </span>
+          <h1>Les Succulentes de Jacques</h1>
+        </div>
         <p class="subtitle" id="siteSummary">…</p>
       </div>
-      <div class="lang-switch" id="langSwitch" role="group" aria-label="Language / Langue / 语言">
-        <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中文</button>
-        <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
-        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+
+      <div class="header-controls">
+        <div class="theme-picker" id="themePicker">
+          <button type="button" id="themeToggleBtn" class="btn btn-sm btn-ghost theme-toggle-btn" aria-haspopup="menu" aria-expanded="false" aria-controls="themeMenu" data-i18n-aria-label="theme.ariaLabel" aria-label="切换网站主题">
+            <span class="theme-dot" id="themeActiveDot" aria-hidden="true"></span>
+            <span id="themeCurrentLabel">主题</span>
+            <span class="chevron" aria-hidden="true">▾</span>
+          </button>
+          <ul id="themeMenu" class="theme-menu menu shadow-2xl" role="menu" data-i18n-aria-label="theme.ariaLabel" aria-label="切换网站主题" hidden>
+            <li role="none"><button type="button" class="theme-opt" data-theme-opt="forest" role="menuitemradio" aria-checked="false"><span class="theme-swatch" data-theme="forest" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="theme-opt-label" data-i18n="theme.forest">森林暗黑</span><span class="theme-check" aria-hidden="true">✓</span></button></li>
+            <li role="none"><button type="button" class="theme-opt" data-theme-opt="abyss" role="menuitemradio" aria-checked="false"><span class="theme-swatch" data-theme="abyss" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="theme-opt-label" data-i18n="theme.abyss">深海极夜</span><span class="theme-check" aria-hidden="true">✓</span></button></li>
+            <li role="none"><button type="button" class="theme-opt" data-theme-opt="dim" role="menuitemradio" aria-checked="false"><span class="theme-swatch" data-theme="dim" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="theme-opt-label" data-i18n="theme.dim">柔雾暗灰</span><span class="theme-check" aria-hidden="true">✓</span></button></li>
+            <li role="none"><button type="button" class="theme-opt" data-theme-opt="luxury" role="menuitemradio" aria-checked="false"><span class="theme-swatch" data-theme="luxury" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="theme-opt-label" data-i18n="theme.luxury">黑金画廊</span><span class="theme-check" aria-hidden="true">✓</span></button></li>
+            <li role="none"><button type="button" class="theme-opt" data-theme-opt="garden" role="menuitemradio" aria-checked="false"><span class="theme-swatch" data-theme="garden" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="theme-opt-label" data-i18n="theme.garden">植物园</span><span class="theme-check" aria-hidden="true">✓</span></button></li>
+            <li role="none"><button type="button" class="theme-opt" data-theme-opt="caramellatte" role="menuitemradio" aria-checked="false"><span class="theme-swatch" data-theme="caramellatte" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="theme-opt-label" data-i18n="theme.caramellatte">焦糖拿铁</span><span class="theme-check" aria-hidden="true">✓</span></button></li>
+            <li role="none"><button type="button" class="theme-opt" data-theme-opt="silk" role="menuitemradio" aria-checked="false"><span class="theme-swatch" data-theme="silk" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="theme-opt-label" data-i18n="theme.silk">极简丝绸</span><span class="theme-check" aria-hidden="true">✓</span></button></li>
+            <li role="none"><button type="button" class="theme-opt" data-theme-opt="emerald" role="menuitemradio" aria-checked="false"><span class="theme-swatch" data-theme="emerald" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="theme-opt-label" data-i18n="theme.emerald">翡翠温室</span><span class="theme-check" aria-hidden="true">✓</span></button></li>
+          </ul>
+        </div>
+
+        <div class="lang-switch join" id="langSwitch" role="group" aria-label="Language / Langue / 语言">
+          <button type="button" class="lang-btn join-item btn btn-xs btn-ghost" data-lang="zh" aria-pressed="false">中文</button>
+          <button type="button" class="lang-btn join-item btn btn-xs btn-ghost" data-lang="fr" aria-pressed="false">FR</button>
+          <button type="button" class="lang-btn join-item btn btn-xs btn-ghost" data-lang="en" aria-pressed="false">EN</button>
+        </div>
       </div>
     </header>
 
     <section class="toolbar" id="toolbar" data-i18n-aria-label="toolbar.ariaLabel" aria-label="搜索与筛选">
       <div class="toolbar-main">
-        <input id="searchInput" type="search" data-i18n-placeholder="toolbar.searchPlaceholder" data-i18n-aria-label="toolbar.searchAria" placeholder="搜索编号、学名、中/英/法俗名、科属、分布区、养护或实拍日期（支持空格多词）..." aria-label="搜索植物" />
-        <select id="familySelect" class="sort-select" data-i18n-aria-label="toolbar.familyAria" aria-label="按科筛选">
+        <label class="input input-sm search-field">
+          <svg class="search-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+          <input id="searchInput" type="search" data-i18n-placeholder="toolbar.searchPlaceholder" data-i18n-aria-label="toolbar.searchAria" placeholder="搜索编号、学名、中/英/法俗名、科属、分布区、养护或实拍日期（支持空格多词）..." aria-label="搜索植物" />
+        </label>
+        <select id="familySelect" class="select select-sm sort-select" data-i18n-aria-label="toolbar.familyAria" aria-label="按科筛选">
           <option value="">—</option>
         </select>
-        <select id="genusSelect" class="sort-select" data-i18n-aria-label="toolbar.genusAria" aria-label="按属筛选">
+        <select id="genusSelect" class="select select-sm sort-select" data-i18n-aria-label="toolbar.genusAria" aria-label="按属筛选">
           <option value="">—</option>
         </select>
-        <select id="sortSelect" class="sort-select" data-i18n-aria-label="toolbar.sortAria" aria-label="排序方式">
+        <select id="sortSelect" class="select select-sm sort-select" data-i18n-aria-label="toolbar.sortAria" aria-label="排序方式">
           <option value="id" data-i18n="sort.id">按编号排序 (#)</option>
           <option value="rarity-desc" data-i18n="sort.rarityDesc">按稀有度（最稀有在前）</option>
           <option value="rarity-asc" data-i18n="sort.rarityAsc">按稀有度（最常见在前）</option>
           <option value="temp-desc" data-i18n="sort.tempDesc">按最低耐温（最不耐寒在前）</option>
           <option value="temp-asc" data-i18n="sort.tempAsc">按最低耐温（最耐寒在前）</option>
         </select>
-        <button type="button" id="filterToggleBtn" class="filter-toggle-btn" aria-expanded="false" aria-controls="filterPanel">
+        <button type="button" id="filterToggleBtn" class="btn btn-sm filter-toggle-btn" aria-expanded="false" aria-controls="filterPanel">
           <span data-i18n="toolbar.filterBtn">筛选</span>
-          <span id="activeFilterCount" class="filter-badge" hidden>0</span>
+          <span id="activeFilterCount" class="filter-badge badge badge-xs badge-secondary" hidden>0</span>
           <span class="chevron" aria-hidden="true">▾</span>
         </button>
       </div>
 
       <div class="toolbar-status">
-        <div class="life-switch" role="group" data-i18n-aria-label="life.ariaLabel" aria-label="在养状态">
-          <button type="button" class="life-btn active" data-life="alive" aria-pressed="true"><span data-i18n="life.alive">在养</span> (<span id="cLifeAlive">0</span>)</button>
-          <button type="button" class="life-btn" data-life="all" aria-pressed="false"><span data-i18n="life.all">全部</span> (<span id="cLifeAll">0</span>)</button>
-          <button type="button" class="life-btn" data-life="dead" aria-pressed="false"><span data-i18n="life.dead">已故</span> (<span id="cLifeDead">0</span>)</button>
+        <div class="life-switch join" role="group" data-i18n-aria-label="life.ariaLabel" aria-label="在养状态">
+          <button type="button" class="life-btn join-item btn btn-xs btn-primary active" data-life="alive" aria-pressed="true"><span data-i18n="life.alive">在养</span> (<span id="cLifeAlive">0</span>)</button>
+          <button type="button" class="life-btn join-item btn btn-xs btn-ghost" data-life="all" aria-pressed="false"><span data-i18n="life.all">全部</span> (<span id="cLifeAll">0</span>)</button>
+          <button type="button" class="life-btn join-item btn btn-xs btn-ghost" data-life="dead" aria-pressed="false"><span data-i18n="life.dead">已故</span> (<span id="cLifeDead">0</span>)</button>
         </div>
         <span id="resultCount" class="result-count" aria-live="polite">—</span>
         <div id="activeChips" class="active-chips" hidden></div>
-        <button type="button" id="resetFiltersBtn" class="reset-btn" data-i18n="toolbar.reset" hidden>重置筛选</button>
+        <button type="button" id="resetFiltersBtn" class="btn btn-xs btn-ghost reset-btn" data-i18n="toolbar.reset" hidden>重置筛选</button>
       </div>
     </section>
 
@@ -71,80 +118,82 @@
   <div id="filterPanel" class="filter-panel" role="dialog" data-i18n-aria-label="panel.title" aria-label="筛选条件" aria-hidden="true" hidden>
     <div class="filter-panel-head">
       <span class="filter-panel-title" data-i18n="panel.title">筛选条件</span>
-      <button type="button" id="filterCloseBtn" class="filter-close-btn" data-i18n-aria-label="panel.close" aria-label="关闭筛选">✕</button>
+      <button type="button" id="filterCloseBtn" class="btn btn-sm btn-circle btn-ghost filter-close-btn" data-i18n-aria-label="panel.close" aria-label="关闭筛选">✕</button>
     </div>
     <div class="filter-panel-body">
       <div class="filter-group">
         <span class="filter-group-label" data-i18n="filters.paris">巴黎越冬</span>
         <div class="filter-pills">
-          <button type="button" class="pill" data-group="paris" data-value="outdoor" aria-pressed="false"><span data-i18n="paris.outdoor.label">🌧 全年露养耐雨</span> (<span class="pill-count">0</span>)</button>
-          <button type="button" class="pill" data-group="paris" data-value="shelter" aria-pressed="false"><span data-i18n="paris.shelter.label">☂ 防雨阳台过冬</span> (<span class="pill-count">0</span>)</button>
-          <button type="button" class="pill" data-group="paris" data-value="frost-buffer" aria-pressed="false"><span data-i18n="paris.frost-buffer.label">🌤 轻霜缓冲</span> (<span class="pill-count">0</span>)</button>
-          <button type="button" class="pill" data-group="paris" data-value="cool-indoor" aria-pressed="false"><span data-i18n="paris.cool-indoor.label">🏠 霜前入室</span> (<span class="pill-count">0</span>)</button>
-          <button type="button" class="pill" data-group="paris" data-value="warm-indoor" aria-pressed="false"><span data-i18n="paris.warm-indoor.label">🔥 早入室（暖室）</span> (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill btn btn-xs" data-group="paris" data-value="outdoor" aria-pressed="false"><span data-i18n="paris.outdoor.label">🌧 全年露养耐雨</span> (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill btn btn-xs" data-group="paris" data-value="shelter" aria-pressed="false"><span data-i18n="paris.shelter.label">☂ 防雨阳台过冬</span> (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill btn btn-xs" data-group="paris" data-value="frost-buffer" aria-pressed="false"><span data-i18n="paris.frost-buffer.label">🌤 轻霜缓冲</span> (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill btn btn-xs" data-group="paris" data-value="cool-indoor" aria-pressed="false"><span data-i18n="paris.cool-indoor.label">🏠 霜前入室</span> (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill btn btn-xs" data-group="paris" data-value="warm-indoor" aria-pressed="false"><span data-i18n="paris.warm-indoor.label">🔥 早入室（暖室）</span> (<span class="pill-count">0</span>)</button>
         </div>
       </div>
       <div class="filter-group">
         <span class="filter-group-label" data-i18n="filters.water">冬季浇水</span>
         <div class="filter-pills">
-          <button type="button" class="pill" data-group="water" data-value="stop" aria-pressed="false"><span data-i18n="water.stop">冬季彻底断水</span> (<span class="pill-count">0</span>)</button>
-          <button type="button" class="pill" data-group="water" data-value="keep" aria-pressed="false"><span data-i18n="water.keep">冬季可少水</span> (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill btn btn-xs" data-group="water" data-value="stop" aria-pressed="false"><span data-i18n="water.stop">冬季彻底断水</span> (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill btn btn-xs" data-group="water" data-value="keep" aria-pressed="false"><span data-i18n="water.keep">冬季可少水</span> (<span class="pill-count">0</span>)</button>
         </div>
       </div>
       <div class="filter-group">
         <span class="filter-group-label" data-i18n="filters.season">生长季</span>
         <div class="filter-pills">
-          <button type="button" class="pill" data-group="season" data-value="winter" aria-pressed="false"><span data-i18n="season.winter">冬型种</span> (<span class="pill-count">0</span>)</button>
-          <button type="button" class="pill" data-group="season" data-value="summer" aria-pressed="false"><span data-i18n="season.summer">夏型种</span> (<span class="pill-count">0</span>)</button>
-          <button type="button" class="pill" data-group="season" data-value="spring-autumn" aria-pressed="false"><span data-i18n="season.spring-autumn">春秋型</span> (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill btn btn-xs" data-group="season" data-value="winter" aria-pressed="false"><span data-i18n="season.winter">冬型种</span> (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill btn btn-xs" data-group="season" data-value="summer" aria-pressed="false"><span data-i18n="season.summer">夏型种</span> (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill btn btn-xs" data-group="season" data-value="spring-autumn" aria-pressed="false"><span data-i18n="season.spring-autumn">春秋型</span> (<span class="pill-count">0</span>)</button>
         </div>
       </div>
       <div class="filter-group">
         <span class="filter-group-label" data-i18n="filters.light">光照需求</span>
         <div class="filter-pills">
-          <button type="button" class="pill" data-group="light" data-value="full-sun" aria-pressed="false"><span data-i18n="light.full-sun">☀ 全日照</span> (<span class="pill-count">0</span>)</button>
-          <button type="button" class="pill" data-group="light" data-value="bright-direct" aria-pressed="false"><span data-i18n="light.bright-direct">🌤 柔和直射</span> (<span class="pill-count">0</span>)</button>
-          <button type="button" class="pill" data-group="light" data-value="bright-indirect" aria-pressed="false"><span data-i18n="light.bright-indirect">⛅ 散射光</span> (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill btn btn-xs" data-group="light" data-value="full-sun" aria-pressed="false"><span data-i18n="light.full-sun">☀ 全日照</span> (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill btn btn-xs" data-group="light" data-value="bright-direct" aria-pressed="false"><span data-i18n="light.bright-direct">🌤 柔和直射</span> (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill btn btn-xs" data-group="light" data-value="bright-indirect" aria-pressed="false"><span data-i18n="light.bright-indirect">⛅ 散射光</span> (<span class="pill-count">0</span>)</button>
         </div>
       </div>
       <div class="filter-group">
         <span class="filter-group-label" data-i18n="filters.status">鉴定状态</span>
         <div class="filter-pills">
-          <button type="button" class="pill" data-group="status" data-value="Confirmed" aria-pressed="false"><span data-i18n="badges.Confirmed">已确认</span> (<span class="pill-count">0</span>)</button>
-          <button type="button" class="pill" data-group="status" data-value="Guessed" aria-pressed="false"><span data-i18n="badges.Guessed">待确认</span> (<span class="pill-count">0</span>)</button>
-          <button type="button" class="pill" data-group="status" data-value="Unknown" aria-pressed="false"><span data-i18n="badges.Unknown">未知</span> (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill btn btn-xs" data-group="status" data-value="Confirmed" aria-pressed="false"><span data-i18n="badges.Confirmed">已确认</span> (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill btn btn-xs" data-group="status" data-value="Guessed" aria-pressed="false"><span data-i18n="badges.Guessed">待确认</span> (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill btn btn-xs" data-group="status" data-value="Unknown" aria-pressed="false"><span data-i18n="badges.Unknown">未知</span> (<span class="pill-count">0</span>)</button>
         </div>
       </div>
       <div class="filter-group">
         <span class="filter-group-label" data-i18n="filters.flags">其他特征</span>
         <div class="filter-pills">
-          <button type="button" class="pill" data-group="flags" data-value="rare" aria-pressed="false"><span data-i18n="filters.flagRare">高稀有 ★4–5</span> (<span class="pill-count">0</span>)</button>
-          <button type="button" class="pill" data-group="flags" data-value="hardy" aria-pressed="false"><span data-i18n="filters.flagHardy">耐严寒 ≤-8°C</span> (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill btn btn-xs" data-group="flags" data-value="rare" aria-pressed="false"><span data-i18n="filters.flagRare">高稀有 ★4–5</span> (<span class="pill-count">0</span>)</button>
+          <button type="button" class="pill btn btn-xs" data-group="flags" data-value="hardy" aria-pressed="false"><span data-i18n="filters.flagHardy">耐严寒 ≤-8°C</span> (<span class="pill-count">0</span>)</button>
         </div>
       </div>
     </div>
     <div class="filter-panel-foot">
-      <button type="button" id="filterPanelResetBtn" class="filter-panel-reset" data-i18n="panel.reset">重置条件</button>
-      <button type="button" id="filterApplyBtn" class="filter-panel-apply">—</button>
+      <button type="button" id="filterPanelResetBtn" class="btn btn-sm btn-ghost filter-panel-reset" data-i18n="panel.reset">重置条件</button>
+      <button type="button" id="filterApplyBtn" class="btn btn-sm btn-primary filter-panel-apply">—</button>
     </div>
   </div>
 
-  <button type="button" id="backToTop" class="back-to-top" data-i18n-aria-label="toolbar.backToTop" data-i18n-title="toolbar.backToTop" aria-label="回到顶部" title="回到顶部" hidden>↑</button>
-  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <button type="button" id="backToTop" class="btn btn-circle btn-primary back-to-top" data-i18n-aria-label="toolbar.backToTop" data-i18n-title="toolbar.backToTop" aria-label="回到顶部" title="回到顶部" hidden>↑</button>
+  <div id="toast" class="toast toast-center toast-bottom" role="status" aria-live="polite" hidden>
+    <div class="alert toast-alert"><span id="toastMsg"></span></div>
+  </div>
 
   <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" aria-hidden="true">
     <div class="lb-inner">
-      <button type="button" id="lbCloseBtn" class="lb-close-top" data-i18n-aria-label="lightbox.close" aria-label="关闭大图">✕</button>
+      <button type="button" id="lbCloseBtn" class="btn btn-circle btn-sm lb-close-top" data-i18n-aria-label="lightbox.close" aria-label="关闭大图">✕</button>
       <div class="lb-stage">
-        <button type="button" id="lbPrev" class="lb-nav lb-prev" data-i18n-aria-label="lightbox.prev" aria-label="上一张" hidden>‹</button>
+        <button type="button" id="lbPrev" class="btn btn-circle lb-nav lb-prev" data-i18n-aria-label="lightbox.prev" aria-label="上一张" hidden>‹</button>
         <img id="lbImg" src="" alt="" decoding="async" />
-        <button type="button" id="lbNext" class="lb-nav lb-next" data-i18n-aria-label="lightbox.next" aria-label="下一张" hidden>›</button>
+        <button type="button" id="lbNext" class="btn btn-circle lb-nav lb-next" data-i18n-aria-label="lightbox.next" aria-label="下一张" hidden>›</button>
       </div>
       <div class="lb-bar">
-        <span id="lbCounter" class="lb-counter" hidden>1 / 1</span>
+        <span id="lbCounter" class="badge badge-sm lb-counter" hidden>1 / 1</span>
         <span id="lbTitle"></span>
         <a id="lbLink" href="#" target="_blank" rel="noopener" data-i18n="lightbox.openOriginal">查看原图</a>
-        <button type="button" id="lbCloseBarBtn" data-i18n="lightbox.closeBar">关闭 (Esc)</button>
+        <button type="button" id="lbCloseBarBtn" class="btn btn-sm" data-i18n="lightbox.closeBar">关闭 (Esc)</button>
       </div>
     </div>
   </div>

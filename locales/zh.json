@@ -9,6 +9,18 @@
     "summary": "巴黎阳台多肉图鉴 · 共 {{total}} 株（{{alive}} 在养 · {{dead}} 已故）· {{families}} 科 {{genera}} 属",
     "loadFailed": "数据加载失败"
   },
+  "theme": {
+    "ariaLabel": "切换网站主题",
+    "button": "主题",
+    "forest": "森林暗黑",
+    "abyss": "深海极夜",
+    "dim": "柔雾暗灰",
+    "luxury": "黑金画廊",
+    "garden": "植物园",
+    "caramellatte": "焦糖拿铁",
+    "silk": "极简丝绸",
+    "emerald": "翡翠温室"
+  },
   "toolbar": {
     "ariaLabel": "搜索与筛选",
     "searchPlaceholder": "搜索编号、学名、中/英/法俗名、科属、分布区、养护或实拍日期（支持空格多词）...",

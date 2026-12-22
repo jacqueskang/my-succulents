@@ -6,6 +6,9 @@ const LOCALES = { zh: null, fr: null, en: null };
 const SUPPORTED_LANGS = ['zh', 'fr', 'en'];
 
 const ALLOWED_LIFE = new Set(['alive', 'all', 'dead']);
+const ALLOWED_THEMES = ['forest', 'abyss', 'dim', 'luxury', 'garden', 'caramellatte', 'silk', 'emerald'];
+const THEME_STORAGE_KEY = 'succulents_theme';
+const DEFAULT_THEME = 'forest';
 const ALLOWED_SORT = new Set(['id', 'rarity-desc', 'rarity-asc', 'temp-desc', 'temp-asc']);
 const ALLOWED_PARIS = new Set(Object.keys(classifyParis.TIERS));
 const ALLOWED_WATER = new Set(['stop', 'keep']);
@@ -30,6 +33,7 @@ const state = {
 let urlHadExplicitLife = false;
 let urlHadExplicitLang = false;
 let activeLang = 'zh';
+let activeTheme = DEFAULT_THEME;
 let i18nReady = false;
 let searchDebounceTimer = null;
 let toastTimer = null;
@@ -274,6 +278,67 @@ function writeStateToUrl() {
   history.replaceState(null, '', nextUrl);
 }
 
+function initTheme() {
+  const docTheme = document.documentElement.getAttribute('data-theme');
+  if (docTheme && ALLOWED_THEMES.includes(docTheme)) {
+    activeTheme = docTheme;
+  } else {
+    try {
+      const saved = localStorage.getItem(THEME_STORAGE_KEY);
+      if (saved && ALLOWED_THEMES.includes(saved)) activeTheme = saved;
+    } catch (_) { /* ignore storage errors */ }
+  }
+  applyTheme(activeTheme, false);
+}
+
+function applyTheme(themeName, persist = true) {
+  if (!ALLOWED_THEMES.includes(themeName)) themeName = DEFAULT_THEME;
+  activeTheme = themeName;
+  document.documentElement.setAttribute('data-theme', themeName);
+  if (persist) {
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, themeName);
+    } catch (_) { /* ignore storage errors */ }
+  }
+  syncThemeUi();
+}
+
+function syncThemeUi() {
+  const label = document.getElementById('themeCurrentLabel');
+  if (label) {
+    const loc = curLocale();
+    const translated = loc?.theme?.[activeTheme];
+    label.textContent = translated || activeTheme;
+  }
+  document.querySelectorAll('.theme-opt[data-theme-opt]').forEach(btn => {
+    const active = btn.dataset.themeOpt === activeTheme;
+    btn.classList.toggle('active', active);
+    btn.setAttribute('aria-checked', active ? 'true' : 'false');
+  });
+}
+
+function isThemeMenuOpen() {
+  const menu = document.getElementById('themeMenu');
+  return Boolean(menu && !menu.hidden);
+}
+
+function openThemeMenu() {
+  const menu = document.getElementById('themeMenu');
+  const toggleBtn = document.getElementById('themeToggleBtn');
+  if (!menu || !toggleBtn) return;
+  closeFilterPanel();
+  menu.hidden = false;
+  toggleBtn.setAttribute('aria-expanded', 'true');
+}
+
+function closeThemeMenu() {
+  const menu = document.getElementById('themeMenu');
+  const toggleBtn = document.getElementById('themeToggleBtn');
+  if (!menu || !toggleBtn || menu.hidden) return;
+  menu.hidden = true;
+  toggleBtn.setAttribute('aria-expanded', 'false');
+}
+
 function localizeStaticDom() {
   const lng = currentLang();
   document.documentElement.lang = t('meta.htmlLang');
@@ -298,8 +363,12 @@ function localizeStaticDom() {
   document.querySelectorAll('.lang-btn[data-lang]').forEach(btn => {
     const active = btn.dataset.lang === lng;
     btn.classList.toggle('active', active);
+    btn.classList.toggle('btn-primary', active);
+    btn.classList.toggle('btn-ghost', !active);
     btn.setAttribute('aria-pressed', active ? 'true' : 'false');
   });
+
+  syncThemeUi();
 }
 
 function syncControlsFromState() {
@@ -314,6 +383,8 @@ function syncControlsFromState() {
   document.querySelectorAll('.life-btn[data-life]').forEach(btn => {
     const active = btn.dataset.life === state.life;
     btn.classList.toggle('active', active);
+    btn.classList.toggle('btn-primary', active);
+    btn.classList.toggle('btn-ghost', !active);
     btn.setAttribute('aria-pressed', active ? 'true' : 'false');
   });
 
@@ -323,6 +394,7 @@ function syncControlsFromState() {
     const set = state[group];
     const active = set instanceof Set && set.has(value);
     btn.classList.toggle('active', active);
+    btn.classList.toggle('btn-primary', active);
     btn.setAttribute('aria-pressed', active ? 'true' : 'false');
   });
 }
@@ -627,6 +699,11 @@ function updateFacetCounts() {
     badge.textContent = String(panelFacetCount);
     badge.hidden = panelFacetCount === 0;
   }
+
+  const filterToggleBtn = document.getElementById('filterToggleBtn');
+  if (filterToggleBtn) {
+    filterToggleBtn.classList.toggle('btn-primary', isFilterPanelOpen() || panelFacetCount > 0);
+  }
 }
 
 function renderActiveChips() {
@@ -659,7 +736,7 @@ function renderActiveChips() {
       const attrs = ch.type === 'facet'
         ? `data-chip-type="facet" data-group="${escapeHtml(ch.group)}" data-value="${escapeHtml(ch.value)}"`
         : `data-chip-type="${escapeHtml(ch.type)}"`;
-      return `<button type="button" class="chip" ${attrs} title="${removeTitle}"><span>${escapeHtml(ch.label)}</span><span class="chip-x" aria-hidden="true">×</span></button>`;
+      return `<button type="button" class="chip badge badge-sm" ${attrs} title="${removeTitle}"><span>${escapeHtml(ch.label)}</span><span class="chip-x" aria-hidden="true">×</span></button>`;
     }).join('');
     container.hidden = chips.length === 0;
   }
@@ -700,7 +777,7 @@ function render() {
     root.innerHTML = `
       <div class="empty">
         <p>${escapeHtml(t('empty.noResults'))}</p>
-        <button type="button" class="empty-reset-btn" data-action="reset">${escapeHtml(t('empty.resetAll'))}</button>
+        <button type="button" class="btn btn-primary btn-sm empty-reset-btn" data-action="reset">${escapeHtml(t('empty.resetAll'))}</button>
       </div>
     `;
     return;
@@ -731,10 +808,10 @@ function render() {
     }).join('');
 
     const famBtn = p.family
-      ? `<button type="button" class="taxon-btn${state.family === p.family ? ' active' : ''}" data-filter-family="${escapeHtml(p.family)}" title="${famTitle}">${escapeHtml(getFamilyDisplay(p.family))}</button>`
+      ? `<button type="button" class="taxon-btn badge badge-sm${state.family === p.family ? ' active' : ''}" data-filter-family="${escapeHtml(p.family)}" title="${famTitle}">${escapeHtml(getFamilyDisplay(p.family))}</button>`
       : `<span class="origin-text">${escapeHtml(t('card.familyPending'))}</span>`;
     const genBtn = p.genus
-      ? `<button type="button" class="taxon-btn${state.genus === p.genus ? ' active' : ''}" data-filter-genus="${escapeHtml(p.genus)}" title="${genTitle}">${escapeHtml(getGenusDisplay(p.genus))}</button>`
+      ? `<button type="button" class="taxon-btn badge badge-sm${state.genus === p.genus ? ' active' : ''}" data-filter-genus="${escapeHtml(p.genus)}" title="${genTitle}">${escapeHtml(getGenusDisplay(p.genus))}</button>`
       : `<span class="origin-text">${escapeHtml(t('card.genusPending'))}</span>`;
 
     const origin = CareGenerator.formatOrigin(p, lng, loc);
@@ -744,7 +821,7 @@ function render() {
       <article class="card${p.dead ? ' dead' : ''}" id="plant-${p.id}">
         <div class="card-top">
           <div class="card-title-wrap">
-            <a class="plant-id" href="#plant-${p.id}" data-copy-id="${p.id}" title="${copyIdTitle}">#${p.id}</a>
+            <a class="plant-id badge badge-sm badge-outline" href="#plant-${p.id}" data-copy-id="${p.id}" title="${copyIdTitle}">#${p.id}</a>
             <div class="card-titles">
               <div class="plant-name">${escapeHtml(p.name)}</div>
               ${commonName ? `<div class="plant-zh">${escapeHtml(commonName)}</div>` : ''}
@@ -796,7 +873,9 @@ function resetFilters() {
 function showToast(msg) {
   const el = document.getElementById('toast');
   if (!el) return;
-  el.textContent = msg;
+  const msgEl = document.getElementById('toastMsg');
+  if (msgEl) msgEl.textContent = msg;
+  else el.textContent = msg;
   el.hidden = false;
   el.classList.add('show');
   clearTimeout(toastTimer);
@@ -1000,6 +1079,7 @@ function isFilterPanelOpen() {
 }
 
 function openFilterPanel() {
+  closeThemeMenu();
   const filterToggleBtn = document.getElementById('filterToggleBtn');
   const filterPanel = document.getElementById('filterPanel');
   const filterBackdrop = document.getElementById('filterBackdrop');
@@ -1007,7 +1087,7 @@ function openFilterPanel() {
   filterBackdrop.hidden = false;
   filterPanel.setAttribute('aria-hidden', 'false');
   filterToggleBtn.setAttribute('aria-expanded', 'true');
-  filterToggleBtn.classList.add('open');
+  filterToggleBtn.classList.add('open', 'btn-primary');
   document.body.classList.add('filter-open');
 }
 
@@ -1021,10 +1101,35 @@ function closeFilterPanel() {
   filterPanel.setAttribute('aria-hidden', 'true');
   filterToggleBtn.setAttribute('aria-expanded', 'false');
   filterToggleBtn.classList.remove('open');
+  const badge = document.getElementById('activeFilterCount');
+  const hasCount = badge && !badge.hidden;
+  filterToggleBtn.classList.toggle('btn-primary', Boolean(hasCount));
   document.body.classList.remove('filter-open');
 }
 
 function setupEventListeners() {
+  const themePicker = document.getElementById('themePicker');
+  const themeToggleBtn = document.getElementById('themeToggleBtn');
+  const themeMenu = document.getElementById('themeMenu');
+  if (themeToggleBtn && themeMenu) {
+    themeToggleBtn.addEventListener('click', e => {
+      e.stopPropagation();
+      if (isThemeMenuOpen()) closeThemeMenu();
+      else openThemeMenu();
+    });
+    themeMenu.addEventListener('click', e => {
+      const opt = e.target.closest('.theme-opt[data-theme-opt]');
+      if (!opt) return;
+      applyTheme(opt.dataset.themeOpt, true);
+      closeThemeMenu();
+    });
+    document.addEventListener('click', e => {
+      if (isThemeMenuOpen() && themePicker && !themePicker.contains(e.target)) {
+        closeThemeMenu();
+      }
+    });
+  }
+
   const langSwitch = document.getElementById('langSwitch');
   if (langSwitch) {
     langSwitch.addEventListener('click', e => {
@@ -1242,9 +1347,14 @@ function setupEventListeners() {
 
   document.addEventListener('keydown', e => {
     if (!lb.classList.contains('open')) {
-      if (e.key === 'Escape' && isFilterPanelOpen()) {
-        e.preventDefault();
-        closeFilterPanel();
+      if (e.key === 'Escape') {
+        if (isThemeMenuOpen()) {
+          e.preventDefault();
+          closeThemeMenu();
+        } else if (isFilterPanelOpen()) {
+          e.preventDefault();
+          closeFilterPanel();
+        }
       }
       return;
     }
@@ -1284,5 +1394,6 @@ function setupEventListeners() {
   });
 }
 
+initTheme();
 setupEventListeners();
 loadPlants();

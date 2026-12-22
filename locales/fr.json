@@ -11,6 +11,18 @@
     "summary": "Balcon parisien · {{total}} plantes ({{alive}} vivantes · {{dead}} perdues) · {{families}} familles · {{genera}} genres",
     "loadFailed": "Échec du chargement"
   },
+  "theme": {
+    "ariaLabel": "Changer de thème",
+    "button": "Thème",
+    "forest": "Forêt (sombre)",
+    "abyss": "Abysse (sombre)",
+    "dim": "Brume (sombre)",
+    "luxury": "Luxe (sombre)",
+    "garden": "Jardin (clair)",
+    "caramellatte": "Caramel Latte",
+    "silk": "Soie (clair)",
+    "emerald": "Émeraude (clair)"
+  },
   "toolbar": {
     "ariaLabel": "Recherche et filtres",
     "searchPlaceholder": "Rechercher par #, nom latin, nom commun (FR/EN/ZH), famille, origine, entretien ou date...",
