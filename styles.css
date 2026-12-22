@@ -875,16 +875,12 @@ button.pill.dim {
   color: var(--text-muted);
 }
 
-/* Photos */
+/* Photos (uniform 3-column square strip) */
 .photos {
   display: grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 6px;
 }
-
-.photos.single { grid-template-columns: 1fr; }
-.photos.duo { grid-template-columns: repeat(2, 1fr); }
-.photos.multi { grid-template-columns: repeat(3, 1fr); }
-.photos.quad { grid-template-columns: repeat(4, 1fr); }
 
 .photo-box {
   position: relative;
@@ -899,8 +895,45 @@ button.pill.dim {
   cursor: zoom-in;
 }
 
-.photos.single .photo-box {
-  aspect-ratio: 4 / 3;
+.photo-box.photo-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border: 1px dashed var(--surface-line-strong);
+  background: color-mix(in oklch, var(--color-base-200) 75%, transparent);
+  color: color-mix(in oklch, var(--color-base-content) 42%, transparent);
+  cursor: default;
+  user-select: none;
+}
+
+.photo-empty-icon {
+  opacity: 0.72;
+  flex-shrink: 0;
+}
+
+.photo-empty-label {
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  line-height: 1.1;
+  text-align: center;
+  padding: 0 4px;
+}
+
+.more-tag {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.48);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  pointer-events: none;
 }
 
 .photo-box.mine {

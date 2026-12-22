@@ -787,25 +787,42 @@ function render() {
   const famTitle = escapeHtml(t('card.filterFamilyTitle'));
   const genTitle = escapeHtml(t('card.filterGenusTitle'));
   const careLabel = escapeHtml(t('card.careLabel'));
+  const PHOTO_SLOT_COUNT = 3;
+  const emptyPhotoLabel = escapeHtml(t('card.photoEmpty'));
 
   root.innerHTML = '<div class="grid">' + filtered.map(p => {
     const commonName = CareGenerator.getCommonName(p, loc);
     const photos = getAllPhotos(p);
-    const cls = photos.length >= 4 ? 'quad' : photos.length === 3 ? 'multi' : photos.length === 2 ? 'duo' : 'single';
-    const imgsHtml = photos.map((ph, idx) => {
+    const visiblePhotos = photos.slice(0, PHOTO_SLOT_COUNT);
+    const extraCount = Math.max(0, photos.length - PHOTO_SLOT_COUNT);
+    const imgsHtml = visiblePhotos.map((ph, idx) => {
       const tagText = ph.date ? t('card.photoRealDate', { date: ph.date }) : t('card.photoReal');
       const boxCls = ph.mine ? (p.dead ? 'mine dead' : 'mine') : '';
       const lbTitle = `#${p.id}${commonName ? ` ${commonName}` : ''} · ${p.name}${buildPhotoLabel(ph, p)}`;
       const thumbUrl = getThumbUrl(ph.url);
       const fallbackAttr = thumbUrl !== ph.url ? ` data-fallback-src="${escapeHtml(ph.url)}"` : '';
       const imgAlt = `${commonName ? `${commonName} (${p.name})` : p.name} - ${ph.mine ? tagText : t('card.photoRef')}`;
+      const moreTag = idx === PHOTO_SLOT_COUNT - 1 && extraCount > 0 ? `<span class="more-tag">+${extraCount}</span>` : '';
       return `
         <button type="button" class="photo-box ${boxCls}" data-plant-id="${p.id}" data-photo-index="${idx}" aria-label="${escapeHtml(t('card.openLightboxAria', { title: lbTitle }))}">
           <img src="${escapeHtml(thumbUrl)}"${fallbackAttr} alt="${escapeHtml(imgAlt)}" loading="lazy" decoding="async" />
           ${ph.mine ? `<span class="my-tag">${escapeHtml(tagText)}</span>` : ''}
+          ${moreTag}
         </button>
       `;
     }).join('');
+    const emptySlots = Math.max(0, PHOTO_SLOT_COUNT - visiblePhotos.length);
+    const emptyTileHtml = `
+      <div class="photo-box photo-empty" aria-hidden="true">
+        <svg class="photo-empty-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="5" width="18" height="14" rx="2.5" />
+          <circle cx="9" cy="10" r="1.4" />
+          <path d="m21 15-4.5-4.5a1.4 1.4 0 0 0-2 0L7 18" />
+        </svg>
+        <span class="photo-empty-label">${emptyPhotoLabel}</span>
+      </div>
+    `;
+    const emptyHtml = emptyTileHtml.repeat(emptySlots);
 
     const famBtn = p.family
       ? `<button type="button" class="taxon-btn badge badge-sm${state.family === p.family ? ' active' : ''}" data-filter-family="${escapeHtml(p.family)}" title="${famTitle}">${escapeHtml(getFamilyDisplay(p.family))}</button>`
@@ -840,7 +857,7 @@ function render() {
           <span class="meta-sep" aria-hidden="true">·</span>
           <span class="origin-text">${escapeHtml(origin.fullLabel)}</span>
         </div>
-        <div class="photos ${cls}">${imgsHtml}</div>
+        <div class="photos">${imgsHtml}${emptyHtml}</div>
         ${renderSpecs(p)}
         <p class="care-tip"><strong>${careLabel}</strong>${escapeHtml(careTip)}</p>
       </article>

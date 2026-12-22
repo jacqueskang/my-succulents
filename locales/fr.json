@@ -88,6 +88,7 @@
     "photoReal": "Photo",
     "photoRealDate": "Photo {{date}}",
     "photoRef": "Référence",
+    "photoEmpty": "Sans photo",
     "photoDead": "Perdue",
     "openLightboxAria": "Agrandir : {{title}}",
     "imgBroken": "Image indisponible"

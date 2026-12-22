@@ -84,6 +84,7 @@
     "photoReal": "实拍",
     "photoRealDate": "实拍 {{date}}",
     "photoRef": "参考图",
+    "photoEmpty": "暂无图片",
     "photoDead": "已故",
     "openLightboxAria": "查看大图：{{title}}",
     "imgBroken": "图片加载失败"
