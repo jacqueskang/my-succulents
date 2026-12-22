@@ -4801,5 +4801,47 @@
       "https://inaturalist-open-data.s3.amazonaws.com/photos/152074298/large.jpg",
       "https://inaturalist-open-data.s3.amazonaws.com/photos/33479182/large.jpeg"
     ]
+  },
+  {
+    "id": 162,
+    "name": "Sedum album",
+    "family": "Crassulaceae",
+    "genus": "Sedum",
+    "origins": [
+      "FR",
+      "ES",
+      "PT",
+      "IT",
+      "CH",
+      "DE",
+      "BE",
+      "NL",
+      "AT",
+      "GB",
+      "SE",
+      "NO",
+      "GR",
+      "MA",
+      "DZ",
+      "TR"
+    ],
+    "status": "Confirmed",
+    "rarity": 1,
+    "minTemp": -20,
+    "maxTemp": 35,
+    "winterWaterStop": true,
+    "rainHardy": true,
+    "season": "spring-autumn",
+    "light": "full-sun",
+    "myPhotos": [
+      {
+        "url": "photos/162.jpg",
+        "date": "2026-12"
+      }
+    ],
+    "images": [
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/8816427/large.jpg",
+      "https://inaturalist-open-data.s3.amazonaws.com/photos/248365742/large.jpeg"
+    ]
   }
 ]
